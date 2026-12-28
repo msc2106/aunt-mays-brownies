@@ -1,7 +1,7 @@
 import { useQuery } from "@tanstack/react-query";
-import { Link } from "@tanstack/react-router";
+import { Link, useNavigate } from "@tanstack/react-router";
 import Fuse from "fuse.js";
-import { useMemo, useState } from "react";
+import { type KeyboardEvent, useMemo, useState } from "react";
 import {
 	type RecipeSummary,
 	recipeSearchIndexQuery,
@@ -79,6 +79,10 @@ function findRecipes(
 export function RecipeSearch() {
 	const [isFocused, setIsFocused] = useState(false);
 	const [query, setQuery] = useState("");
+	const [activeResultIndex, setActiveResultIndex] = useState<number | null>(
+		null,
+	);
+	const navigate = useNavigate();
 	const normalizedQuery = query.trim();
 	const canSearch = normalizedQuery.length >= MIN_QUERY_LENGTH;
 	const searchIndex = useQuery({
@@ -106,6 +110,44 @@ export function RecipeSearch() {
 				: [],
 		[canSearch, keywordDocuments, normalizedQuery, recipes],
 	);
+	const isResultsOpen = isFocused && canSearch;
+	const hasResultsList =
+		isResultsOpen &&
+		searchIndex.isSuccess &&
+		recipeIndex.isSuccess &&
+		results.length > 0;
+	const activeResult =
+		activeResultIndex === null ? undefined : results[activeResultIndex];
+
+	function handleKeyDown(event: KeyboardEvent<HTMLInputElement>) {
+		if (event.key === "Escape") {
+			setIsFocused(false);
+			setActiveResultIndex(null);
+			return;
+		}
+
+		if (!isResultsOpen || results.length === 0) return;
+
+		if (event.key === "ArrowDown") {
+			event.preventDefault();
+			setActiveResultIndex((current) =>
+				current === null ? 0 : Math.min(current + 1, results.length - 1),
+			);
+		} else if (event.key === "ArrowUp") {
+			event.preventDefault();
+			setActiveResultIndex((current) =>
+				current === null ? results.length - 1 : Math.max(current - 1, 0),
+			);
+		} else if (event.key === "Enter" && activeResult) {
+			event.preventDefault();
+			setIsFocused(false);
+			setActiveResultIndex(null);
+			void navigate({
+				to: "/recipes/$slug",
+				params: { slug: activeResult.recipe.slug },
+			});
+		}
+	}
 
 	return (
 		<div className="recipe-search">
@@ -117,7 +159,19 @@ export function RecipeSearch() {
 				className="recipe-search-input"
 				type="search"
 				value={query}
-				onChange={(event) => setQuery(event.currentTarget.value)}
+				role="combobox"
+				aria-autocomplete="list"
+				aria-expanded={isResultsOpen}
+				aria-controls={hasResultsList ? "recipe-search-results" : undefined}
+				aria-activedescendant={
+					activeResult ? `recipe-search-result-${activeResultIndex}` : undefined
+				}
+				onChange={(event) => {
+					setQuery(event.currentTarget.value);
+					setIsFocused(true);
+					setActiveResultIndex(null);
+				}}
+				onKeyDown={handleKeyDown}
 				onFocus={() => setIsFocused(true)}
 				onBlur={(event) => {
 					if (
@@ -126,12 +180,13 @@ export function RecipeSearch() {
 						)
 					) {
 						setIsFocused(false);
+						setActiveResultIndex(null);
 					}
 				}}
 				placeholder="Search recipes…"
 				autoComplete="off"
 			/>
-			{isFocused && canSearch && (
+			{isResultsOpen && (
 				<div className="recipe-search-results">
 					{(searchIndex.isPending || recipeIndex.isPending) && (
 						<p className="search-message">Loading recipes…</p>
@@ -142,22 +197,36 @@ export function RecipeSearch() {
 						</p>
 					)}
 					{searchIndex.isSuccess && recipeIndex.isSuccess && (
-						<ul>
-							{results.map(({ recipe }) => (
-								<li key={recipe.slug}>
-									<Link
-										to="/recipes/$slug"
-										params={{ slug: recipe.slug }}
-										onClick={() => setIsFocused(false)}
-									>
-										{recipe.title}
-									</Link>
-								</li>
-							))}
-							{results.length === 0 && (
-								<li className="search-message">No matching recipes found.</li>
+						<>
+							{results.length > 0 && (
+								<div
+									id="recipe-search-results"
+									className="recipe-search-options"
+									role="listbox"
+								>
+									{results.map(({ recipe }, index) => (
+										<Link
+											key={recipe.slug}
+											id={`recipe-search-result-${index}`}
+											role="option"
+											aria-selected={index === activeResultIndex}
+											tabIndex={-1}
+											to="/recipes/$slug"
+											params={{ slug: recipe.slug }}
+											onClick={() => {
+												setIsFocused(false);
+												setActiveResultIndex(null);
+											}}
+										>
+											{recipe.title}
+										</Link>
+									))}
+								</div>
 							)}
-						</ul>
+							{results.length === 0 && (
+								<p className="search-message">No matching recipes found.</p>
+							)}
+						</>
 					)}
 				</div>
 			)}

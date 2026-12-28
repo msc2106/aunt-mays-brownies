@@ -72,6 +72,16 @@ Alternatively, set it directly to the 12-digit AWS account ID. Keep it set for b
 
 The `WebsiteUrl` and `CloudFrontDistributionDomainName` stack outputs identify the published site. In external DNS mode, also use the `ManualDns*` outputs and `CloudFrontAliasHostedZoneId` when creating records with your DNS provider.
 
+### One-command deployment
+
+After installing dependencies, configuring context, and bootstrapping the required environment(s), run this from the repository root:
+
+```sh
+./scripts/deploy.sh
+```
+
+The script builds the frontend, runs the CDK stack tests, then deploys all stacks. If `CDK_DEFAULT_ACCOUNT` is unset, it attempts to detect the account using the active AWS CLI credentials/profile. Any arguments passed to the script are forwarded to `cdk deploy --all`, so context overrides can be supplied as `./scripts/deploy.sh -c region=us-west-2 -c domain=www.example.com`.
+
 ### Example: override context on the command line
 
 For Route 53-managed DNS, use the values from your domain and hosted zone:
