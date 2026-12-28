@@ -22,7 +22,15 @@ The S3 bucket is retained if the stack is deleted. The bucket deployment prunes 
 
 ## Deploy
 
-Prerequisites: Bun for the site build, Node.js/npm for this CDK app, AWS credentials for the target account, and the required DNS/certificate setup described above.
+Prerequisites: Bun for the site build, Node.js/npm for this CDK app, active AWS credentials for the target account, and the required DNS/certificate setup described above. **Set `CDK_DEFAULT_ACCOUNT` in the environment before running CDK commands.** The Route 53 hosted-zone context lookup requires the stack account to be explicit during synthesis; specifying an account in the `cdk bootstrap` target does not replace this environment variable for the app.
+
+For example, with the AWS CLI configured for the intended profile:
+
+```sh
+export CDK_DEFAULT_ACCOUNT="$(aws sts get-caller-identity --query Account --output text)"
+```
+
+Alternatively, set it directly to the 12-digit AWS account ID. Keep it set for bootstrap, synth, diff, and deploy commands.
 
 1. Configure the context values in `cdk.json` (or override them on each CDK command).
 2. Build the frontend from the repository root:
@@ -38,13 +46,13 @@ Prerequisites: Bun for the site build, Node.js/npm for this CDK app, AWS credent
    ```sh
    cd ../deployment
    npm ci
-   npx cdk bootstrap aws://ACCOUNT_ID/REGION
+   npx cdk bootstrap "aws://${CDK_DEFAULT_ACCOUNT}/REGION"
    ```
 
    For a Route 53-managed custom domain with the site stack in a region other than `us-east-1`, also bootstrap the certificate stack's region:
 
    ```sh
-   npx cdk bootstrap aws://ACCOUNT_ID/us-east-1
+   npx cdk bootstrap "aws://${CDK_DEFAULT_ACCOUNT}/us-east-1"
    ```
 
 4. Build and test the CDK app, then review the synthesized resources and changes:
