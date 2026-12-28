@@ -1,0 +1,13 @@
+Of course, it's all about the brownies. Every time Grandma sends me a batch and I share them with friends, there is the inevitable, "These are incredible. Tell your grandmother she's a great cook." The polite response is, obviously, "Thanks. I'll tell her," but it's tempting to just reply, "I know." We all realize that her cooking prowess extends beyond those sumptuous chocolate squares; still, just as every great movie star has his or her signature film, nobody can think of May and not think of the brownies.
+
+What is it about May's brownies? I mean, lots of people bake brownies, but they don't get the same sort of loyal following. The sad truth is, these days most people's concept of "baking" brownies is adding eggs and milk to a mix. Sure, it takes a little longer to make May's brownies, and the Droste's cocoa is expensive and sometimes difficult to find. It all pays off, though, when they come out of the oven and you taste them.
+
+If there's one thing I've learned from my grandmother's cooking philosophy, it's that if you want something done well, do it right. Shortcuts produce mediocrity. And once you discover the difference between May's brownies and the ones from the mix, or chicken soup from scratch as opposed to from the can, or French toast made with stale challah instead of white bread, there's no going back.
+
+And don't think that cooking talent is irrelevant if you're not a professional chef. Food is important in Judaism: we eat matzo at Passover, apples and honey at Rosh Hashanah, and latkas at Chanukah (and deprive ourselves of food on Yom Kippur). It's definitely important in our family: gatherings of friends and relatives (like this weekend's) always seem to center around eating. I know that since I've been at college, I always look forward to vacations and having home-cooked meals. There is something about certain dishes - cooked what you consider the "right" way - that just feel "home."
+
+Then it should be no surprise that so many people, both those who rightfully call her Aunt May and the many more who can't but comfortably do anyway, once considered the High Street house, and now consider the apartment, to be a home away from home. Where they will be warmly welcomed and treated to a lovingly cooked, somehow familiar-tasting meal.
+
+So, in honor of May's 80th birthday, here are some recipes for whenever you want a taste of home, no matter where you might be.
+
+—Rachel

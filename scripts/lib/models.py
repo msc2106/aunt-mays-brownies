@@ -55,19 +55,22 @@ class TextSections(BaseModel):
 
 class IngredientItem(BaseModel):
     item: str
-    quantity: int | float
+    quantity: int | float | None
     unit: str | None
     notes: str | None = None
 
 
-class Recipe(BaseModel):
+class RecipeIndexEntry(BaseModel):
     title: str
     slug: str = Field(..., max_length=64, pattern=r"[a-z\-]+")
-    subtitle_or_note: str | None
     section: str
+    keywords: list[str] = []
+    subtitle_or_note: str | None
+
+
+class Recipe(RecipeIndexEntry):
     ingredients: list[IngredientItem]
     text: str
-    keywords: list[str] = []
 
     @field_validator("text", mode="after")
     @classmethod

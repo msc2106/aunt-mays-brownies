@@ -1,0 +1,26 @@
+{
+  "bundler": "vite",
+  "projectName": "aunt-mays-brownies",
+  "mode": "file-router",
+  "typescript": true,
+  "packageManager": "bun",
+  "includeExamples": false,
+  "tailwind": true,
+  "projectPreset": "default",
+  "routerOnly": true,
+  "addOnOptions": {
+    "biome": {
+      "preset": "recommended"
+    }
+  },
+  "git": false,
+  "install": true,
+  "intent": true,
+  "version": 1,
+  "framework": "react",
+  "chosenAddOns": [
+    "biome",
+    "shadcn",
+    "tanstack-query"
+  ]
+}

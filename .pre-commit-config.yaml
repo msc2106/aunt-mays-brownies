@@ -11,13 +11,20 @@ repos:
       - id: end-of-file-fixer
         exclude: |
             (?x)^(
-                frontend/src/client/.*|
-                backend/app/email-templates/.*
+                site/public/data/.*
             )$
       - id: trailing-whitespace
-        exclude: ^frontend/src/client/.*
+        exclude: ^site/public/data/.*
   - repo: local
     hooks:
+      - id: local-prepare-frontend-data
+        name: prepare frontend cookbook data
+        entry: bash -c 'if [ -f data/full_cookbook_data.yaml ]; then uv run python -m scripts.prepare_frontend_data data/full_cookbook_data.yaml site/public/data; fi'
+        language: unsupported
+        pass_filenames: false
+        require_serial: true
+        files: ^data/full_cookbook_data\.yaml$
+
       # - id: local-biome-check
       #   name: biome check
       #   entry: npm run lint

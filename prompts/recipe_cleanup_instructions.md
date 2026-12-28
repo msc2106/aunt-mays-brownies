@@ -14,7 +14,7 @@ Your output should consist of the following:
 - `slug`: A url-safe string to identify the recipe. Should generally consist of the title in all lower case with dashes instead of spaces, e.g. `the-brownies`.
 - `subtitle_or_note`: Any paranthetical attribution or contextual comment that appears at the top of the recipe, before the main text, combined into a single paragraph. This will include name like "Aunt Shirley" or a phrase or few sentences about where the recipe comes from. Attributions should be rephrased, without parantheses, e.g. "From Aunt Shirley." To combine an attribution and other subtitle or notes, put the attribution first, with a period, then the rest.
 - `text`: markdown-formatted text of the entire recipe except for the title and the contents of `subtitle_or_note`. See the rules for markdown formatting below. If the pages of this recipe correspond to any corrections, incporporate those corrections into the text you output.
-- `ingredients`: separately, also provide a list of all ingredients in the recipe, including the `item`, the `quantity` (converting fractions to decimals), the `unit` (if provided), and any `notes`. For example, `4 eggs (extra large)` should become:
+- `ingredients`: separately, also provide a list of all ingredients in the recipe, including the `item`, the `quantity` (if provided, converting fractions to decimals), the `unit` (if provided), and any `notes`. For example, `4 eggs (extra large)` should become:
 ```json
 {
   "item": "eggs",
@@ -23,7 +23,7 @@ Your output should consist of the following:
   "notes": "extra large"
 }
 ```
-- `keywords`: A list of between 1 and 5 relevant search terms for this recipe, including categories (especially if these don't appear in the title), major ingredients, and qualities. E.g. a recipe titled `meringues` should include a keyword `cookies`.
+- `keywords`: A list of between 1 and 5 relevant search terms for this recipe, including categories (if these don't appear in the title), major ingredients (if they do not appeare in the title), and qualities. E.g. a recipe titled `meringues` should include a keyword `cookies`. Never include words from the title or the whole title in keywords.
 
 ## Rules for markdown formatting
 
