@@ -5,13 +5,12 @@ from typing import Annotated
 
 import typer
 from mistralai.client import Mistral
-from mistralai.client.models.ocrresponse import OCRPageObject, OCRResponse
-from pydantic import TypeAdapter
+from mistralai.client.models.ocrresponse import OCRResponse
 from pypdf import PdfWriter
 
-mistral = Mistral()
+from scripts.lib.models import pages_adapter
 
-pages_adapter = TypeAdapter(list[OCRPageObject])
+mistral = Mistral()
 
 
 def pdf_pages_subset(pdf_file: Path, start: int, end_ex: int) -> bytes:

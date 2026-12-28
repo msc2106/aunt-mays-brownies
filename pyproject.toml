@@ -8,6 +8,7 @@ dependencies = [
     "mistralai>=3.14.0",
     "pydantic>=2.14.4",
     "pypdf>=7.4.2",
+    "pyyaml>=6.0.5",
     "typer>=0.29.5",
 ]
 
