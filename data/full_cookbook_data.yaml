@@ -1,0 +1,8196 @@
+introduction: 'Of course, it''s all about the brownies. Every time Grandma sends me a batch and I share them with friends, there is the inevitable, "These are incredible. Tell your grandmother she''s a great cook." The polite response is, obviously, "Thanks. I''ll tell her," but it''s tempting to just reply, "I know." We all realize that her cooking prowess extends beyond those sumptuous chocolate squares; still, just as every great movie star has his or her signature film, nobody can think of May and not think of the brownies.
+
+
+  What is it about May''s brownies? I mean, lots of people bake brownies, but they don''t get the same sort of loyal following. The sad truth is, these days most people''s concept of "baking" brownies is adding eggs and milk to a mix. Sure, it takes a little longer to make May''s brownies, and the Droste''s cocoa is expensive and sometimes difficult to find. It all pays off, though, when they come out of the oven and you taste them.
+
+
+  If there''s one thing I''ve learned from my grandmother''s cooking philosophy, it''s that if you want something done well, do it right. Shortcuts produce mediocrity. And once you discover the difference between May''s brownies and the ones from the mix, or chicken soup from scratch as opposed to from the can, or French toast made with stale challah instead of white bread, there''s no going back.
+
+
+  And don''t think that cooking talent is irrelevant if you''re not a professional chef. Food is important in Judaism: we eat matzo at Passover, apples and honey at Rosh Hashanah, and latkas at Chanukah (and deprive ourselves of food on Yom Kippur). It''s definitely important in our family: gatherings of friends and relatives (like this weekend''s) always seem to center around eating. I know that since I''ve been at college, I always look forward to vacations and having home-cooked meals. There is something about certain dishes - cooked what you consider the "right" way - that just feel "home."
+
+
+  Then it should be no surprise that so many people, both those who rightfully call her Aunt May and the many more who can''t but comfortably do anyway, once considered the High Street house, and now consider the apartment, to be a home away from home. Where they will be warmly welcomed and treated to a lovingly cooked, somehow familiar-tasting meal.
+
+
+  So, in honor of May''s 80th birthday, here are some recipes for whenever you want a taste of home, no matter where you might be.
+
+
+  —Rachel'
+acknowledgements: 'How appropriate that we get to celebrate Mark''s Bar Mitzvah and May''s 80th birthday on Thanksgiving weekend - and mark the occasion with an extended friend and family gathering.
+
+
+  If you look through the recipes in this book you''ll probably find almost all of your holiday dinner favorites. If you''re like me, you''ll probably have a great many memories to go with them. That''s the best part. If any particular recipe is missing, just let May know and we''ll get it to you somehow (that''s how three-ring binders are supposed to work)!
+
+
+  And the thanks go to:
+
+
+  - Lynn, for covertly copying May''s recipes last summer, for her many additions, and for being a professional editor.
+
+  - Harriet, for gathering and typing all the recipes and turning our casual idea into the real thing.
+
+  - Our family and friends for their suggestions and additions, especially to Ruth, Shirley, Murray and Hilda for completing the Karpen circle.
+
+  - Rachel, for capturing our feelings about food and its relation to family.
+
+  - And, of course, May, who we hope is surprised by this endeavor, even though we kept calling her all month asking for recipes we couldn''t find but knew we just had to have!
+
+
+  Having surprised May with parties for her 30th anniversary and 75th birthday, and postponing this celebration two months, we had to come up with something special. We hope you agree.
+
+
+  We are lucky. We are thankful. We are very happy to have you with us - either in person or in spirit - on this gala occasion. Bon Appetit!
+
+
+  —Marcia'
+corrections: "- Pg. 7 Orange Kiss-Me Cake: Use a 9\"x12\" pan.\n- Pg. 13 Passover Chocolate Nut Cake:\n  - In step 2, add half of sugar slowly to whites. Beat until meringue forms.\n  - In step 4, add balance of sugar to yolks & citrus. Beat until very thick.\n- Pg. 33 Devil's Food Cake: Use only Droste's Cocoa & hot water.\n  - In step 3, beat in the eggs, one at a time. Add sour cream & dry ingredients alternately. Add cocoa mix & vanilla last.\n  - Use either a chocolate icing or top with whipped cream.\n- Pg. 47 Coconut Squares: Use a 9\"x12\" pan.\n- Pg. 48 Mandelbrot: Chocolate chips &/or raisins may be added after step 2.\n  - In step 4, place loaves on cookie sheet. Bake ½ hour at 375°.\n  - In step 5, adjust oven to 300°. Slice into ½-inch slices. Put slices on cookie sheet, sliced-sides down. Sprinkle with cinnamon-sugar.\n  - In step 6, bake for 15 minutes at 300°.\n  - In step 7, turn slices over. Sprinkle with cinnamon-sugar. Bake for 15 minutes more.\n- Pg. 100 Stuffed Cabbage: Add 1 large can of tomatoes or tomato puree to sauce.\n- Pg. 149 Smokey Joes: Use mayonnaise, not Russian dressing.\n\nHope this helps...just a few mistakes. Enjoy!!!\n\nMay"
+sections:
+- start_index: 11
+  end_index: 11
+  footer_pages:
+  - '1'
+  kind: section_title
+  title: Baked Goods & Desserts
+  slug: baked-goods-desserts
+  section: 1
+- start_index: 73
+  end_index: 73
+  footer_pages:
+  - '63'
+  kind: section_title
+  title: Soups & Appetizers
+  slug: soups-appetizers
+  section: 2
+- start_index: 87
+  end_index: 87
+  footer_pages:
+  - '77'
+  kind: section_title
+  title: Entrees
+  slug: entrees
+  section: 3
+- start_index: 123
+  end_index: 123
+  footer_pages:
+  - '113'
+  kind: section_title
+  title: Sides & Salads
+  slug: sides-salads
+  section: 4
+- start_index: 145
+  end_index: 145
+  footer_pages:
+  - '135'
+  kind: section_title
+  title: Karpen'S "Good Things To Eat" (The Karpen Deli Archives, From Murray & Hilda)
+  slug: karpen's-"good-things-to-eat"-(the-karpen-deli-archives,-from-murray-hilda)
+  section: 5
+recipes:
+- title: The Brownies
+  slug: the-brownies
+  subtitle_or_note: null
+  section: baked-goods-desserts
+  ingredients:
+  - item: butter
+    quantity: 0.5
+    unit: lb
+    notes: unsalted
+  - item: sugar
+    quantity: 2
+    unit: cups
+    notes: null
+  - item: Droste's cocoa
+    quantity: 0.75
+    unit: cups
+    notes: null
+  - item: eggs
+    quantity: 4
+    unit: null
+    notes: extra large
+  - item: flour
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: salt
+    quantity: 0.125
+    unit: tsp
+    notes: null
+  - item: vanilla
+    quantity: 1.5
+    unit: tsp
+    notes: null
+  - item: nuts
+    quantity: 1
+    unit: cup
+    notes: chopped, optional
+  text: '- 0.5 lb butter (unsalted)
+
+    - 2 cups sugar
+
+    - 0.75 cups Droste''s cocoa
+
+    - 4 eggs (extra large)
+
+    - 1 cup flour
+
+    - 0.125 tsp salt
+
+    - 1.5 tsp vanilla
+
+    - 1 cup nuts, chopped (optional)
+
+
+    1. Preheat oven to 350&deg;. Butter an 8-by-11.5-inch pan.
+
+    2. Cream butter and sugar.
+
+    3. Add cocoa and mix.
+
+    4. Add eggs, one at a time, beating very well in between, until batter noticeably turns lighter in color.
+
+    5. Mix in flour, salt and vanilla. Then add nuts.
+
+    6. Pour into prepared pan. Even out.
+
+    7. Bake for 40 minutes. Top should be cracked and toothpick inserted into brownies should come out moist, not dry.
+
+    8. Cut into squares while still warm.'
+  keywords:
+  - brownies
+  - chocolate
+  - dessert
+  - nuts
+- title: Butterscotch Brownies
+  slug: butterscotch-brownies
+  subtitle_or_note: Emilia Walker's favorite.
+  section: baked-goods-desserts
+  ingredients:
+  - item: flour
+    quantity: 2
+    unit: cups
+    notes: unsifted
+  - item: baking powder
+    quantity: 2
+    unit: tsp
+    notes: null
+  - item: salt
+    quantity: 1.5
+    unit: tsp
+    notes: null
+  - item: butterscotch morsels
+    quantity: 12
+    unit: oz
+    notes: one package
+  - item: butter
+    quantity: 1.25
+    unit: lb
+    notes: null
+  - item: brown sugar
+    quantity: 2
+    unit: cups
+    notes: firmly packed
+  - item: eggs
+    quantity: 4
+    unit: null
+    notes: null
+  - item: vanilla
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: nuts
+    quantity: 1
+    unit: cup
+    notes: chopped
+  text: '- 2 cups unsifted flour
+
+    - 2 tsp baking powder
+
+    - 1.5 tsp salt
+
+    - 12-oz package butterscotch morsels
+
+    - 1.25 lb butter
+
+    - 2 cups brown sugar, firmly packed
+
+    - 4 eggs
+
+    - 1 tsp vanilla
+
+    - 1 cup nuts, chopped
+
+
+    1. Preheat oven to 350&deg;. Butter a 15-by-10-by-1-inch pan.
+
+    2. Mix flour, baking powder and salt in small bowl.
+
+    3. Melt butterscotch morsels and butter over hot, not boiling, water (or melt in microwave). Put in large bowl.
+
+    4. Stir brown sugar into butterscotch mixture and cool slightly (5 minutes).
+
+    5. Beat eggs and vanilla into butterscotch mixture.
+
+    6. Mix in flour mixture; stir in nuts.
+
+    7. Spread evenly into the prepared pan.
+
+    8. Bake for 30 minutes.'
+  keywords:
+  - brownies
+  - dessert
+  - butterscotch
+  - nuts
+  - bars
+- title: Open Fruit Cake
+  slug: open-fruit-cake
+  subtitle_or_note: This is many people's favorite cake—especially of the Tranquillity crowd!
+  section: baked-goods-desserts
+  ingredients:
+  - item: butter
+    quantity: 0.25
+    unit: lb
+    notes: for batter
+  - item: sugar
+    quantity: 0.5
+    unit: cup
+    notes: for batter
+  - item: eggs
+    quantity: 2
+    unit: null
+    notes: null
+  - item: flour
+    quantity: 1
+    unit: cup
+    notes: for batter
+  - item: baking powder
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: salt
+    quantity: 1
+    unit: pinch
+    notes: null
+  - item: vanilla
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: flour
+    quantity: 2
+    unit: Tb
+    notes: for fruit topping
+  - item: sugar
+    quantity: 0
+    unit: null
+    notes: Amount not specified; to taste, for fruit topping
+  - item: cinnamon
+    quantity: 0
+    unit: null
+    notes: Amount not specified; to taste, for fruit topping
+  - item: plums
+    quantity: 12
+    unit: null
+    notes: Pitted and halved; one fruit option
+  - item: blueberries
+    quantity: 1
+    unit: box
+    notes: One fruit option
+  - item: apples
+    quantity: 5
+    unit: null
+    notes: Or 6; sliced; one fruit option
+  - item: peaches
+    quantity: 0
+    unit: null
+    notes: Canned and well drained; amount not specified; one fruit option
+  - item: currant jam
+    quantity: 0
+    unit: null
+    notes: Melted; amount not specified; optional glaze
+  text: '**Batter**
+
+
+    - 0.25 lb butter
+
+    - 0.5 cup sugar
+
+    - 2 eggs
+
+    - 1 cup flour
+
+    - 1 tsp baking powder
+
+    - 1 pinch salt
+
+    - 1 tsp vanilla
+
+
+    **Fruit and Topping**
+
+
+    - 2 Tb flour
+
+    - Sugar, to taste
+
+    - Cinnamon, to taste
+
+    - Fruit: 12 plums, pitted and halved; or 1 box blueberries; or 5–6 apples, sliced; or canned peaches, well drained. The fruits may be mixed and matched, as May often does.
+
+
+    1. Preheat oven to 350&deg;. Butter a 9-by-9-inch pan or pie plate.
+
+    2. Cream butter and sugar; add eggs, one at a time, and beat well.
+
+    3. Mix flour with baking powder and salt; fold into butter and sugar mixture. Add vanilla.
+
+    4. Pour batter into the prepared pan.
+
+    5. Mix 2 Tb flour, sugar, and cinnamon to taste into the prepared fruit.
+
+    6. Place the fruit on top of batter in a pattern.
+
+    7. Bake at 350&deg; for 50–60 minutes.
+
+    8. Glaze with melted currant jam when it comes out of the oven (optional).'
+  keywords:
+  - fruit cake
+  - cake
+  - dessert
+  - plums
+  - blueberries
+- title: Orange Kiss-Me Cake
+  slug: orange-kiss-me-cake
+  subtitle_or_note: null
+  section: baked-goods-desserts
+  ingredients:
+  - item: frozen orange juice concentrate
+    quantity: 6
+    unit: oz
+    notes: thawed
+  - item: flour
+    quantity: 2
+    unit: cups
+    notes: null
+  - item: sugar
+    quantity: 1
+    unit: cup
+    notes: for cake
+  - item: baking soda
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: baking powder
+    quantity: 0.5
+    unit: tsp
+    notes: null
+  - item: salt
+    quantity: 0.5
+    unit: tsp
+    notes: null
+  - item: butter
+    quantity: 0.5
+    unit: cup
+    notes: 0.25 lb; softened
+  - item: milk
+    quantity: 0.5
+    unit: cup
+    notes: null
+  - item: eggs
+    quantity: 2
+    unit: null
+    notes: null
+  - item: raisins
+    quantity: 1
+    unit: cup
+    notes: yellow
+  - item: walnuts
+    quantity: 0.33
+    unit: cup
+    notes: or more; chopped; for cake
+  - item: sugar
+    quantity: 0.33
+    unit: cup
+    notes: for topping
+  - item: cinnamon
+    quantity: 1
+    unit: tsp
+    notes: for topping
+  - item: walnuts
+    quantity: 0.25
+    unit: cup
+    notes: chopped; for topping
+  text: '- 6 oz frozen orange juice concentrate, thawed
+
+    - 2 cups flour
+
+    - 1 cup sugar
+
+    - 1 tsp baking soda
+
+    - 0.5 tsp baking powder
+
+    - 0.5 tsp salt
+
+    - 0.5 cup butter (0.25 lb), softened
+
+    - 0.5 cup milk
+
+    - 2 eggs
+
+    - 1 cup yellow raisins
+
+    - 0.33 cup (or more) chopped walnuts
+
+
+    **Topping**
+
+
+    - 0.33 cup sugar
+
+    - 1 tsp cinnamon
+
+    - 0.25 cup chopped walnuts
+
+
+    1. Preheat oven to 350&deg;.
+
+    2. Grease and flour the bottom of a 9-by-12-inch pan or use Pam.
+
+    3. Combine 0.5 cup orange juice concentrate with all other cake ingredients in a mixing bowl. Blend at low speed for 30 seconds; beat for 3 minutes at medium speed.
+
+    4. Pour into pan and bake for 40-45 minutes.
+
+    5. When done, drizzle and spread the remaining orange juice over the warm cake.
+
+    6. Mix the topping ingredients together. Sprinkle over the warm cake.'
+  keywords:
+  - cake
+  - dessert
+  - orange
+  - raisins
+  - walnuts
+- title: Honey Cake
+  slug: honey-cake
+  subtitle_or_note: From Aunt Sally.
+  section: baked-goods-desserts
+  ingredients:
+  - item: eggs
+    quantity: 3
+    unit: null
+    notes: separated
+  - item: honey
+    quantity: 1
+    unit: lb
+    notes: null
+  - item: sugar
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: orange
+    quantity: 1
+    unit: null
+    notes: grated
+  - item: lemon
+    quantity: 1
+    unit: null
+    notes: grated
+  - item: flour
+    quantity: 3
+    unit: cups
+    notes: null
+  - item: baking powder
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: baking soda
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: nuts
+    quantity: 0.5
+    unit: cup
+    notes: chopped
+  - item: oil
+    quantity: 0.5
+    unit: cup
+    notes: null
+  text: '1. Preheat the oven to 325&deg;; prepare a 10-by-15-inch pan by greasing it and lining it with wax paper.
+
+    2. Beat the egg yolks and honey. Add the sugar and beat until light.
+
+    3. Add the grated lemon and orange and the oil to the mixture along with the nuts.
+
+    4. Sift all dry ingredients together and add.
+
+    5. Beat the egg whites until stiff, and fold into the batter.
+
+    6. Pour into the prepared pan.
+
+    7. Bake for one hour at 325&deg;.'
+  keywords:
+  - cake
+  - honey
+  - dessert
+  - nuts
+  - citrus
+- title: Honey Apple Torte
+  slug: honey-apple-torte
+  subtitle_or_note: null
+  section: baked-goods-desserts
+  ingredients:
+  - item: eggs
+    quantity: 4
+    unit: null
+    notes: separated
+  - item: sugar
+    quantity: 1.5
+    unit: cups
+    notes: divided into 0.25 cup, 0.25 cup, and 1 cup
+  - item: oil
+    quantity: 0.5
+    unit: cup
+    notes: null
+  - item: honey
+    quantity: 0.75
+    unit: cup
+    notes: divided into 0.5 cup and 0.25 cup
+  - item: flour
+    quantity: 1.5
+    unit: cups
+    notes: null
+  - item: baking soda
+    quantity: 1
+    unit: teaspoon
+    notes: null
+  - item: baking powder
+    quantity: 1
+    unit: teaspoon
+    notes: null
+  - item: salt
+    quantity: 0
+    unit: null
+    notes: amount not specified; used in step 4
+  - item: cinnamon
+    quantity: 1
+    unit: teaspoon
+    notes: null
+  - item: ginger
+    quantity: 1
+    unit: teaspoon
+    notes: null
+  - item: nutmeg
+    quantity: 0.5
+    unit: teaspoon
+    notes: null
+  - item: allspice
+    quantity: 0.5
+    unit: teaspoon
+    notes: null
+  - item: walnuts
+    quantity: 1
+    unit: cup
+    notes: ground
+  - item: lemon rind
+    quantity: 0
+    unit: null
+    notes: amount not specified; used in step 4
+  - item: apples
+    quantity: 2
+    unit: null
+    notes: cored, peeled, and cut into quarters
+  - item: water
+    quantity: 1
+    unit: cup
+    notes: 'divided: 0.25 cup for the batter and 0.75 cup for the syrup'
+  - item: lemon juice
+    quantity: 2
+    unit: tablespoons
+    notes: null
+  - item: apricot jam
+    quantity: 0
+    unit: null
+    notes: amount not specified
+  text: '- 4 eggs, separated
+
+    - 1.5 cups sugar, divided into 0.25 cup, 0.25 cup, and 1 cup
+
+    - 0.5 cup oil
+
+    - 0.75 cup honey, divided into 0.5 cup and 0.25 cup
+
+    - 1.5 cups flour
+
+    - 1 teaspoon baking soda
+
+    - 1 teaspoon baking powder
+
+    - 1 teaspoon cinnamon
+
+    - 1 teaspoon ginger
+
+    - 0.5 teaspoon each nutmeg and allspice
+
+    - 1 cup ground walnuts
+
+    - 2 apples, cored, peeled, and cut into quarters
+
+    - Water (0.25 cup; 0.75 cup)
+
+    - Apricot jam
+
+
+    1. Preheat oven to 325&deg;; grease a 9-inch tube pan.
+
+    2. Beat egg whites, gradually adding 0.25 cup sugar, until stiff. Set aside.
+
+    3. Beat yolks with 0.25 cup sugar. Add oil, 0.5 cup honey, and 0.25 cup water.
+
+    4. Sift together flour, baking soda, baking powder, salt, cinnamon, ginger, nutmeg, and allspice. Add to yolks and blend well. Stir in walnuts and lemon rind.
+
+    5. Grate (or chop in food processor) 5 of the 8 apple quarters into the yolk mixture. Fold in egg whites.
+
+    6. Pour batter into pan and bake for 1 hour.
+
+    7. While cake is baking, mix together in a saucepan the remaining 1 cup sugar, 0.25 cup honey, 2 tablespoons lemon juice, and 0.75 cup water. Cut the remaining 3 apple quarters into a total of 12 slices and place in saucepan.
+
+    8. Bring mixture to a boil and simmer until the apple slices can be pierced with a fork, but are not too soft.
+
+    9. Remove syrup from heat and turn apple slices over; they will continue to cook in the syrup.
+
+    10. About 10 minutes before the end of the baking time, remove apple slices from syrup and set aside. Bring syrup to a boil again and keep it simmering until the cake tests done.
+
+    11. Remove the cake from the oven and put it (still in the pan) on a plate or tray. Slide a spatula around the circumference of the cake and pour the syrup over the cake. The syrup should be absorbed in a few minutes. Carefully remove cake from pan.
+
+    12. Arrange the apple slices on top of the cake.
+
+    13. Using the same saucepan that the syrup was cooked in, bring the apricot jam just to the boiling point. Brush over the top and sides of cake.'
+  keywords:
+  - desserts
+  - cakes
+  - apples
+  - honey
+  - walnuts
+- title: Sponge Cake
+  slug: sponge-cake
+  subtitle_or_note: null
+  section: baked-goods-desserts
+  ingredients:
+  - item: cake flour
+    quantity: 1.5
+    unit: cups
+    notes: null
+  - item: salt
+    quantity: 0
+    unit: null
+    notes: amount not specified
+  - item: eggs
+    quantity: 8
+    unit: null
+    notes: separated
+  - item: sugar
+    quantity: 1.5
+    unit: cups
+    notes: sifted
+  - item: lemon
+    quantity: 1
+    unit: null
+    notes: rind and juice
+  text: '- 1.5 cups cake flour
+
+    - Salt
+
+    - 8 eggs, separated
+
+    - 1.5 cups sugar, sifted
+
+    - Rind and juice of lemon
+
+
+    1. Preheat oven to 325&deg;.
+
+    2. Sift the flour and salt together three times.
+
+    3. Beat whites until stiff. Add sugar gradually.
+
+    4. Beat yolks until light. Add juice and rind. Beat until very thick.
+
+    5. Fold the yolk mixture into the whites. Then fold in the flour mixture.
+
+    6. Pour into an ungreased tube pan.
+
+    7. Bake one hour at 325&deg; until the cake springs back.
+
+    8. Turn over immediately. Let cool one hour.
+
+    9. Take knife and carefully cut around sides and lift up pan to release cake.'
+  keywords:
+  - cake
+  - dessert
+  - eggs
+  - lemon
+  - sponge cake
+- title: Passover Chocolate Nut Sponge
+  slug: passover-chocolate-nut-sponge
+  subtitle_or_note: null
+  section: baked-goods-desserts
+  ingredients:
+  - item: eggs
+    quantity: 9
+    unit: null
+    notes: separated
+  - item: sugar
+    quantity: 1
+    unit: cup
+    notes: divided
+  - item: orange
+    quantity: 1
+    unit: null
+    notes: grated rind
+  - item: orange
+    quantity: 1
+    unit: null
+    notes: juice
+  - item: salt
+    quantity: 1
+    unit: pinch
+    notes: null
+  - item: potato starch
+    quantity: 2
+    unit: Tb
+    notes: place in a 0.5-cup measure before adding the cake meal
+  - item: cake meal
+    quantity: 6
+    unit: Tb
+    notes: enough to fill a 0.5-cup measure to the top after adding the potato starch
+  - item: walnuts
+    quantity: 1.5
+    unit: cups
+    notes: chopped
+  - item: bitter chocolate
+    quantity: 6
+    unit: oz
+    notes: grated
+  text: '- 9 eggs, separated
+
+    - 1 cup sugar, divided
+
+    - Grated rind of 1 orange
+
+    - Juice of 1 orange
+
+    - Pinch of salt
+
+    - 2 Tb potato starch in a 0.5-cup measure; then fill the measure to the top with cake meal
+
+    - 1.5 cups chopped walnuts
+
+    - 6 oz grated bitter chocolate
+
+
+    1. Preheat the oven to 325&deg;.
+
+    2. In one bowl, beat the whites until very stiff. Add half of the sugar slowly and beat until a meringue forms.
+
+    3. In another bowl, beat the yolks until thick.
+
+    4. Add the orange rind, juice, salt, and remaining sugar to the egg yolks. Beat until very thick.
+
+    5. Fold the yolks into the beaten whites. Fold in the cake meal and potato starch mixture, walnuts, and chocolate. Pour into an ungreased tube pan. Bake until the cake springs back, 50-70 minutes.
+
+    6. Turn over immediately and let cool for 1 hour.
+
+    7. Using a knife, carefully cut around the sides and lift up the pan.'
+  keywords:
+  - Passover
+  - cake
+  - chocolate
+  - walnuts
+  - sponge cake
+- title: Mocha Sponge Cake
+  slug: mocha-sponge-cake
+  subtitle_or_note: null
+  section: baked-goods-desserts
+  ingredients:
+  - item: eggs
+    quantity: 6
+    unit: null
+    notes: or 8; separated
+  - item: sugar
+    quantity: 2
+    unit: cups
+    notes: divided
+  - item: coffee
+    quantity: 10
+    unit: Tb
+    notes: hot; divided (0.5 cup + 2 Tb)
+  - item: flour
+    quantity: 2
+    unit: cups
+    notes: null
+  - item: baking powder
+    quantity: 2
+    unit: tsp
+    notes: heaping
+  - item: salt
+    quantity: 0.25
+    unit: tsp
+    notes: null
+  text: '- 6–8 eggs, separated
+
+    - 2 cups sugar, divided
+
+    - 10 Tb hot coffee (0.5 cup + 2 Tb), divided
+
+    - 2 cups flour
+
+    - 2 heaping tsp baking powder
+
+    - 0.25 tsp salt
+
+
+    1. Preheat oven to 350&deg;. Grease two 12-inch layer pans.
+
+    2. Combine one cup of sugar with egg yolks and beat well.
+
+    3. Add one half of the coffee and beat. Add the rest of the coffee and sugar.
+
+    4. Beat for five minutes, until very creamy.
+
+    5. Meanwhile, sift together the flour, baking powder and salt.
+
+    6. Fold one half of the flour mixture into batter.
+
+    7. Beat egg whites until stiff and fold into batter.
+
+    8. Fold in the rest of the flour.
+
+    9. Pour into the prepared layer pans.
+
+    10. Bake approximately 30 minutes at 350&deg;.'
+  keywords:
+  - cake
+  - sponge cake
+  - mocha
+  - coffee
+  - dessert
+- title: Whipped Cream Log/Jelly Roll
+  slug: whipped-cream-log-jelly-roll
+  subtitle_or_note: null
+  section: baked-goods-desserts
+  ingredients:
+  - item: eggs
+    quantity: 4
+    unit: null
+    notes: For small jelly roll pan
+  - item: sugar
+    quantity: 0.75
+    unit: cup
+    notes: For small jelly roll pan
+  - item: cake flour
+    quantity: 0.75
+    unit: cup
+    notes: No baking powder; for small jelly roll pan
+  - item: baking powder
+    quantity: 0.75
+    unit: tsp
+    notes: For small jelly roll pan
+  - item: vanilla
+    quantity: 1
+    unit: tsp
+    notes: For cake; small jelly roll pan
+  - item: salt
+    quantity: 1
+    unit: pinch
+    notes: For small jelly roll pan
+  - item: strawberries, sliced bananas, or jelly/jam
+    quantity: 0
+    unit: null
+    notes: Choose one; amount not specified; for small jelly roll pan
+  - item: heavy cream
+    quantity: 1
+    unit: pint
+    notes: For small jelly roll pan
+  - item: confectioner's sugar
+    quantity: 0
+    unit: null
+    notes: For small jelly roll pan; to taste and for dusting
+  - item: vanilla
+    quantity: 0
+    unit: null
+    notes: For whipped cream; small jelly roll pan; to taste
+  - item: eggs
+    quantity: 5
+    unit: null
+    notes: For large jelly roll pan
+  - item: sugar
+    quantity: 1
+    unit: cup
+    notes: For large jelly roll pan
+  - item: cake flour
+    quantity: 1
+    unit: cup
+    notes: No baking powder; for large jelly roll pan
+  - item: baking powder
+    quantity: 1
+    unit: tsp
+    notes: For large jelly roll pan
+  - item: vanilla
+    quantity: 1.5
+    unit: tsp
+    notes: For cake; large jelly roll pan
+  - item: salt
+    quantity: 0
+    unit: null
+    notes: For large jelly roll pan; amount not specified
+  - item: strawberries, bananas, or jelly/jam
+    quantity: 0
+    unit: null
+    notes: Choose one; amount not specified; for large jelly roll pan
+  - item: heavy cream
+    quantity: 1.5
+    unit: pints
+    notes: For large jelly roll pan
+  - item: confectioner's sugar
+    quantity: 0
+    unit: null
+    notes: For large jelly roll pan; to taste and for dusting
+  - item: vanilla
+    quantity: 0
+    unit: null
+    notes: For whipped cream; large jelly roll pan; to taste
+  - item: lemon juice
+    quantity: 0
+    unit: null
+    notes: For dipping bananas to prevent browning; amount not specified
+  - item: walnuts
+    quantity: 0
+    unit: null
+    notes: Optional; especially good with bananas; amount not specified
+  text: '## Ingredients
+
+
+    ### Small Jelly Roll Pan
+
+
+    - 4 eggs
+
+    - 0.75 cup sugar
+
+    - 0.75 cup cake flour (no baking powder)
+
+    - 0.75 tsp baking powder
+
+    - 1 tsp vanilla
+
+    - Pinch of salt
+
+    - Strawberries, sliced bananas, or jelly/jam of your choice
+
+    - 1 pint heavy cream
+
+    - Confectioner''s sugar
+
+    - Vanilla
+
+
+    ### Large Jelly Roll Pan
+
+
+    - 5 eggs
+
+    - 1 cup sugar
+
+    - 1 cup cake flour (no baking powder)
+
+    - 1 tsp baking powder
+
+    - 1.5 tsp vanilla
+
+    - Salt
+
+    - Strawberries, bananas, or jelly/jam
+
+    - 1.5 pints heavy cream
+
+    - Confectioner''s sugar
+
+    - Vanilla
+
+
+    ## Directions
+
+
+    1. Preheat oven to 400&deg;; grease a jelly roll pan and then line with wax paper extended over the sides; grease the wax paper.
+
+    2. Beat the eggs for five minutes. Add sugar and beat for another five minutes. Batter should be very thick and creamy.
+
+    3. Mix flour with the baking powder; fold it into the thick egg mixture very slowly. Add the vanilla and salt.
+
+    4. Pour batter into prepared jelly roll pan and bake in a 400&deg; oven for 12–15 minutes (the cake will spring back when carefully touched with your hand).
+
+    5. While the cake is baking, get a tea towel and spread it with confectioner''s sugar.
+
+    6. Immediately remove the cake from the oven and trim off the crispy edges around the sides (a great treat to eat). Then, turn the hot cake over onto the tea towel and peel off the wax paper.
+
+    7. Use the towel to roll up the cake carefully, beginning with the long edge. (The folded edge should be placed on the bottom). Let the cake cool.
+
+    8. When the cake has cooled, unroll and fill and decorate as desired.
+
+
+    ## Whipped Cream Roll
+
+
+    1. Prepare the fruit: Slice strawberries for the center but reserve whole ones for decorating; if strawberries are not in season, slice bananas (dip in lemon juice to stop from browning).
+
+    2. Whip the cream and add confectioner''s sugar and vanilla to taste. (May always reminds me to put the beaters and bowl into the freezer for awhile to whip the cream faster).
+
+    3. Spread half of the whipped cream over the open roll. Distribute sliced fruit (walnuts also go nice with bananas).
+
+    4. Carefully roll up like a log, again from the long edge, using the tea towel to help.
+
+    5. Place on platter and spread remaining whipped cream over the roll. Decorate with whole strawberries or bananas and nuts.
+
+    6. Serve immediately if possible!
+
+
+    ## For Jelly Roll
+
+
+    1. Fill the unrolled log with jelly/jam of your choice.
+
+    2. Roll up the log along the long edge, using the tea towel to help.
+
+    3. Place onto a serving platter and sprinkle confectioner''s sugar over the top for decoration (through a sieve or small strainer works best).'
+  keywords:
+  - cake
+  - jelly roll
+  - whipped cream
+  - dessert
+  - strawberries
+- title: Cheesecake Squares
+  slug: cheesecake-squares
+  subtitle_or_note: null
+  section: baked-goods-desserts
+  ingredients:
+  - item: butter
+    quantity: 10
+    unit: Tb
+    notes: soft, for crust
+  - item: brown sugar
+    quantity: 0.67
+    unit: cup
+    notes: for crust
+  - item: flour
+    quantity: 2
+    unit: cups
+    notes: for crust
+  - item: nuts
+    quantity: 0.5
+    unit: cup
+    notes: chopped, for crust
+  - item: sugar
+    quantity: 1
+    unit: cup
+    notes: for filling
+  - item: cream cheese
+    quantity: 2
+    unit: 8-ounce packages
+    notes: null
+  - item: eggs
+    quantity: 2
+    unit: null
+    notes: null
+  - item: vanilla
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: flour
+    quantity: 2
+    unit: Tb
+    notes: for filling
+  - item: milk
+    quantity: 0.25
+    unit: cup
+    notes: null
+  - item: lemon juice
+    quantity: 2
+    unit: Tb
+    notes: null
+  text: '## Crust
+
+
+    - 10 Tb soft butter
+
+    - 0.67 cup brown sugar
+
+    - 2 cups flour
+
+    - 0.5 cup chopped nuts
+
+
+    ## Filling
+
+
+    - 1 cup sugar
+
+    - 2 8-ounce packages cream cheese
+
+    - 2 eggs
+
+    - 1 tsp vanilla
+
+    - 2 Tb flour
+
+    - 0.25 cup milk
+
+    - 2 Tb lemon juice
+
+
+    1. Preheat oven to 350&deg;.
+
+    2. Cream the butter and brown sugar; blend the flour and nuts and mix in.
+
+    3. Measure 1 cup of mixture and put aside.
+
+    4. Press the remaining crust mixture into a 9-by-13-inch pan.
+
+    5. Bake for 12 minutes in a 350&deg; oven.
+
+    6. Blend the sugar and cream cheese.
+
+    7. Add the remaining ingredients and beat well.
+
+    8. Spread over crust and top with reserved crust mixture. Bake for 25 minutes.'
+  keywords:
+  - cheesecake
+  - dessert
+  - bars
+  - cream cheese
+  - nuts
+- title: Cheesecake
+  slug: cheesecake
+  subtitle_or_note: From Aunt Shirley.
+  section: baked-goods-desserts
+  ingredients:
+  - item: butter
+    quantity: 3
+    unit: Tb
+    notes: melted
+  - item: sugar
+    quantity: 0.5
+    unit: cup
+    notes: null
+  - item: cinnamon
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: Zwieback crumbs
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: Cornflake crumbs
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: cream cheese
+    quantity: 1.5
+    unit: lbs
+    notes: null
+  - item: eggs
+    quantity: 6
+    unit: null
+    notes: separated
+  - item: sugar
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: sour cream
+    quantity: 1
+    unit: pint
+    notes: null
+  - item: lemon
+    quantity: 1
+    unit: null
+    notes: juice and rind
+  - item: vanilla
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: flour
+    quantity: 0.25
+    unit: cup
+    notes: null
+  - item: salt
+    quantity: 1
+    unit: dash
+    notes: null
+  text: '## Crust
+
+
+    - 3 Tb butter, melted
+
+    - 0.5 cup sugar
+
+    - 1 tsp cinnamon
+
+    - 1 cup Zwieback crumbs
+
+    - 1 cup Cornflake crumbs
+
+
+    ## Cake
+
+
+    - 1.5 lbs cream cheese
+
+    - 6 eggs, separated
+
+    - 1 cup sugar
+
+    - 1 pint sour cream
+
+    - Juice and rind of one lemon
+
+    - 1 tsp vanilla
+
+    - 0.25 cup flour
+
+    - Dash of salt
+
+
+    1. Mix crust ingredients together. Line the bottom of spring form pan with them, leaving some for the top.
+
+    2. Preheat oven to 350&deg;.
+
+    3. Beat whites until stiff.
+
+    4. Beat the yolks and add sugar, sour cream, lemon and vanilla.
+
+    5. Sift the flour and salt together and add to the egg mixture. Add all remaining ingredients and the beaten egg whites.
+
+    6. Put the batter on top of crumbs. Put remaining crumbs on top.
+
+    7. Bake one hour at 350&deg;. Let set awhile before removing from oven.'
+  keywords:
+  - cheesecake
+  - dessert
+  - cream cheese
+  - lemon
+  - baked
+- title: Better Than the World's Best Cheesecake
+  slug: better-than-the-worlds-best-cheesecake
+  subtitle_or_note: From Lynn. Must be made the day before serving.
+  section: baked-goods-desserts
+  ingredients:
+  - item: graham cracker crumbs
+    quantity: 2
+    unit: cups
+    notes: for crust
+  - item: cinnamon
+    quantity: 1
+    unit: tsp
+    notes: for crust
+  - item: sugar
+    quantity: 0.375
+    unit: cups
+    notes: for crust; equivalent to 0.25 cup plus 2 tablespoons
+  - item: butter
+    quantity: 0.25
+    unit: lb
+    notes: melted
+  - item: eggs
+    quantity: 4
+    unit: null
+    notes: separated
+  - item: cream cheese
+    quantity: 2
+    unit: lb
+    notes: not whipped, at room temperature
+  - item: sugar
+    quantity: 1
+    unit: cup
+    notes: for filling
+  - item: fresh lemon juice
+    quantity: 1
+    unit: Tb
+    notes: for filling
+  - item: vanilla
+    quantity: 1
+    unit: tsp
+    notes: for filling
+  - item: cinnamon
+    quantity: 1
+    unit: dash
+    notes: heavy dash, for filling
+  - item: sour cream
+    quantity: 1.5
+    unit: cups
+    notes: for topping
+  - item: vanilla
+    quantity: 0.5
+    unit: tsp
+    notes: for sour cream topping
+  - item: sugar
+    quantity: 2
+    unit: Tb
+    notes: for sour cream topping
+  - item: salt
+    quantity: 1
+    unit: dash
+    notes: for sour cream topping
+  - item: strawberries
+    quantity: 1
+    unit: pint
+    notes: hulled and mashed with a fork, for sauce
+  - item: fresh lemon juice
+    quantity: 0.5
+    unit: tsp
+    notes: for strawberry sauce
+  - item: sugar
+    quantity: 2
+    unit: Tb
+    notes: for strawberry sauce
+  text: '### Crust
+
+
+    - 2 cups graham cracker crumbs
+
+    - 1 tsp cinnamon
+
+    - 0.25 cup + 2 Tb sugar
+
+    - 0.25 lb butter, melted
+
+
+    ### Filling
+
+
+    - 4 eggs, separated
+
+    - 2 lb cream cheese (not whipped), at room temperature
+
+    - 1 cup sugar
+
+    - 1 Tb fresh lemon juice
+
+    - 1 tsp vanilla
+
+    - Heavy dash of cinnamon
+
+
+    ### Sour Cream Topping
+
+
+    - 1.5 cups sour cream
+
+    - 0.5 tsp vanilla
+
+    - 2 Tb sugar
+
+    - Dash of salt
+
+
+    1. Mix all crust ingredients together in bowl and use to line bottom and sides of a 9-inch springform pan that has been sprayed with vegetable spray oil (a.k.a. Pam). Make sure to press crumbs firmly into a crust.
+
+    2. Preheat oven to 350&deg;.
+
+    3. Whip egg whites until stiff, but not dry. Put aside in another bowl.
+
+    4. In same bowl used to whip egg whites, beat egg yolks until light and fluffy (about 5 minutes).
+
+    5. Add sugar and blend well. Add 0.5 lb cream cheese and lemon juice. Beat 5 minutes.
+
+    6. Add 0.5 lb cream cheese and vanilla. Beat 5 minutes. Add 0.5 lb cream cheese and cinnamon. Beat 5 minutes.
+
+    7. Add 0.5 lb cream cheese and beat 5 minutes. (It''s very important to beat 5 minutes after each addition of cream cheese.)
+
+    8. Fold egg whites into cheese batter thoroughly.
+
+    9. Pour into lined pan.
+
+    10. Bake 45 minutes at 350&deg;.
+
+    11. While baking, combine all sour cream topping ingredients well.
+
+    12. After 45 minutes of baking, remove cake from oven and pour sour cream topping over it. Bake 5 minutes longer.
+
+    13. Let cool in oven with heat turned off and oven door open.
+
+    14. Refrigerate overnight and serve plain or with fruit sauce of your choosing.
+
+
+    This cheesecake really doesn''t need a topping or sauce. But if you insist, I''ve used the following:
+
+
+    ### Fresh Strawberry Sauce
+
+
+    - 1 pint strawberries, hulled and mashed with a fork
+
+    - 0.5 tsp fresh lemon juice
+
+    - 2 Tb sugar
+
+
+    Combine all ingredients well and allow to macerate for at least 5 minutes (or for several hours) before serving.'
+  keywords:
+  - cheesecake
+  - dessert
+  - cream cheese
+  - make-ahead
+  - strawberry sauce
+- title: Sour Cream Coffee Cake
+  slug: sour-cream-coffee-cake
+  subtitle_or_note: From Aunt Shirley.
+  section: baked-goods-desserts
+  ingredients:
+  - item: margarine or butter
+    quantity: 0.25
+    unit: lb
+    notes: null
+  - item: sugar
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: eggs
+    quantity: 2
+    unit: null
+    notes: null
+  - item: Wondra flour
+    quantity: 2
+    unit: cups
+    notes: null
+  - item: baking powder
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: baking soda
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: vanilla
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: sour cream
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: sugar
+    quantity: 0.5
+    unit: cup
+    notes: topping
+  - item: nuts
+    quantity: 1
+    unit: cup
+    notes: chopped, for topping
+  - item: brown sugar
+    quantity: 2
+    unit: Tb
+    notes: topping
+  - item: cinnamon
+    quantity: 1
+    unit: Tb
+    notes: topping
+  text: '- 0.25 lb margarine or butter
+
+    - 1 cup sugar
+
+    - 2 eggs
+
+    - 2 cups Wondra flour
+
+    - 1 tsp baking powder
+
+    - 1 tsp baking soda
+
+    - 1 tsp vanilla
+
+    - 1 cup sour cream
+
+
+    ## Topping
+
+
+    - 0.5 cup sugar
+
+    - 1 cup chopped nuts
+
+    - 2 Tb brown sugar
+
+    - 1 Tb cinnamon
+
+
+    1. Preheat oven to 375&deg;.
+
+    2. Cream butter and add sugar.
+
+    3. Add eggs and remaining ingredients.
+
+    4. Put topping ingredients into a small bowl and stir together.
+
+    5. Put half of the batter into a spring form pan and sprinkle with half of the topping.
+
+    6. Put in the remaining batter and add balance of topping. Press with back of spoon.
+
+    7. Bake at 375&deg; for 50 minutes.'
+  keywords:
+  - coffee cake
+  - cakes
+  - sour cream
+  - dessert
+  - nuts
+- title: Sour Cream Coffee Cake
+  slug: sour-cream-coffee-cake
+  subtitle_or_note: Marcia's Book Club's favorite.
+  section: baked-goods-desserts
+  ingredients:
+  - item: butter
+    quantity: 0.25
+    unit: lb
+    notes: null
+  - item: sugar
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: sour cream
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: baking soda
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: eggs
+    quantity: 2
+    unit: null
+    notes: null
+  - item: flour
+    quantity: 1.5
+    unit: cups
+    notes: null
+  - item: baking powder
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: butter
+    quantity: 2
+    unit: tbsp
+    notes: for topping
+  - item: sugar
+    quantity: 0.5
+    unit: cup
+    notes: for topping
+  - item: pecans
+    quantity: 4
+    unit: tbsp
+    notes: crushed, for topping
+  - item: flour
+    quantity: 0.33
+    unit: cup
+    notes: for topping
+  text: '### Cake
+
+
+    - 0.25 lb butter
+
+    - 1 cup sugar
+
+    - 1 cup sour cream
+
+    - 1 tsp baking soda
+
+    - 2 eggs
+
+    - 1.5 cups flour
+
+    - 1 tsp baking powder
+
+
+    ### Topping
+
+
+    - 2 tbsp butter
+
+    - 0.5 cup sugar
+
+    - 4 tbsp crushed pecans
+
+    - 0.33 cup flour
+
+
+    1. Preheat oven to 350&deg;; grease an 8-inch square baking pan.
+
+    2. Cream together butter and sugar.
+
+    3. Add baking soda to sour cream. Add to the creamed butter and sugar. Add the eggs.
+
+    4. Sift flour and baking powder together and then add this to the mixture.
+
+    5. Mix together all topping ingredients. Stir half of this into the batter.
+
+    6. Pour batter into baking pan. Put the remaining topping on top.
+
+    7. Bake in a 350&deg; oven for 40-45 minutes.'
+  keywords:
+  - coffee cake
+  - cake
+  - sour cream
+  - pecans
+  - dessert
+- title: Sour Cream Pound Cake
+  slug: sour-cream-pound-cake
+  subtitle_or_note: null
+  section: baked-goods-desserts
+  ingredients:
+  - item: flour
+    quantity: 3
+    unit: cups
+    notes: sifted
+  - item: baking soda
+    quantity: 0.25
+    unit: tsp
+    notes: null
+  - item: salt
+    quantity: 0.5
+    unit: tsp
+    notes: separated
+  - item: eggs
+    quantity: 6
+    unit: null
+    notes: separated
+  - item: sugar
+    quantity: 3
+    unit: cups
+    notes: null
+  - item: butter
+    quantity: 2
+    unit: sticks
+    notes: null
+  - item: vanilla
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: sour cream
+    quantity: 1
+    unit: cup
+    notes: null
+  text: '- 3 cups flour, sifted
+
+    - 0.25 tsp baking soda
+
+    - 0.5 tsp salt, separated
+
+    - 6 eggs, separated
+
+    - 3 cups sugar
+
+    - 2 sticks butter
+
+    - 1 tsp vanilla
+
+    - 1 cup sour cream
+
+
+    1. Preheat oven to 325&deg;. Grease and flour a 10-inch tube pan.
+
+    2. Sift flour and baking soda together three times.
+
+    3. Add 0.25 tsp salt to egg whites and beat until stiff.
+
+    4. Cream butter and sugar until light. Add remaining 0.25 tsp salt and vanilla. Add egg yolks, one at a time, beating well after each addition.
+
+    5. Add flour alternately with sour cream.
+
+    6. Fold in egg whites.
+
+    7. Pour batter into prepared pan and bake for 1 hour 15 minutes at 325&deg;.'
+  keywords:
+  - pound cake
+  - cake
+  - dessert
+  - sour cream
+  - butter
+- title: Mocha Pound Cake
+  slug: mocha-pound-cake
+  subtitle_or_note: 'From Lynn. I served this once to Mom, and she gave it the highest compliment: she asked for the recipe.'
+  section: baked-goods-desserts
+  ingredients:
+  - item: eggs
+    quantity: 5
+    unit: null
+    notes: null
+  - item: sugar
+    quantity: 3
+    unit: cups
+    notes: null
+  - item: mayonnaise
+    quantity: 1.5
+    unit: cups
+    notes: null
+  - item: vanilla
+    quantity: 2
+    unit: tsp
+    notes: null
+  - item: flour
+    quantity: 2
+    unit: cups
+    notes: unsifted
+  - item: cocoa powder
+    quantity: 1
+    unit: cup
+    notes: unsweetened
+  - item: baking powder
+    quantity: 0.5
+    unit: tsp
+    notes: null
+  - item: baking soda
+    quantity: 0.5
+    unit: tsp
+    notes: null
+  - item: salt
+    quantity: 0.25
+    unit: tsp
+    notes: null
+  - item: instant coffee powder
+    quantity: 2
+    unit: Tb
+    notes: or less
+  - item: very hot water
+    quantity: 0.25
+    unit: cup
+    notes: null
+  - item: buttermilk or sour milk
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: confectioners' sugar or whipped cream
+    quantity: 0
+    unit: null
+    notes: optional; amount as desired
+  text: '- 5 eggs
+
+    - 3 cups sugar
+
+    - 1.5 cups mayonnaise
+
+    - 2 tsp vanilla
+
+    - 2 cups unsifted flour
+
+    - 1 cup unsweetened cocoa powder
+
+    - 0.5 tsp baking powder
+
+    - 0.5 tsp baking soda
+
+    - 0.25 tsp salt
+
+    - 2 Tb instant coffee powder (or less)
+
+    - 0.25 cup very hot water
+
+    - 1 cup buttermilk or sour milk
+
+    - Confectioners'' sugar or whipped cream (optional)
+
+
+    1. Grease and flour a 10-inch tube pan or two 9-by-5-by-3-inch loaf pans. If using a tube pan with a removable bottom, put aluminum foil on the pan''s outside bottom to catch drips. Preheat the oven to 325&deg;.
+
+    2. Beat the eggs, sugar, mayonnaise, and vanilla in a large bowl on high speed for about 4 minutes, or until light and fluffy.
+
+    3. Sift together the flour, cocoa, baking powder, baking soda, and salt.
+
+    4. Dissolve the coffee in the hot water. Stir into the buttermilk until well mixed.
+
+    5. Reduce the mixer speed to low; add the flour mixture alternately with the coffee mixture to the egg mixture, beating just until well blended. The batter will be very liquid. Pour the batter into the prepared pan(s).
+
+    6. Bake on the center rack of the oven for 1 hour and 15 minutes for the tube pan, 50-60 minutes for the loaf pans, or until a cake tester inserted in the center comes out clean.
+
+    7. Cool in the pan(s) for 10 minutes. Remove from the pan(s). Cool completely on a wire rack. If desired, sprinkle with confectioners'' sugar or serve with slightly sweetened whipped cream (my favorite, of course).
+
+
+    This cake freezes well.'
+  keywords:
+  - cakes
+  - pound cake
+  - chocolate
+  - coffee
+  - mayonnaise
+- title: Apple Crumb Cake
+  slug: apple-crumb-cake
+  subtitle_or_note: From Dora Mintz. We found this recipe in Mom's file. It looks really good!
+  section: baked-goods-desserts
+  ingredients:
+  - item: sugar
+    quantity: 0.5
+    unit: cup
+    notes: for cake
+  - item: butter
+    quantity: 0.25
+    unit: cup
+    notes: for cake
+  - item: eggs
+    quantity: 2
+    unit: null
+    notes: beaten
+  - item: flour
+    quantity: 2.5
+    unit: cups
+    notes: for cake
+  - item: baking powder
+    quantity: 2
+    unit: tsp
+    notes: null
+  - item: salt
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: apples
+    quantity: 4
+    unit: lbs
+    notes: peeled and sliced
+  - item: sugar
+    quantity: 1
+    unit: cup
+    notes: for filling
+  - item: lemon juice
+    quantity: 0.5
+    unit: cup
+    notes: null
+  - item: sugar
+    quantity: 0
+    unit: null
+    notes: for topping; amount not specified
+  - item: flour
+    quantity: 0
+    unit: null
+    notes: for topping; amount not specified
+  - item: cinnamon
+    quantity: 0
+    unit: null
+    notes: for topping; amount not specified
+  - item: butter
+    quantity: 0
+    unit: null
+    notes: for topping; amount not specified
+  text: '### Cake
+
+
+    - 0.5 cup sugar
+
+    - 0.25 cup butter
+
+    - 2 eggs, beaten
+
+    - 2.5 cups flour
+
+    - 2 tsp baking powder
+
+    - 1 tsp salt
+
+
+    ### Filling
+
+
+    - 4 lbs apples, peeled and sliced
+
+    - 1 cup sugar
+
+    - 0.5 cup lemon juice
+
+
+    ### Topping
+
+
+    Make crumbs of sugar, flour, cinnamon and butter.
+
+
+    1. Preheat oven to 350&deg;.
+
+    2. Cream butter and sugar.
+
+    3. Add beaten eggs.
+
+    4. Sift flour, salt and baking powder together; add to mixture.
+
+    5. Roll out a little more than half of the mixture and place into a 9-inch greased square pan.
+
+    6. Mix together the fruit filling ingredients and then pour into the pan.
+
+    7. Roll out rest of dough and cover apples.
+
+    8. Cover with the crumb topping.
+
+    9. Bake in a 350&deg; oven for one hour.'
+  keywords:
+  - cake
+  - apple cake
+  - dessert
+  - apples
+  - crumb topping
+- title: Dark Orange Cake
+  slug: dark-orange-cake
+  subtitle_or_note: From Lynn. This is a great cake, even if it's not chocolate.
+  section: baked-goods-desserts
+  ingredients:
+  - item: sugar
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: butter
+    quantity: 0.5
+    unit: cup
+    notes: null
+  - item: eggs
+    quantity: 2
+    unit: null
+    notes: null
+  - item: vanilla
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: all-purpose flour
+    quantity: 2
+    unit: cups
+    notes: null
+  - item: baking soda
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: baking powder
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: salt
+    quantity: 0.5
+    unit: tsp
+    notes: null
+  - item: buttermilk
+    quantity: 1
+    unit: cup
+    notes: at room temperature
+  - item: raisins
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: walnuts
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: orange
+    quantity: 1
+    unit: null
+    notes: whole, large navel or other seedless variety; cut into chunks
+  - item: confectioners' sugar
+    quantity: 2
+    unit: cups
+    notes: sifted
+  - item: butter
+    quantity: 2
+    unit: Tb
+    notes: softened; for frosting
+  - item: vanilla
+    quantity: 1
+    unit: tsp
+    notes: for frosting
+  - item: sour cream
+    quantity: 2
+    unit: Tb
+    notes: 2–3 Tb total; add enough to achieve a spreading consistency
+  - item: reserved orange mixture
+    quantity: 2
+    unit: Tb
+    notes: from preparing cake
+  text: '- 1 cup sugar
+
+    - 0.5 cup butter
+
+    - 2 eggs
+
+    - 1 tsp vanilla
+
+    - 2 cups all-purpose flour
+
+    - 1 tsp baking soda
+
+    - 1 tsp baking powder
+
+    - 0.5 tsp salt
+
+    - 1 cup buttermilk, at room temperature
+
+    - 1 cup raisins
+
+    - 1 cup walnuts
+
+    - 1 whole, large navel or other seedless orange, cut into chunks
+
+
+    ## Orange Frosting
+
+
+    - 2 cups sifted confectioners'' sugar
+
+    - 2 Tb butter, softened
+
+    - 1 tsp vanilla
+
+    - 2–3 Tb sour cream
+
+    - 2 Tb reserved orange mixture (from preparing cake)
+
+
+    1. Preheat oven to 325&deg;. Butter and flour a 13-by-9-by-2-inch cake pan or large bundt pan.
+
+    2. Cream sugar, butter, and eggs in a large bowl; add vanilla. Stir or sift together flour, baking soda, baking powder, and salt. Add flour mixture alternately with buttermilk to the creamed mixture, stirring well after each addition.
+
+    3. In a food processor, finely grind raisins, nuts, and orange (peel and all). Reserve 2 tablespoons of this mixture for the orange frosting. Add the remaining ground orange mixture to the batter.
+
+    4. Spread batter in prepared pan. Bake in a preheated oven for 40–50 minutes, or until a tester inserted near the center comes out clean. Cool in pan on a rack. Remove from pan.
+
+    5. Prepare orange frosting: beat confectioners'' sugar, butter, and vanilla. Add enough sour cream to achieve a spreading consistency. Stir in reserved ground orange mixture.
+
+    6. Spread frosting on cooled cake.'
+  keywords:
+  - cake
+  - dessert
+  - orange
+  - raisins
+  - walnuts
+- title: Devil's Food Cake
+  slug: devils-food-cake
+  subtitle_or_note: null
+  section: baked-goods-desserts
+  ingredients:
+  - item: sugar
+    quantity: 1.5
+    unit: cups
+    notes: null
+  - item: butter
+    quantity: 0.5
+    unit: cup
+    notes: null
+  - item: eggs
+    quantity: 2
+    unit: null
+    notes: null
+  - item: sour cream
+    quantity: 0.75
+    unit: cup
+    notes: null
+  - item: baking powder
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: baking soda
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: flour
+    quantity: 2
+    unit: cups
+    notes: sifted
+  - item: salt
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: vanilla
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: cocoa
+    quantity: 0.5
+    unit: cup
+    notes: Droste's
+  - item: water
+    quantity: 0.5
+    unit: cup
+    notes: hot
+  text: '- 1.5 cups sugar
+
+    - 0.5 cup butter
+
+    - 2 eggs
+
+    - 0.75 cup sour cream
+
+    - 1 tsp baking powder
+
+    - 1 tsp baking soda
+
+    - 2 cups sifted flour
+
+    - 1 tsp salt
+
+    - 1 tsp vanilla
+
+    - 0.5 cup Droste''s cocoa mixed with 0.5 cup hot water
+
+
+    1. Preheat oven to 350&deg;. Butter and flour two 8-inch round pans or one large oblong pan.
+
+    2. Cream the butter and sugar very well.
+
+    3. Beat in the eggs, one at a time. Add the sour cream and dry ingredients alternately. Add the cocoa mixture and vanilla last. Mix well.
+
+    4. Pour the batter into the greased pan or pans and bake for 30 minutes if using 2 pans, or 45 minutes if using the larger pan, or until a toothpick inserted into the cake comes out clean.
+
+    5. Finish with either a chocolate icing or a topping of whipped cream.'
+  keywords:
+  - cake
+  - chocolate
+  - dessert
+  - cocoa
+  - sour cream
+- title: Chocolate Icing and Dark Chocolate Frosting
+  slug: chocolate-icing-and-dark-chocolate-frosting
+  subtitle_or_note: null
+  section: baked-goods-desserts
+  ingredients:
+  - item: confectioners sugar
+    quantity: 1.5
+    unit: cups
+    notes: null
+  - item: butter or cream cheese
+    quantity: 0.33
+    unit: cup
+    notes: null
+  - item: milk
+    quantity: 1
+    unit: Tb
+    notes: null
+  - item: cocoa
+    quantity: 2
+    unit: Tb
+    notes: null
+  - item: coffee
+    quantity: 1
+    unit: Tb
+    notes: null
+  - item: vanilla
+    quantity: 0.5
+    unit: tsp
+    notes: null
+  - item: semi-sweet chocolate
+    quantity: 5
+    unit: ounces
+    notes: null
+  - item: sour cream
+    quantity: 0.5
+    unit: cup
+    notes: null
+  - item: salt
+    quantity: 0.125
+    unit: tsp
+    notes: null
+  text: '## Chocolate Icing
+
+
+    - 1.5 cups confectioners sugar
+
+    - 0.33 cup butter or cream cheese
+
+    - 1 Tb milk
+
+    - 2 Tb cocoa
+
+    - 1 Tb coffee
+
+    - 0.5 tsp vanilla
+
+
+    Multiply quantities for enough icing for filling sides and top.
+
+
+    1. Cream butter and sugar.
+
+    2. Add other ingredients, one at a time.
+
+    3. Thin out with more milk if necessary.
+
+
+    ## Dark Chocolate Frosting
+
+
+    - 5 ounces semi-sweet chocolate
+
+    - 0.5 cup sour cream
+
+    - 0.125 tsp salt
+
+
+    1. Melt chocolate in a double boiler.
+
+    2. Mix all ingredients together.
+
+
+    Covers 1 8-inch layer.'
+  keywords:
+  - chocolate
+  - icing
+  - frosting
+  - cake
+  - dessert
+- title: Smurf Cake
+  slug: smurf-cake
+  subtitle_or_note: From Lynn. Getting close to her fourth birthday, I asked Rachel what kind of cake she'd like for her party. She answered, "A Smurf cake." For those too old or too young to know about Smurfs, they were little blue cartoon characters, the preschool merchandising juggernaut of the early '80s. I told her I didn't know how to make a Smurf cake. This is the recipe she dictated to me. I've never tried to make it, but I think it proves there must be a baking gene that runs in the family.
+  section: baked-goods-desserts
+  ingredients:
+  - item: eggs
+    quantity: 2
+    unit: null
+    notes: null
+  - item: vanilla
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: flour
+    quantity: 2
+    unit: scoops
+    notes: null
+  - item: sugar
+    quantity: 1
+    unit: scoop
+    notes: null
+  - item: baking soda
+    quantity: 3
+    unit: tsp
+    notes: null
+  - item: water
+    quantity: 1
+    unit: part
+    notes: null
+  - item: milk
+    quantity: 2
+    unit: parts
+    notes: null
+  - item: sugar
+    quantity: 2
+    unit: cups
+    notes: for frosting
+  - item: cocoa
+    quantity: 1
+    unit: cup
+    notes: for frosting
+  - item: milk
+    quantity: 1
+    unit: null
+    notes: for frosting; amount given as "1 milk" in the recipe
+  - item: cherry
+    quantity: 1
+    unit: null
+    notes: for topping
+  text: '- 2 eggs
+
+    - 1 tsp vanilla
+
+    - 2 scoops flour
+
+    - 1 scoop sugar
+
+    - 3 tsp baking soda
+
+    - 1 part water
+
+    - 2 parts milk
+
+
+    Mix it all up. Put it in a pan. Put in oven for 5 minutes. (OK, four-year-olds don''t have a lot of patience.) Frost it with 2 cups sugar, 1 cup cocoa, and 1 milk. Put a cherry on top.'
+  keywords:
+  - cake
+  - birthday cake
+  - dessert
+  - chocolate frosting
+  - kid-friendly
+- title: Yeast Cake
+  slug: yeast-cake
+  subtitle_or_note: Includes rolls, rugelach, and babka.
+  section: baked-goods-desserts
+  ingredients:
+  - item: yeast
+    quantity: 2
+    unit: oz
+    notes: crumbled
+  - item: water
+    quantity: 1
+    unit: cup
+    notes: cold
+  - item: sugar
+    quantity: 1
+    unit: cup
+    notes: Plus additional sugar for fillings and toppings, amount not specified; use less sugar for dinner rolls
+  - item: salt
+    quantity: 1.5
+    unit: tsp
+    notes: Plus additional salt for butterflake rolls, amount not specified
+  - item: butter
+    quantity: 0.5
+    unit: lb
+    notes: softened and cut into pieces
+  - item: water
+    quantity: 1
+    unit: cup
+    notes: boiling
+  - item: eggs
+    quantity: 2
+    unit: null
+    notes: beaten
+  - item: flour
+    quantity: 6
+    unit: cups
+    notes: Plus additional flour for lightly flouring the pastry board, amount not specified
+  - item: butter
+    quantity: 0.5
+    unit: lb
+    notes: melted, for cinnamon rolls; also used for babka and dinner rolls, with additional butter for greasing pans and muffin tins, amounts not specified
+  - item: nuts
+    quantity: 0
+    unit: null
+    notes: Amount not specified; chopped, for fillings and preparing pans
+  - item: raisins
+    quantity: 0
+    unit: null
+    notes: Amount not specified; for fillings
+  - item: cinnamon
+    quantity: 0
+    unit: null
+    notes: Amount not specified; for fillings, pans, and toppings
+  - item: brown sugar
+    quantity: 0
+    unit: null
+    notes: Amount not specified; for sprinkling in the jelly roll pan
+  - item: egg yolk
+    quantity: 1
+    unit: null
+    notes: for glaze
+  - item: water
+    quantity: 1
+    unit: tbsp
+    notes: for glaze
+  - item: poppy seeds
+    quantity: 0
+    unit: null
+    notes: Amount not specified; for butterflake rolls
+  - item: coarse salt
+    quantity: 0
+    unit: null
+    notes: Amount not specified; for salt sticks
+  - item: caraway seeds
+    quantity: 0
+    unit: null
+    notes: Amount not specified; for salt sticks
+  text: '## Basic Dough
+
+
+    - 2 oz yeast
+
+    - 1 cup cold water
+
+    - 1 cup sugar
+
+    - 1.5 tsp salt
+
+    - 0.5 lb butter, softened and cut into pieces
+
+    - 1 cup boiling water
+
+    - 2 eggs, beaten
+
+    - 6 cups flour
+
+
+    1. Dissolve crumbled yeast in cold water.
+
+    2. Mix sugar, butter and salt together in a large bowl. Pour boiling water over this mixture and mix until most of butter is melted.
+
+    3. Add eggs; add dissolved yeast; stir in flour and mix thoroughly until dough is elastic.
+
+    4. Cover with tea towel and put in refrigerator overnight or until dough has doubled in bulk.
+
+
+    ## To Make Cinnamon Rolls
+
+
+    1. Prepare lots of chopped nuts, raisins, cinnamon and sugar.
+
+    2. Melt 0.5 lb of butter.
+
+    3. Lightly flour pastry board.
+
+    4. Butter a jelly roll pan and sprinkle with brown sugar, cinnamon and nuts.
+
+    5. Work with about 0.25 of the dough at a time; keep remainder of the dough in the fridge. Roll to about 0.375 inch thick.
+
+    6. Brush with melted butter; sprinkle with nuts, raisins, cinnamon and sugar (be generous with sugar).
+
+    7. Roll dough as for jelly roll.
+
+    8. Cut into 1.5 inch pieces.
+
+    9. Put cut side down on top of prepared pan. Let rise until light.
+
+    10. Preheat oven to 375&deg;.
+
+    11. Brush rolls with melted butter; sprinkle with cinnamon and sugar.
+
+    12. Bake for 20-25 minutes.
+
+    13. Turn out of pan immediately.
+
+
+    ## For Babka
+
+
+    1. Butter bundt pan, and sprinkle with cinnamon, sugar, and nuts.
+
+    2. After the basic dough has risen, follow the cinnamon roll recipe steps 5-8.
+
+    3. Preheat the oven to 350&deg;.
+
+    4. Layer the pieces in bundt pan, spreading with melted butter between layers.
+
+    5. Bake for 30-40 minutes.
+
+    6. Turn out of pan gently, while still warm.
+
+
+    ## For Rugelach
+
+
+    1. Roll dough to the same 0.375-inch thickness.
+
+    2. Cut into triangles.
+
+    3. Sprinkle with nuts, cinnamon, sugar, and raisins.
+
+    4. Roll from wide end.
+
+    5. Bake in 375&deg; oven, 20-25 minutes.
+
+
+    ## For Dinner Rolls
+
+
+    1. Make dough with less sugar.
+
+    2. For butterflake rolls, butter muffin tins. For each roll make three small balls, spread with butter, and sprinkle with salt. Put in muffin tin and sprinkle with poppy seeds.
+
+    3. For salt sticks, roll dough 0.5 inch thick, cut into triangles, spread with butter, roll from wide end. Sprinkle with coarse salt and caraway seeds.
+
+    4. Let rolls rise until double in bulk.
+
+    5. Preheat oven to 375&deg;.
+
+    6. When rolls have doubled their bulk, brush with glaze made by beating egg yolk with a tablespoon of water.
+
+    7. Bake until done.'
+  keywords:
+  - yeast dough
+  - cinnamon rolls
+  - rugelach
+  - babka
+  - dinner rolls
+- title: Sugar-Free Rugelach
+  slug: sugar-free-rugelach
+  subtitle_or_note: null
+  section: baked-goods-desserts
+  ingredients:
+  - item: butter
+    quantity: 0.5
+    unit: lb
+    notes: very cold
+  - item: cream cheese
+    quantity: 0.5
+    unit: lb
+    notes: very cold
+  - item: flour
+    quantity: 2
+    unit: cups
+    notes: null
+  - item: all-fruit jams
+    quantity: 0
+    unit: null
+    notes: Quantity not specified; use different jams for each third of dough.
+  text: '- 0.5 lb butter, very cold
+
+    - 0.5 lb cream cheese, very cold
+
+    - 2 cups flour
+
+    - All-fruit jams
+
+
+    1. Cut butter and cream cheese each into approximately 8 pieces. Put in food processor, with metal blade, with flour. Pulse until it begins to form a dough.
+
+    2. Take out. Use your hands to form a ball. Put onto floured board. Cut into thirds. Put two-thirds into fridge.
+
+    3. Form last third into a flat disk. Roll into a rectangle. Spread all-fruit jam thinly over three-quarters of the rectangle, leaving unjammed strip along one long edge.
+
+    4. Roll up dough tightly lengthwise starting at the jam edge. Spread very little jam over top of roll (seamed edge is the bottom).
+
+    5. With sharp knife cut into 1-inch pieces. Place on ungreased aluminum-foil-covered pan, upright, with seam side down.
+
+    6. Repeat with other thirds, using different jams.
+
+    7. Put uncooked rugelach, in pan, in fridge overnight or 4-6 hours.
+
+    8. Preheat oven to 375&deg;.
+
+    9. Bake for 10-15 minutes. They''re done when bottoms are light brown.'
+  keywords:
+  - rugelach
+  - cookies
+  - pastries
+  - sugar-free
+  - cream cheese
+- title: Pecan Rolls
+  slug: pecan-rolls
+  subtitle_or_note: From Mildred Walker, Jim's mother. She brought these rolls to a Karpen Thanksgiving at Jim and Harriet's in Wilton, where they were her contribution to the meal; May and Hilda insisted on getting the recipe.
+  section: baked-goods-desserts
+  ingredients:
+  - item: active dry yeast
+    quantity: 1
+    unit: pkg
+    notes: null
+  - item: water
+    quantity: 1.5
+    unit: cups
+    notes: warm, 105&deg;–115&deg;
+  - item: sugar
+    quantity: 0.67
+    unit: cups
+    notes: null
+  - item: salt
+    quantity: 1.5
+    unit: tsp
+    notes: null
+  - item: margarine
+    quantity: 0.67
+    unit: cups
+    notes: null
+  - item: eggs
+    quantity: 2
+    unit: null
+    notes: null
+  - item: mashed potatoes
+    quantity: 1
+    unit: cup
+    notes: lukewarm
+  - item: unbleached flour
+    quantity: 7
+    unit: cups
+    notes: use 7–7.5 cups total
+  - item: butter
+    quantity: 1
+    unit: cup
+    notes: for preparing the pans
+  - item: brown sugar
+    quantity: 1
+    unit: cup
+    notes: for preparing the pans
+  - item: pecan halves
+    quantity: 1
+    unit: cup
+    notes: for preparing the pans
+  - item: butter
+    quantity: 4
+    unit: Tb
+    notes: softened, for filling
+  - item: brown sugar
+    quantity: 0.5
+    unit: cup
+    notes: for filling
+  - item: cinnamon
+    quantity: 2
+    unit: tsp
+    notes: null
+  - item: chopped pecans
+    quantity: 0
+    unit: null
+    notes: optional; amount not specified
+  text: '## Basic Dough
+
+
+    - 1 pkg active dry yeast
+
+    - 1.5 cups warm water (105&deg;–115&deg;)
+
+    - 0.67 cups sugar
+
+    - 1.5 tsp salt
+
+    - 0.67 cups margarine
+
+    - 2 eggs
+
+    - 1 cup lukewarm mashed potatoes
+
+    - 7–7.5 cups unbleached flour
+
+
+    ## Topping
+
+
+    - 1 cup butter
+
+    - 1 cup brown sugar
+
+    - 1 cup pecan halves
+
+    - 4 Tb softened butter
+
+    - 0.5 cup brown sugar
+
+    - 2 tsp cinnamon
+
+    - Chopped pecans (optional)
+
+
+    ## To Prepare Basic Dough
+
+
+    1. Dissolve yeast in water.
+
+    2. Stir in sugar, margarine, potatoes, and four cups of flour. Beat until smooth.
+
+    3. Stir in remaining flour.
+
+    4. Knead on board for five minutes until elastic.
+
+    5. Grease a bowl and put in dough and turn over.
+
+    6. Refrigerate for eight hours or more. May be kept for five days.
+
+
+    ## Final Preparation
+
+
+    1. Preheat oven to 375&deg;.
+
+    2. Prepare two 13-by-9-by-2-inch pans by melting 0.5 cup butter in each pan and sprinkling with pecan halves and brown sugar.
+
+    3. Cut dough in half and roll into a 9-by-15-inch rectangle. Spread with softened butter, sugar, cinnamon, and optional chopped pecans.
+
+    4. Roll dough from the wide edge and pinch together.
+
+    5. Cut into 15 slices (1 inch thick each), and place cut side down on top of the pecan mixture in one pan (not too close). Cover and let rise for 45 minutes–1 hour, or until light.
+
+    6. Repeat steps 3–5 for the other half of dough.
+
+    7. Bake the rolls for 25–30 minutes at 375&deg; or until they turn brown.
+
+    8. Take out of oven and invert onto cookie sheets immediately. Remove the pans.'
+  keywords:
+  - pecan rolls
+  - sweet yeast rolls
+  - breakfast pastries
+  - brunch
+  - pecans
+- title: Challah
+  slug: challah
+  subtitle_or_note: From Aunt Ruth.
+  section: baked-goods-desserts
+  ingredients:
+  - item: sugar
+    quantity: 1
+    unit: tsp
+    notes: for the yeast mixture
+  - item: water
+    quantity: 0.5
+    unit: cup
+    notes: warm
+  - item: yeast
+    quantity: 1
+    unit: package
+    notes: null
+  - item: bread flour
+    quantity: 3
+    unit: cups
+    notes: null
+  - item: sugar
+    quantity: 0.25
+    unit: cup
+    notes: for the flour mixture
+  - item: salt
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: oil
+    quantity: 0.33
+    unit: cup
+    notes: null
+  - item: eggs
+    quantity: 2
+    unit: null
+    notes: null
+  - item: water
+    quantity: 0.25
+    unit: cup
+    notes: lukewarm
+  - item: egg yolk
+    quantity: 1
+    unit: null
+    notes: beaten, for brushing
+  - item: water
+    quantity: 1
+    unit: tsp
+    notes: beaten with the egg yolk
+  text: '- 1 tsp sugar
+
+    - 0.5 cup warm water
+
+    - 1 package yeast
+
+    - 3 cups bread flour
+
+    - 0.25 cup sugar
+
+    - 1 tsp salt
+
+    - 0.33 cup oil
+
+    - 2 eggs
+
+    - 0.25 cup lukewarm water
+
+    - 1 egg yolk, beaten with 1 tsp water
+
+
+    1. Mix together the first three ingredients to dissolve yeast well.
+
+    2. Mix together the flour, 0.25 cup sugar and salt.
+
+    3. Put it into the bowl of a food processor with the metal blade in place.
+
+    4. Pour the yeast mixture over the flour mixture and process for 12–15 seconds.
+
+    5. Mix together the 2 eggs, 0.33 cup oil and lukewarm water. Add this to the processor and beat for 30 seconds.
+
+    6. Knead the dough for 1–2 minutes. Place it in a greased bowl and let it rest for one hour.
+
+    7. Preheat oven to 325&deg;.
+
+    8. Separate the dough into three equal parts, shape and put on cookie sheet. Let the dough rise again.
+
+    9. Brush the challah with the egg yolk mixture and bake for 30–35 minutes.'
+  keywords:
+  - bread
+  - Jewish
+  - yeast bread
+  - egg bread
+  - food processor
+- title: Sadie Weil's Piscotches
+  slug: sadie-weils-piscotches
+  subtitle_or_note: From Aunt Ruth.
+  section: baked-goods-desserts
+  ingredients:
+  - item: eggs
+    quantity: 4
+    unit: null
+    notes: null
+  - item: sugar
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: oil
+    quantity: 3.25
+    unit: cups
+    notes: null
+  - item: flour
+    quantity: 4
+    unit: cups
+    notes: Use 4–5 cups, as needed
+  - item: baking powder
+    quantity: 2
+    unit: tsp
+    notes: null
+  - item: vanilla
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: cinnamon/sugar
+    quantity: 1
+    unit: null
+    notes: Amount not specified; for sprinkling on top
+  text: '- 4 eggs
+
+    - 1 cup sugar
+
+    - 3.25 cups oil
+
+    - 4–5 cups flour
+
+    - 2 tsp baking powder
+
+    - 1 tsp vanilla
+
+    - Cinnamon/sugar
+
+
+    1. Preheat oven to 375&deg;.
+
+    2. Beat the eggs and mix all of the remaining ingredients except the cinnamon/sugar together.
+
+    3. Roll the dough into a long rope about 0.5–0.75 inches in diameter. Cut into 3-inch pieces and cut in half again.
+
+    4. Twist the ropes into closed circles.
+
+    5. Bake in 375&deg; oven for 12 minutes. Let them dry out in the oven.
+
+    6. Sprinkle cinnamon/sugar on top.'
+  keywords:
+  - cookies
+  - dessert
+  - cinnamon sugar
+  - twisted cookies
+- title: Onion Crackers
+  slug: onion-crackers
+  subtitle_or_note: From Aunt Ruth.
+  section: baked-goods-desserts
+  ingredients:
+  - item: onions
+    quantity: 2
+    unit: null
+    notes: large, grated
+  - item: oil
+    quantity: 0.5
+    unit: cup
+    notes: plus 2 tablespoons
+  - item: salt
+    quantity: 1
+    unit: teaspoon
+    notes: null
+  - item: black pepper
+    quantity: 0.25
+    unit: teaspoon
+    notes: null
+  - item: flour
+    quantity: 2.25
+    unit: cups
+    notes: up to 2.5 cups
+  - item: garlic
+    quantity: 0
+    unit: null
+    notes: amount not specified
+  text: '- 2 large onions, grated
+
+    - 0.5 cup oil plus 2 tablespoons
+
+    - 1 teaspoon salt
+
+    - 0.25 teaspoon black pepper
+
+    - 2.25–2.5 cups flour
+
+    - Garlic
+
+
+    1. Preheat oven to 350&deg;.
+
+    2. Mix all ingredients together until a dough forms.
+
+    3. Shape into walnut-size balls; flatten each to cracker shape and place on cookie sheet.
+
+    4. Bake for 30 minutes and let dry out.'
+  keywords:
+  - crackers
+  - onion
+  - appetizer
+  - snack
+  - baked
+- title: Coconut Squares
+  slug: coconut-squares
+  subtitle_or_note: null
+  section: baked-goods-desserts
+  ingredients:
+  - item: butter
+    quantity: 0.25
+    unit: lb
+    notes: null
+  - item: brown sugar
+    quantity: 0.5
+    unit: cup
+    notes: bottom crust
+  - item: flour
+    quantity: 1
+    unit: cup
+    notes: bottom crust
+  - item: eggs
+    quantity: 2
+    unit: null
+    notes: null
+  - item: brown sugar
+    quantity: 1
+    unit: cup
+    notes: insides
+  - item: vanilla
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: flour
+    quantity: 2
+    unit: Tb
+    notes: null
+  - item: baking powder
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: salt
+    quantity: 0.5
+    unit: tsp
+    notes: null
+  - item: coconut
+    quantity: 1
+    unit: cup
+    notes: flaked
+  - item: nuts
+    quantity: 1
+    unit: cup
+    notes: chopped
+  - item: raisins
+    quantity: 1
+    unit: cup
+    notes: null
+  text: '**Bottom Crust**
+
+
+    - 0.25 lb butter
+
+    - 0.5 cup brown sugar
+
+    - 1 cup flour
+
+
+    **Insides**
+
+
+    - 2 eggs
+
+    - 1 cup brown sugar
+
+    - 1 tsp vanilla
+
+    - 2 Tb flour
+
+    - 1 tsp baking powder
+
+    - 0.5 tsp salt
+
+    - 1 cup flaked coconut
+
+    - 1 cup chopped nuts
+
+    - 1 cup raisins
+
+
+    1. Preheat oven to 300&deg;.
+
+    2. Mix crust ingredients together and put into a 9-by-12-inch pan.
+
+    3. Bake in a 300&deg; oven for 10 minutes.
+
+    4. Mix sugar, eggs, vanilla, baking powder, flour and salt.
+
+    5. Stir in coconut, nuts and raisins.
+
+    6. Pour over crust.
+
+    7. Bake in a 350&deg; oven for 25 minutes.'
+  keywords:
+  - dessert
+  - bars
+  - coconut
+  - nuts
+  - raisins
+- title: Mandelbrot
+  slug: mandelbrot
+  subtitle_or_note: From Lottie Byck.
+  section: baked-goods-desserts
+  ingredients:
+  - item: eggs
+    quantity: 3
+    unit: null
+    notes: or 4 eggs
+  - item: sugar
+    quantity: 1
+    unit: cup
+    notes: or 1.33 cups
+  - item: oil
+    quantity: 1
+    unit: cup
+    notes: or 1.33 cups
+  - item: flour
+    quantity: 3.5
+    unit: cups
+    notes: or 4.75 cups
+  - item: baking powder
+    quantity: 2
+    unit: tsp
+    notes: or 2.75 tsp
+  - item: salt
+    quantity: 1
+    unit: null
+    notes: amount not specified
+  - item: vanilla
+    quantity: 1
+    unit: tsp
+    notes: or 1.33 tsp
+  - item: walnuts or almonds
+    quantity: 6
+    unit: oz
+    notes: or 8 oz
+  - item: chocolate chips and/or raisins
+    quantity: 1
+    unit: null
+    notes: optional; amount not specified
+  text: '**Ingredients**
+
+
+    - 3 eggs or 4 eggs
+
+    - 1 cup sugar or 1.33 cups sugar
+
+    - 1 cup oil or 1.33 cups oil
+
+    - 3.5 cups flour or 4.75 cups flour
+
+    - 2 tsp baking powder or 2.75 tsp baking powder
+
+    - Salt
+
+    - 1 tsp vanilla or 1.33 tsp vanilla
+
+    - 6 oz walnuts or almonds, or 8 oz walnuts or almonds
+
+    - Optional: chocolate chips and/or raisins
+
+
+    **Directions**
+
+
+    1. Beat eggs and sugar.
+
+    2. Add oil, vanilla, flour, baking powder, salt and nuts. Chocolate chips and/or raisins may be added after this step.
+
+    3. Form into loaves.
+
+    4. Place loaves on a cookie sheet. Bake 0.5 hour at 375&deg;.
+
+    5. Adjust oven to 300&deg;. Slice into 0.5-inch slices. Put slices on a cookie sheet, sliced-sides down. Sprinkle with cinnamon-sugar.
+
+    6. Bake for 15 minutes at 300&deg;.
+
+    7. Turn slices over. Sprinkle with cinnamon-sugar. Bake for 15 minutes more.'
+  keywords:
+  - cookies
+  - dessert
+  - biscotti
+  - nuts
+  - twice-baked
+- title: Auxipalates (Meringues)
+  slug: auxipalates-meringues
+  subtitle_or_note: From Aunt Ruth.
+  section: baked-goods-desserts
+  ingredients:
+  - item: eggs
+    quantity: 3
+    unit: null
+    notes: null
+  - item: sugar
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: vanilla
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: pecans
+    quantity: 1
+    unit: cup
+    notes: chopped
+  text: '- 3 eggs
+
+    - 1 cup sugar
+
+    - 1 tsp vanilla
+
+    - 1 cup chopped pecans
+
+
+    1. Preheat oven to 275&deg;.
+
+    2. Beat egg whites. Add sugar gradually, and beat until very stiff.
+
+    3. Add vanilla and chopped pecans by hand.
+
+    4. Line a cookie sheet with wax paper. Drop the meringue by teaspoons onto the wax paper.
+
+    5. Bake for 30 minutes.
+
+
+    Variation: use 1 cup dates or chocolate bits instead of the pecans.'
+  keywords:
+  - meringues
+  - cookies
+  - pecans
+  - dessert
+- title: Scotch Shortbread
+  slug: scotch-shortbread
+  subtitle_or_note: null
+  section: baked-goods-desserts
+  ingredients:
+  - item: butter
+    quantity: 1
+    unit: cup
+    notes: soft
+  - item: sugar
+    quantity: 0.5
+    unit: cup
+    notes: plus 2 Tb
+  - item: cinnamon
+    quantity: 0.25
+    unit: tsp
+    notes: null
+  - item: flour
+    quantity: 2.5
+    unit: cups
+    notes: null
+  text: '- 1 cup soft butter
+
+    - 0.5 cup plus 2 Tb sugar
+
+    - 0.25 tsp cinnamon
+
+    - 2.5 cups flour
+
+
+    1. Cream butter and sugar together.
+
+    2. Add cinnamon and flour and mix well until a crumbly dough.
+
+    3. Using your hands, roll into a 2-by-2-inch log, approximately 8 inches long.
+
+    4. Wrap in foil or waxed paper and refrigerate until hard.
+
+    5. Preheat oven to 300&deg;.
+
+    6. Slice into 0.5-inch slices; place on cookie sheet and bake in a 300&deg; oven for 20–25 minutes.
+
+    7. Sprinkle with cinnamon/sugar.'
+  keywords:
+  - shortbread
+  - cookies
+  - butter
+  - cinnamon
+  - dessert
+- title: Cinnamon Almond Cookies
+  slug: cinnamon-almond-cookies
+  subtitle_or_note: null
+  section: baked-goods-desserts
+  ingredients:
+  - item: flour
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: almonds
+    quantity: 1
+    unit: cup
+    notes: toasted
+  - item: cinnamon
+    quantity: 1.75
+    unit: tsp
+    notes: null
+  - item: salt
+    quantity: 0.125
+    unit: tsp
+    notes: null
+  - item: butter
+    quantity: 7
+    unit: Tb
+    notes: chilled sweet
+  - item: brown sugar
+    quantity: 0.33
+    unit: cup
+    notes: null
+  - item: egg yolk
+    quantity: 1
+    unit: null
+    notes: null
+  - item: vanilla
+    quantity: 0.5
+    unit: tsp
+    notes: null
+  - item: powdered sugar
+    quantity: 1
+    unit: cup
+    notes: null
+  text: '- 1 cup flour
+
+    - 1 cup almonds, toasted
+
+    - 1.75 tsp cinnamon
+
+    - 0.125 tsp salt
+
+    - 7 Tb chilled sweet butter
+
+    - 0.33 cup brown sugar
+
+    - 1 egg yolk
+
+    - 0.5 tsp vanilla
+
+    - 1 cup powdered sugar
+
+
+    1. Preheat oven to 350&deg;.
+
+    2. Combine flour, 0.75 cup almonds, cinnamon and salt in food processor. Process until coarsely ground.
+
+    3. Add butter, sugar, egg yolk and vanilla, and process until dough forms.
+
+    4. Form into balls and roll around in remaining almonds.
+
+    5. Bake in an ungreased pan for 20 minutes.
+
+    6. Let cool and then roll in powdered sugar.'
+  keywords:
+  - cookies
+  - almonds
+  - cinnamon
+  - dessert
+  - baked goods
+- title: Cream Cheese Cookies
+  slug: cream-cheese-cookies
+  subtitle_or_note: null
+  section: baked-goods-desserts
+  ingredients:
+  - item: cream cheese
+    quantity: 0.5
+    unit: lb
+    notes: cold
+  - item: butter
+    quantity: 0.5
+    unit: lb
+    notes: cold
+  - item: flour
+    quantity: 2
+    unit: cups
+    notes: cold too
+  - item: orange juice or milk
+    quantity: 2
+    unit: Tb
+    notes: cold
+  - item: flour
+    quantity: 0
+    unit: null
+    notes: for sprinkling the surface and flouring the rolling pin; amount not specified
+  - item: cinnamon
+    quantity: 0
+    unit: null
+    notes: for sprinkling and filling; amount not specified
+  - item: sugar
+    quantity: 0
+    unit: null
+    notes: for sprinkling and filling; amount not specified
+  - item: walnuts
+    quantity: 0
+    unit: null
+    notes: chopped, for filling; amount not specified
+  - item: raisins
+    quantity: 0
+    unit: null
+    notes: for filling; amount not specified
+  text: '- 0.5 lb cold cream cheese
+
+    - 0.5 lb cold butter
+
+    - 2 cups flour, cold too
+
+    - 2 Tb cold orange juice or milk
+
+    - Flour
+
+    - Cinnamon
+
+    - Sugar
+
+    - Chopped walnuts
+
+    - Raisins
+
+
+    1. Cut cold cream cheese & butter into 6 or 8 pieces. In food processor with chopping blade, beat them together until smooth.
+
+    2. Add flour, pulsing on & off until mixture is the texture of coarse meal. With machine running, put juice or water through chute, processing until dough forms a ball.
+
+    3. Sprinkle flat surface with flour, sugar & cinnamon. Flour rolling pin. Divide dough into thirds, refrigerate two-thirds.
+
+    4. Roll out remaining one-third thinly into a rectangle. Sprinkle cinnamon, sugar, chopped nuts & raisins over dough.
+
+    5. For crescents: cut strips 2-inch wide lengthwise. Cut strips into squares, then cut squares into triangles. Roll triangles from wide side to form crescent. Sprinkle with more cinnamon & sugar.
+
+    6. For pinwheels: sprinkle cinnamon, sugar, chopped nuts & raisins over dough as above, but leave 1-inch lengthwise strip clean. Starting from the sprinkled long end, roll up dough tightly. Seam-side down, cut into 1-inch pieces with sharp knife. Sprinkle with more cinnamon & sugar.
+
+    7. Place cookies on aluminum-foil-covered pan (pinwheels should be upright with seam-side down).
+
+    8. Repeat with other two-thirds of dough. Refrigerate 4-6 hours or overnight.
+
+    9. Bake in preheated 350&deg; oven for 15-20 minutes. Check bottoms to see if they''re light brown.'
+  keywords:
+  - cookies
+  - cream cheese
+  - crescents
+  - pinwheels
+  - walnuts
+- title: The So-Called Nieman-Marcus Cookie Recipe
+  slug: the-so-called-nieman-marcus-cookie-recipe
+  subtitle_or_note: For 112 cookies. Recipe may be halved.
+  section: baked-goods-desserts
+  ingredients:
+  - item: butter
+    quantity: 2
+    unit: cups
+    notes: null
+  - item: brown sugar
+    quantity: 2
+    unit: cups
+    notes: null
+  - item: sugar
+    quantity: 2
+    unit: cups
+    notes: null
+  - item: eggs
+    quantity: 4
+    unit: null
+    notes: null
+  - item: vanilla
+    quantity: 2
+    unit: tsp
+    notes: null
+  - item: flour
+    quantity: 4
+    unit: cups
+    notes: null
+  - item: oatmeal
+    quantity: 5
+    unit: cups
+    notes: blended in a blender to a fine powder
+  - item: salt
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: baking soda
+    quantity: 2
+    unit: tsp
+    notes: null
+  - item: baking powder
+    quantity: 2
+    unit: tsp
+    notes: null
+  - item: chocolate chips
+    quantity: 24
+    unit: oz
+    notes: null
+  - item: Hershey bar
+    quantity: 1
+    unit: 8-ounce bar
+    notes: grated
+  - item: nuts
+    quantity: 3
+    unit: cups
+    notes: chopped; your choice
+  text: '- 2 cups butter
+
+    - 2 cups brown sugar
+
+    - 2 cups sugar
+
+    - 4 eggs
+
+    - 2 tsp vanilla
+
+    - 4 cups flour
+
+    - 5 cups oatmeal, blended in a blender to a fine powder
+
+    - 1 tsp salt
+
+    - 2 tsp baking soda
+
+    - 2 tsp baking powder
+
+    - 24 oz chocolate chips
+
+    - 1 8-ounce Hershey bar, grated
+
+    - 3 cups chopped nuts (your choice)
+
+
+    1. Preheat oven to 375&deg;.
+
+    2. Cream the butter and both sugars. Add eggs and vanilla; mix together with flour, oatmeal, salt, baking powder, and baking soda.
+
+    3. Add chocolate chips, Hershey bar, and nuts.
+
+    4. Roll into balls and place two inches apart on a cookie sheet.
+
+    5. Bake for 10 minutes at 375&deg;.'
+  keywords:
+  - cookies
+  - dessert
+  - chocolate
+  - oatmeal
+  - nuts
+- title: Processor Pie Crust
+  slug: processor-pie-crust
+  subtitle_or_note: For two crusts.
+  section: baked-goods-desserts
+  ingredients:
+  - item: butter
+    quantity: 0.25
+    unit: lb
+    notes: practically frozen
+  - item: margarine
+    quantity: 0.25
+    unit: lb
+    notes: practically frozen; or omit and use 0.5 lb butter total
+  - item: flour
+    quantity: 2
+    unit: cups
+    notes: null
+  - item: salt
+    quantity: 0.5
+    unit: tsp
+    notes: null
+  - item: iced water
+    quantity: 0.5
+    unit: cup
+    notes: or cold orange juice
+  text: '- 0.25 lb butter and 0.25 lb margarine (or all butter), practically frozen
+
+    - 2 cups flour
+
+    - 0.5 tsp salt
+
+    - 0.5 cup iced water (or cold orange juice)
+
+
+    1. Cut the butter/margarine into 6-8 pieces and put in the bottom of the processor bowl.
+
+    2. Put the flour and salt on top of the butter.
+
+    3. Turn the machine on and off very quickly, 4 or 5 times, until it has the consistency of coarse oatmeal.
+
+    4. Turn on the machine and add the water through the feed tube.
+
+    5. Process until the dough forms around the blade, about 20 seconds.
+
+    6. Take out of the mixer and make into a ball. Divide the ball in half and flatten.
+
+    7. Keep in the refrigerator until ready to roll out.
+
+    8. Roll out on a lightly floured board.
+
+
+    Believe it or not, May says Oronoque Orchards pie crusts are as good as hers, and they''re what she''s been using for her Chicken Pot Pies!
+
+
+    Lynn taught her this. A true story: Lynn once brought a pumpkin pie to Thanksgiving dinner—note there are no pumpkin pies in this collection because pumpkin pies are not part of the Karpen tradition. Seth likes them. So do Michael, George and Jim. The pie filling she made was from scratch—including using cooked fresh pumpkin, not canned. But the pie shell was Oronoque Orchards. Aunt Shirley complimented Lynn on the beautiful pie crust—it was, of course, perfectly crimped. She asked: Did you make it yourself? Lynn couldn''t bring herself to admit the truth.'
+  keywords:
+  - pie crust
+  - pastry
+  - dessert
+  - food processor
+  - butter
+- title: Double Blueberry Pie
+  slug: double-blueberry-pie
+  subtitle_or_note: From Harriet, who got this recipe from friends in Maine.
+  section: baked-goods-desserts
+  ingredients:
+  - item: margarine
+    quantity: 0.75
+    unit: stick
+    notes: 6 Tb
+  - item: flour
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: orange juice
+    quantity: 3
+    unit: Tb
+    notes: null
+  - item: sugar
+    quantity: 0.75
+    unit: cup
+    notes: plus 2 Tb; divided
+  - item: cornstarch
+    quantity: 6
+    unit: Tb
+    notes: null
+  - item: blueberries
+    quantity: 8
+    unit: cups
+    notes: 2 quarts; divided
+  - item: water
+    quantity: 0.25
+    unit: cup
+    notes: null
+  - item: lemon juice
+    quantity: 2
+    unit: Tb
+    notes: null
+  - item: cream
+    quantity: 1
+    unit: pint
+    notes: whipping or heavy
+  - item: confectioners' sugar
+    quantity: 2
+    unit: Tb
+    notes: null
+  - item: vanilla
+    quantity: 2
+    unit: tsp
+    notes: null
+  text: '## Crust
+
+
+    - 0.75 stick (6 Tb) margarine
+
+    - 1 cup flour
+
+    - 3 Tb orange juice
+
+
+    ## Filling
+
+
+    - 0.75 cup + 2 Tb sugar, divided
+
+    - 6 Tb cornstarch
+
+    - 8 cups (2 quarts) blueberries, divided
+
+    - 0.25 cup water
+
+    - 2 Tb lemon juice
+
+
+    ## Topping
+
+
+    - 1 pint whipping or heavy cream
+
+    - 2 Tb confectioners'' sugar
+
+    - 2 tsp vanilla
+
+
+    ## To Prepare Crust
+
+
+    1. Preheat oven to 450&deg;.
+
+    2. Use Processor Pie Crust method to form dough. Roll out. Line 9-inch pie plate. Refrigerate for 0.5 hour.
+
+    3. Prick entire surface with fork. Bake 8 to 10 minutes, or until golden brown. Cool on rack.
+
+
+    ## To Prepare Filling
+
+
+    1. Cook, stirring constantly, 0.75 cup sugar, cornstarch, 4 cups blueberries & water in a heavy-bottomed saucepan over medium heat until liquid boils & is very thick & clear.
+
+    2. Remove from heat. Add 2 Tb sugar and lemon juice.
+
+    3. Let filling cool thoroughly.
+
+    4. Gently mix in 4 cups raw blueberries. Pour into cooled baked crust.
+
+
+    ## To Prepare Topping
+
+
+    1. Whip cream until beginning to thicken. Beat in sugar & vanilla. Continue beating until stiff.
+
+    2. Spread over pie.
+
+
+    Pie can be refrigerated for several hours before serving.'
+  keywords:
+  - pie
+  - dessert
+  - blueberries
+  - summer
+- title: Elva's Apple Strudel
+  slug: elvas-apple-strudel
+  subtitle_or_note: From Elva Satkin, Hilda's mother.
+  section: baked-goods-desserts
+  ingredients:
+  - item: flour
+    quantity: 1.75
+    unit: cups
+    notes: null
+  - item: egg white
+    quantity: 1
+    unit: null
+    notes: null
+  - item: salt
+    quantity: 1
+    unit: pinch
+    notes: null
+  - item: oil
+    quantity: 0.33
+    unit: cup
+    notes: null
+  - item: water
+    quantity: 0.5
+    unit: cup
+    notes: warm
+  - item: sugar
+    quantity: 0.75
+    unit: cup
+    notes: for the dough
+  - item: baking powder
+    quantity: 0.25
+    unit: tsp
+    notes: null
+  - item: challah
+    quantity: 0.5
+    unit: cup
+    notes: grated and stale
+  - item: sugar
+    quantity: 1
+    unit: cup
+    notes: for the filling; additional sugar, amount not specified, is sprinkled on top
+  - item: cinnamon
+    quantity: 1
+    unit: tsp
+    notes: for the filling; additional cinnamon, amount not specified, is sprinkled on top
+  - item: nutmeg
+    quantity: 0.5
+    unit: tsp
+    notes: null
+  - item: raisins
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: nuts
+    quantity: 1
+    unit: cup
+    notes: chopped slightly
+  - item: orange
+    quantity: 0.5
+    unit: null
+    notes: rind only
+  - item: apples
+    quantity: 5
+    unit: null
+    notes: peeled, cored and coarsely chopped
+  - item: egg yolk
+    quantity: 1
+    unit: null
+    notes: beaten; for brushing on top
+  text: '### Strudel Dough
+
+
+    - 1.75 cups flour
+
+    - 1 egg white
+
+    - Pinch of salt
+
+    - 0.33 cup oil
+
+    - 0.5 cup warm water
+
+    - 0.75 cup sugar
+
+    - 0.25 tsp baking powder
+
+
+    ### Strudel Filling
+
+
+    - 0.5 cup grated stale challah
+
+    - 1 cup sugar
+
+    - 1 tsp cinnamon
+
+    - 0.5 tsp nutmeg
+
+    - 1 cup raisins
+
+    - 1 cup nuts, chopped slightly
+
+    - Rind of 0.5 orange
+
+    - 5 apples, peeled, cored and coarsely chopped
+
+
+    ### Topping
+
+
+    - 1 egg yolk, beaten
+
+    - Sugar
+
+    - Cinnamon
+
+
+    1. Preheat oven to 400&deg;.
+
+    2. Mix all filling ingredients together.
+
+    3. Prepare dough by mixing all dough ingredients together.
+
+    4. Flour a board and roll out half of the dough until it is very thin.
+
+    5. Spread 0.5 of the filling over 0.5 of the dough and roll, stretching as you go.
+
+    6. Place on a well-oiled cookie sheet, smearing egg yolk on top along with a small amount of egg whites.
+
+    7. Repeat with second half of dough and filling.
+
+    8. Sprinkle with sugar and cinnamon and make indentations on top.
+
+    9. Bake in a 400&deg; oven for 0.5 hour and then lower oven temperature to 375&deg; and cook for another 0.5 hour.'
+  keywords:
+  - apple strudel
+  - dessert
+  - pastry
+  - apples
+  - fruit
+- title: Rice Pudding
+  slug: rice-pudding
+  subtitle_or_note: This was one of our father's favorite dishes, and Uncle Jerry's too.
+  section: baked-goods-desserts
+  ingredients:
+  - item: rice
+    quantity: 0.5
+    unit: cup
+    notes: null
+  - item: milk
+    quantity: 2
+    unit: cups
+    notes: null
+  - item: eggs
+    quantity: 2
+    unit: null
+    notes: null
+  - item: sugar
+    quantity: 0.5
+    unit: cup
+    notes: null
+  - item: raisins
+    quantity: 0
+    unit: null
+    notes: amount not specified
+  - item: salt
+    quantity: 0
+    unit: null
+    notes: amount not specified
+  - item: vanilla
+    quantity: 0.5
+    unit: tsp
+    notes: null
+  - item: cinnamon
+    quantity: 0.5
+    unit: tsp
+    notes: plus more for sprinkling on top
+  text: '- 0.5 cup rice
+
+    - 2 cups milk
+
+    - 2 eggs
+
+    - 0.5 cup sugar
+
+    - Raisins
+
+    - Salt
+
+    - 0.5 tsp vanilla
+
+    - 0.5 tsp cinnamon
+
+
+    1. Preheat oven to 350&deg;.
+
+    2. Cook rice according to directions on box in salted water (do not overcook).
+
+    3. Scald milk (microwave is fine).
+
+    4. Pour hot milk over rice.
+
+    5. Beat the eggs in a separate bowl. Add sugar and continue beating.
+
+    6. Pour egg/sugar mixture into rice, very slowly.
+
+    7. Add raisins, salt, vanilla and cinnamon.
+
+    8. Pour mixture into a heatproof bowl and bake until an inserted knife comes out clean (approximately 30 minutes).
+
+    9. Sprinkle cinnamon on top.'
+  keywords:
+  - dessert
+  - rice
+  - pudding
+  - baked
+  - comfort food
+- title: Mushroom & Barley Soup
+  slug: mushroom-barley-soup
+  subtitle_or_note: From Marcia. Of course, you can make this with just any dried mushrooms, but we all know you should use the "caviar" of all mushrooms, Polish mushroom caps. And think of Mrs. Bodansky!
+  section: soups-appetizers
+  ingredients:
+  - item: marrow bones
+    quantity: 0
+    unit: null
+    notes: amount not specified
+  - item: flanken
+    quantity: 0
+    unit: null
+    notes: or other beef; amount not specified
+  - item: celery
+    quantity: 0
+    unit: null
+    notes: amount not specified
+  - item: kohlrabi
+    quantity: 0
+    unit: null
+    notes: amount not specified
+  - item: onion
+    quantity: 0
+    unit: null
+    notes: amount not specified
+  - item: carrot
+    quantity: 0
+    unit: null
+    notes: amount not specified; for the stock
+  - item: parsnip
+    quantity: 0
+    unit: null
+    notes: amount not specified
+  - item: pearl barley
+    quantity: 0.5
+    unit: cup
+    notes: null
+  - item: lima beans
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: carrot
+    quantity: 1
+    unit: null
+    notes: grated; added during the last half hour
+  - item: dried mushrooms
+    quantity: 2
+    unit: oz
+    notes: Polish mushroom caps preferred
+  - item: water
+    quantity: 0
+    unit: null
+    notes: enough to cover the bones
+  - item: salt
+    quantity: 0
+    unit: null
+    notes: to taste
+  - item: pepper
+    quantity: 0
+    unit: null
+    notes: to taste
+  - item: water
+    quantity: 1
+    unit: cup
+    notes: boiling; added to the rinsed mushrooms and stock
+  text: '- Marrow bones
+
+    - Flanken (or other beef)
+
+    - Celery
+
+    - Kohlrabi
+
+    - Onion
+
+    - Carrot
+
+    - Parsnip
+
+    - 0.5 cup pearl barley
+
+    - 1 cup lima beans
+
+    - 1 carrot, grated
+
+    - 2 oz dried mushrooms
+
+
+    1. Cook bones for an hour with water to cover.
+
+    2. Add meat and vegetables, and salt and pepper to taste. Cook an additional 2 hours.
+
+    3. Pour the stock through a sieve. Throw away the bones/veggies/etc. and reserve the strained stock. (You can refrigerate at this point and skim off fat after cooling).
+
+    4. Rinse mushrooms. Put in one cup of boiling water and add to stock.
+
+    5. Add barley and lima beans to soup.
+
+    6. Simmer for 1-2 hours, until lima beans are soft.
+
+    7. Add grated carrot in last half hour.'
+  keywords:
+  - soup
+  - mushrooms
+  - barley
+  - Polish
+  - lima beans
+- title: Chicken Soup
+  slug: chicken-soup
+  subtitle_or_note: 'From Lynn. This will probably be this book’s most controversial recipe. Everyone has their own version of chicken soup. This one is really only sort of Shirley’s version: she gave me the ingredients off the top of her head, and she couldn’t give me any proportions. So I borrowed the proportions and some of the instructions from Mimi Sheraton’s “The Whole World Loves Chicken Soup.” Mimi, by the way, tells you to singe the chicken first. What true Karpen would bother? I’ll bet most Karpens don’t know how much of whatever they put into their chicken soup. I remember that Grandma Karpen used chicken feet. I loved her soup anyway.'
+  section: soups-appetizers
+  ingredients:
+  - item: cut-up whole chickens
+    quantity: 7
+    unit: lbs
+    notes: about 7–8 lbs; with neck
+  - item: water
+    quantity: 10
+    unit: cups
+    notes: 10–12 cups, as needed
+  - item: parsnips
+    quantity: 2
+    unit: null
+    notes: peeled and quartered
+  - item: carrots
+    quantity: 2
+    unit: null
+    notes: peeled and quartered
+  - item: onion
+    quantity: 1
+    unit: null
+    notes: medium
+  - item: celery
+    quantity: 2
+    unit: stalks
+    notes: with leaves
+  - item: parsley
+    quantity: 3
+    unit: sprigs
+    notes: null
+  - item: dill
+    quantity: 1
+    unit: null
+    notes: fresh; amount not specified
+  - item: salt
+    quantity: 1
+    unit: null
+    notes: to taste
+  - item: pepper
+    quantity: 1
+    unit: null
+    notes: to taste
+  text: '- Cut-up whole chickens, about 7–8 lbs., with neck
+
+    - 10–12 cups water, as needed
+
+    - 2 parsnips, peeled and quartered
+
+    - 2 carrots, peeled and quartered
+
+    - 1 medium onion
+
+    - 2 celery stalks with leaves
+
+    - 3 parsley sprigs
+
+    - Fresh dill
+
+    - Salt and pepper, to taste
+
+
+    1. Put chicken in close-fitting soup pot. Add 10 cups of water, which should cover chicken.
+
+    2. Cover pot and bring to a boil. Reduce to a slow simmer and skim foam as it rises to the surface.
+
+    3. When foam subsides, add all remaining ingredients except dill. Cook about 1 hour, until chicken is loosening from the bone. Add more water during cooking if chicken is not 0.875 covered.
+
+    4. Add dill a few minutes before the soup’s done.
+
+    5. Remove chicken and giblets and set aside. If soup is to be served immediately, pour it through a sieve into another pot or a bowl. Skim fat from surface.
+
+    6. For easier and more thorough removal of the fat, pour soup through sieve into another pot or a bowl, but do not skim. Cool thoroughly, uncovered (Uncle Murray once told me that if you don’t allow soup to cool this way first, it can go sour), and store in refrigerator. Once soup is thoroughly cooled, congealed fat is easily removed. Reheat.
+
+    7. Serve with matzo balls, kreplach, rice, or all three (see recipes in the Karpen’s section). For Passover, the Karpen men require soup “nuts.”'
+  keywords:
+  - soup
+  - chicken
+  - Jewish
+  - Passover
+  - comfort food
+- title: Cold Sour Cherry Soup
+  slug: cold-sour-cherry-soup
+  subtitle_or_note: While I was at Simmons, whenever my parents or just my dad came to visit, they'd often take me to a Hungarian restaurant where I loved the cherry soup. Sometime later I finally found a recipe that came very close to my memory of that soup.
+  section: soups-appetizers
+  ingredients:
+  - item: water
+    quantity: 3
+    unit: cups
+    notes: cold
+  - item: sugar
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: cinnamon stick
+    quantity: 1
+    unit: null
+    notes: null
+  - item: sour cherries
+    quantity: 4
+    unit: cups
+    notes: pitted, or canned and drained
+  - item: arrowroot
+    quantity: 1
+    unit: Tb
+    notes: null
+  - item: water
+    quantity: 2
+    unit: Tb
+    notes: cold
+  - item: heavy cream
+    quantity: 0.25
+    unit: cup
+    notes: chilled
+  - item: red wine
+    quantity: 0.75
+    unit: cup
+    notes: dry, chilled
+  text: '- 3 cups cold water
+
+    - 1 cup sugar
+
+    - 1 cinnamon stick
+
+    - 4 cups pitted sour cherries or drained canned sour cherries
+
+    - 1 Tb arrowroot
+
+    - 2 Tb cold water
+
+    - 0.25 cup heavy cream, chilled
+
+    - 0.75 cup dry red wine, chilled
+
+
+    1. In a 2-quart saucepan, combine the water, sugar and cinnamon stick. Bring to a boil and add the cherries.
+
+    2. Partially cover and simmer over low heat for 35-40 minutes if the cherries are fresh or 10 minutes if they are canned. Remove the cinnamon stick.
+
+    3. Mix the arrowroot and cold water into a paste, then mix into the cherry soup. Stirring constantly, bring the soup almost to a boil.
+
+    4. Reduce the heat and simmer about 2 minutes, or until clear and slightly thickened.
+
+    5. Pour into a shallow glass or stainless steel bowl, and refrigerate until chilled. Before serving—preferably in soup bowls that have been pre-chilled—stir in the cream and wine.'
+  keywords:
+  - soup
+  - cold soup
+  - sour cherries
+  - Hungarian
+  - dessert
+- title: Leek and Potato Soup
+  slug: leek-and-potato-soup
+  subtitle_or_note: null
+  section: soups-appetizers
+  ingredients:
+  - item: potatoes
+    quantity: 3
+    unit: cups
+    notes: Range is 3–4 cups, or use 1 lb; peeled and sliced
+  - item: leeks
+    quantity: 3
+    unit: cups
+    notes: Or use 1 lb; thinly sliced
+  - item: chicken stock
+    quantity: 2
+    unit: quarts
+    notes: Or water; canned chicken broth may be used
+  - item: salt
+    quantity: 1
+    unit: null
+    notes: Quantity not specified; to taste, depending on saltiness of stock. Additional salt is used for vichyssoise
+  - item: black pepper
+    quantity: 1
+    unit: null
+    notes: Quantity not specified; to taste
+  - item: whipping cream
+    quantity: 4
+    unit: tablespoons
+    notes: Range is 4–6 tablespoons; optional, or use softened butter
+  - item: butter
+    quantity: 2
+    unit: tablespoons
+    notes: Range is 2–3 tablespoons; softened; optional alternative to cream
+  - item: parsley
+    quantity: 1
+    unit: null
+    notes: Quantity not specified; chopped, for garnish; minced chives may be used instead
+  - item: chives
+    quantity: 1
+    unit: null
+    notes: Quantity not specified; minced, for garnish; parsley may be used instead
+  - item: whipping cream
+    quantity: 0.5
+    unit: cup
+    notes: Range is 0.5–1 cup; for vichyssoise
+  - item: white pepper
+    quantity: 1
+    unit: null
+    notes: Quantity not specified; to taste; for vichyssoise
+  text: '- 3–4 cups or 1 lb peeled potatoes, sliced
+
+    - 3 cups or 1 lb thinly sliced leeks
+
+    - 2 quarts chicken stock or water (I always use canned chicken broth)
+
+    - Salt and pepper
+
+    - Optional: 4–6 Tb whipping cream or 2–3 Tb softened butter
+
+    - Chopped parsley or minced chives, for garnish
+
+
+    1. Simmer the vegetables, stock or water, and salt (amount depends on saltiness of stock) together, partially covered, for 40–50 minutes, until the vegetables are tender.
+
+    2. Place entire contents of pot into blender or processor and puree. Correct seasoning.
+
+    3. Off heat and just before serving, stir in optional cream or butter by spoonfuls.
+
+    4. Ladle into bowls or cups and decorate with parsley or chives.
+
+
+    ### To Make "Vichyssoise"
+
+
+    1. Complete steps 1 and 2 above.
+
+    2. Stir in 0.5–1 cup of whipping cream, salt, and white pepper. Oversalt slightly, as salt loses savor in a cold dish.
+
+    3. Chill and serve, decorated with minced chives or parsley.'
+  keywords:
+  - soup
+  - leeks
+  - potatoes
+  - vichyssoise
+  - cold soup
+- title: Chopped Liver
+  slug: chopped-liver
+  subtitle_or_note: From May. Using the sweet potato adds sweetness to the liver and takes away any bitterness—it’s really good! She got this idea from Harriet’s friend Marianne Price.
+  section: soups-appetizers
+  ingredients:
+  - item: sweet potato
+    quantity: 0.5
+    unit: null
+    notes: medium
+  - item: liver
+    quantity: 1
+    unit: lb
+    notes: calves or chicken, or a mixture; cut up
+  - item: oil
+    quantity: 2
+    unit: Tb
+    notes: use 2 to 3 tablespoons
+  - item: onions
+    quantity: 2
+    unit: null
+    notes: diced
+  - item: salt and pepper
+    quantity: 1
+    unit: null
+    notes: to taste
+  - item: eggs
+    quantity: 3
+    unit: null
+    notes: hard-boiled, quartered
+  - item: chicken fat
+    quantity: 1
+    unit: Tb
+    notes: optional
+  text: '- 0.5 medium sweet potato
+
+    - 1 lb liver—calves or chicken, or a mixture, cut up
+
+    - 2–3 Tb oil
+
+    - 2 onions, diced
+
+    - Salt and pepper to taste
+
+    - 3 hard-boiled eggs, quartered
+
+    - 1 Tb chicken fat, optional
+
+
+    1. Boil sweet potato until soft. Cool. Peel. Cut up.
+
+    2. Sauté onions in oil until translucent. Add liver and sauté until tender. Season to taste. Cool mixture.
+
+    3. Reserving liquid in pan, put all other ingredients into food processor. Process with steel blade until blended, using stop-and-start maneuver until mixture is smooth. Add liquid to reach desired consistency. A tablespoon of chicken fat improves flavor, but it’s not necessary.
+
+
+    Serves 6.'
+  keywords:
+  - chopped liver
+  - liver
+  - appetizer
+  - sweet potato
+  - eggs
+- title: Mock Chicken Liver
+  slug: mock-chicken-liver
+  subtitle_or_note: Vegetarian.
+  section: soups-appetizers
+  ingredients:
+  - item: onions
+    quantity: 4
+    unit: null
+    notes: large, cut
+  - item: French-style string beans
+    quantity: 1
+    unit: can
+    notes: drained
+  - item: peas
+    quantity: 1
+    unit: can
+    notes: drained
+  - item: chickpeas
+    quantity: 0.5
+    unit: can
+    notes: drained
+  - item: eggs
+    quantity: 6
+    unit: null
+    notes: hard-boiled
+  - item: walnuts
+    quantity: 10
+    unit: null
+    notes: null
+  - item: pumpernickel bread
+    quantity: 1
+    unit: slice
+    notes: no crust
+  - item: oil
+    quantity: 0
+    unit: null
+    notes: amount not specified; for browning the onions
+  - item: sugar
+    quantity: 1
+    unit: pinch
+    notes: added while browning the onions
+  - item: salt
+    quantity: 0
+    unit: null
+    notes: to taste; amount not specified
+  - item: pepper
+    quantity: 0
+    unit: null
+    notes: to taste; amount not specified
+  text: '- 4 large onions, cut
+
+    - 1 can French-style string beans, drained
+
+    - 1 can peas, drained
+
+    - 0.5 can chickpeas, drained
+
+    - 6 hard-boiled eggs
+
+    - 10 walnuts
+
+    - 1 slice pumpernickel, no crust
+
+
+    1. Brown the onions in oil. Add a pinch of sugar while browning.
+
+    2. Put everything except the pumpernickel into a processor bowl fitted with a steel blade.
+
+    3. Pulse on and off for a minute, then add the bread and salt and pepper to taste.
+
+    4. Refrigerate until ready to serve.'
+  keywords:
+  - vegetarian
+  - appetizer
+  - mock chopped liver
+  - eggs
+  - walnuts
+- title: Cheddar Cheese Dip
+  slug: cheddar-cheese-dip
+  subtitle_or_note: null
+  section: soups-appetizers
+  ingredients:
+  - item: cheddar cheese
+    quantity: 10
+    unit: oz
+    notes: extra sharp, shredded
+  - item: beer
+    quantity: 0.5
+    unit: cup
+    notes: null
+  - item: mayonnaise
+    quantity: 0.25
+    unit: cup
+    notes: null
+  - item: caraway seeds
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: Worcestershire sauce
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: salt
+    quantity: 0.25
+    unit: tsp
+    notes: null
+  - item: cayenne pepper
+    quantity: 0.25
+    unit: tsp
+    notes: null
+  text: '- 10 oz extra sharp cheddar cheese, shredded
+
+    - 0.5 cup beer
+
+    - 0.25 cup mayonnaise
+
+    - 1 tsp caraway seeds
+
+    - 1 tsp Worcestershire sauce
+
+    - 0.25 tsp salt
+
+    - 0.25 tsp cayenne pepper
+
+
+    1. Shred the cheese in the food processor. Then add in everything else and process again.
+
+    2. Let stand for at least four hours before serving.
+
+    3. Looks great served in a scooped-out loaf of bread.'
+  keywords:
+  - dip
+  - appetizer
+  - cheddar cheese
+  - beer
+  - make-ahead
+- title: Dilly Dip
+  slug: dilly-dip
+  subtitle_or_note: null
+  section: soups-appetizers
+  ingredients:
+  - item: mayonnaise
+    quantity: 1.5
+    unit: cups
+    notes: null
+  - item: sour cream
+    quantity: 1.5
+    unit: cups
+    notes: null
+  - item: onion
+    quantity: 2
+    unit: Tbsp
+    notes: minced
+  - item: parsley
+    quantity: 2
+    unit: Tbsp
+    notes: minced
+  - item: fresh dill
+    quantity: 2
+    unit: Tbsp
+    notes: minced; or substitute 2 tsp dried dill weed
+  - item: garlic
+    quantity: 1
+    unit: clove
+    notes: minced
+  - item: pumpernickel/rye bread
+    quantity: 1
+    unit: round loaf
+    notes: null
+  text: '- 1.5 cups mayonnaise
+
+    - 1.5 cups sour cream
+
+    - 2 Tbsp minced onion
+
+    - 2 Tbsp minced parsley
+
+    - 2 Tbsp minced fresh dill or 2 tsp dried dill weed
+
+    - 1 minced garlic clove
+
+    - Round pumpernickel/rye loaf
+
+
+    1. Combine all ingredients. Make at least 12 hours before serving.
+
+    2. Hollow out a round loaf of pumpernickel/rye bread. Cut bread from center into cubes.
+
+    3. Serve dip in hollowed bread loaf with cubed bread to be used for dipping.'
+  keywords:
+  - dips
+  - appetizers
+  - dill
+  - mayonnaise
+  - pumpernickel bread
+- title: Chicken Rice Scramble or Sailor's Raisin Chicken
+  slug: chicken-rice-scramble-or-sailors-raisin-chicken
+  subtitle_or_note: null
+  section: entrees
+  ingredients:
+  - item: chicken
+    quantity: 1
+    unit: null
+    notes: cut up
+  - item: oil or shortening
+    quantity: 0.25
+    unit: cup
+    notes: or less
+  - item: onion
+    quantity: 1
+    unit: null
+    notes: large, chopped
+  - item: green or red pepper
+    quantity: 1
+    unit: null
+    notes: large, chopped; optional
+  - item: rice
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: raisins
+    quantity: 1
+    unit: cup
+    notes: dark or golden
+  - item: garlic salt
+    quantity: 0.5
+    unit: tsp
+    notes: null
+  - item: oregano
+    quantity: 0.5
+    unit: tsp
+    notes: null
+  - item: paprika
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: stewed tomatoes
+    quantity: 1
+    unit: can
+    notes: 16 oz.
+  - item: condensed clear chicken soup
+    quantity: 1
+    unit: can
+    notes: may be replaced by 2 chicken cubes and 1.67 cups water
+  - item: water
+    quantity: 0.5
+    unit: can
+    notes: for use with canned soup
+  - item: chicken cubes
+    quantity: 2
+    unit: null
+    notes: optional substitute for canned soup and water; use with 1.67 cups water
+  - item: water
+    quantity: 1.67
+    unit: cups
+    notes: optional substitute for canned soup and water; use with 2 chicken cubes
+  text: '- 1 chicken, cut up
+
+    - 0.25 cup oil or shortening (or less)
+
+    - 1 large onion, chopped
+
+    - 1 large green or red pepper, chopped (optional)
+
+    - 1 cup rice
+
+    - 1 cup raisins (dark or golden)
+
+    - 0.5 tsp garlic salt
+
+    - 0.5 tsp oregano
+
+    - 1 tsp paprika
+
+    - 1 (16 oz.) can stewed tomatoes
+
+    - 1 can condensed clear chicken soup
+
+    - 0.5 can water
+
+
+    (2 chicken cubes with 1.67 cups water may be used instead of canned soup and water.)
+
+
+    1. Season chicken lightly and brown slowly in heated oil in large heavy skillet or Dutch oven.
+
+    2. Remove chicken pieces; cook onion (and optional peppers that Marcia recommends) slightly.
+
+    3. Return chicken to pan. Add remaining ingredients and stir to distribute rice evenly.
+
+    4. Cover tightly and simmer until all liquid has been absorbed and chicken is tender, approximately 50 minutes. Or bake in a covered Dutch oven at 350&deg; for 1.5 hours.'
+  keywords:
+  - chicken
+  - rice
+  - raisins
+  - one-pot meal
+  - main dish
+- title: Chicken Pot Pie
+  slug: chicken-pot-pie
+  subtitle_or_note: From Lynn. Made famous by May.
+  section: entrees
+  ingredients:
+  - item: butter/margarine
+    quantity: 6
+    unit: Tb
+    notes: null
+  - item: chicken soup/bouillon
+    quantity: 3
+    unit: cups
+    notes: null
+  - item: flour
+    quantity: 6
+    unit: Tb
+    notes: null
+  - item: sherry
+    quantity: 2
+    unit: Tb
+    notes: null
+  - item: poultry seasoning
+    quantity: 0.5
+    unit: tsp
+    notes: null
+  - item: cooked vegetables
+    quantity: 3
+    unit: cups
+    notes: Any combination of potatoes, carrots, peas, onions, green beans, whatever you like
+  - item: mushrooms
+    quantity: 0.5
+    unit: lb
+    notes: Sauteed; optional if your kids object
+  - item: cooked boned chicken or turkey
+    quantity: 2
+    unit: cups
+    notes: Or however much you've got as leftovers; cut into large pieces
+  - item: pie crust
+    quantity: 1
+    unit: null
+    notes: Homemade or frozen; Lynn and May say frozen Oronoque Orchards crusts are as good as hers
+  text: '## Sauce
+
+
+    - 6 Tb butter/margarine
+
+    - 3 cups chicken soup/bouillon
+
+    - 6 Tb flour
+
+    - 2 Tb sherry
+
+    - 0.5 tsp poultry seasoning
+
+
+    ## Filling
+
+
+    - 3 cups cooked vegetables (any combination of potatoes, carrots, peas, onions, green beans, whatever you like)
+
+    - 0.5 lb mushrooms, sauteed (optional if your kids object)
+
+    - 2 cups cooked boned chicken or turkey (or however much you''ve got as leftovers), cut into large pieces
+
+    - 1 pie crust (It''s up to your own conscience if it''s your own or frozen. Lynn and May say frozen Oronoque Orchards crusts are as good as hers.)
+
+
+    1. Preheat oven to 450&deg;.
+
+    2. Melt butter/margarine in saucepan over low heat, stir in flour and cook, stirring, until mixture is richly golden. Slowly add chicken soup to pan. Cook, stirring constantly, until mixture is smooth and thick.
+
+    3. Alternatively, melt fat in microwave-safe bowl in microwave, stir in flour, and microwave on high, stirring every 2 minutes, until richly golden. Slowly mix in chicken soup. Microwave on high, stirring every 2 minutes, until mixture is smooth and thick. Add sherry & poultry seasoning.
+
+    4. Mix vegetables & meat into sauce.
+
+    5. Cover with pie crust. Slash crust.
+
+    6. Bake for 20 minutes, or until crust is browned.'
+  keywords:
+  - pot pie
+  - chicken
+  - turkey
+  - dinner
+  - leftovers
+- title: Orange Chicken
+  slug: orange-chicken
+  subtitle_or_note: null
+  section: entrees
+  ingredients:
+  - item: chicken breast cutlets
+    quantity: 4
+    unit: null
+    notes: frozen, boneless
+  - item: brown sugar
+    quantity: 0.25
+    unit: cup
+    notes: use syrup at Passover
+  - item: cornstarch
+    quantity: 1
+    unit: Tbsp
+    notes: use potato starch at Passover
+  - item: orange juice
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: orange rind
+    quantity: 0
+    unit: null
+    notes: grated; amount not specified
+  text: '- 4 frozen boneless chicken breast cutlets
+
+    - 0.25 cup brown sugar (use syrup at Passover)
+
+    - 1 Tbsp cornstarch (use potato starch at Passover)
+
+    - 1 cup orange juice
+
+    - Grated orange rind
+
+
+    1. Cook all ingredients except the chicken for the sauce over medium heat, stirring constantly until thick and glossy.
+
+    2. Pour the sauce over the frozen chicken breasts.
+
+    3. Bake uncovered for approximately 35 minutes in a 350&deg; oven.'
+  keywords:
+  - chicken
+  - orange
+  - poultry
+  - baked
+  - Passover
+- title: Curried Chicken with Apples and Currants
+  slug: curried-chicken-with-apples-and-currants
+  subtitle_or_note: From Lynn. I've made this for Mom; she loved it.
+  section: entrees
+  ingredients:
+  - item: chicken breasts
+    quantity: 4
+    unit: null
+    notes: boned, if desired
+  - item: flour
+    quantity: 0.25
+    unit: cup
+    notes: null
+  - item: oil
+    quantity: 2
+    unit: Tb
+    notes: null
+  - item: curry powder
+    quantity: 0.75
+    unit: tsp
+    notes: null
+  - item: honey
+    quantity: 1
+    unit: Tb
+    notes: null
+  - item: chicken stock
+    quantity: 5
+    unit: oz
+    notes: null
+  - item: pepper
+    quantity: 1
+    unit: null
+    notes: to taste
+  - item: soy sauce
+    quantity: 1
+    unit: Tb
+    notes: null
+  - item: dry sherry
+    quantity: 1
+    unit: Tb
+    notes: null
+  - item: garlic
+    quantity: 1
+    unit: clove
+    notes: minced
+  - item: parsley
+    quantity: 1
+    unit: Tb
+    notes: chopped
+  - item: currants or raisins
+    quantity: 0.5
+    unit: cup
+    notes: null
+  - item: apples
+    quantity: 2
+    unit: null
+    notes: medium, peeled and sliced
+  - item: walnuts
+    quantity: 0.5
+    unit: cup
+    notes: pieces
+  text: '- 4 chicken breasts (boned, if desired)
+
+    - 0.25 cup flour
+
+    - 2 Tb oil
+
+    - 0.75 tsp curry powder
+
+    - 1 Tb honey
+
+    - 5 oz chicken stock
+
+    - Pepper to taste
+
+    - 1 Tb soy sauce
+
+    - 1 Tb dry sherry
+
+    - 1 clove garlic, minced
+
+    - 1 Tb chopped parsley
+
+    - 0.5 cup currants or raisins
+
+    - 2 medium apples, peeled and sliced
+
+    - 0.5 cup walnut pieces
+
+
+    1. Dredge chicken breasts in flour. Heat oil and brown chicken on high heat, 2 to 3 minutes. Remove from pan and discard oil.
+
+    2. Cook together chicken stock, pepper, garlic, sherry, soy sauce, curry powder, honey, and parsley.
+
+    3. Return chicken breasts to sauce in pan and add apples, currants or raisins, and walnuts. Cook about 10 minutes until chicken is done and sauce is thickened. (Serves 4)'
+  keywords:
+  - chicken
+  - curry
+  - apples
+  - currants
+  - main dish
+- title: May's Chicken (or Flounder Filets) with Vidalia Onion Dressing
+  slug: mays-chicken-or-flounder-filets-with-vidalia-onion-dressing
+  subtitle_or_note: null
+  section: entrees
+  ingredients:
+  - item: boneless chicken breasts or flounder filets
+    quantity: 0
+    unit: null
+    notes: Amount not specified; other types of fish filets may also be used.
+  - item: Virginia Brands Vidalia Onion Vinaigrette Dressing
+    quantity: 0
+    unit: null
+    notes: Amount not specified; available at Price/Costco. Another dressing may be substituted, though diet dressings do not taste as good.
+  - item: corn flake crumbs
+    quantity: 0
+    unit: null
+    notes: Amount not specified; dried bread crumbs may be substituted.
+  text: '- Boneless chicken breasts or flounder filets
+
+    - Virginia Brands Vidalia Onion Vinaigrette Dressing (available at Price/Costco)
+
+    - Corn flake crumbs
+
+
+    1. Preheat oven to 350&deg; for chicken, 450&deg; for fish.
+
+    2. Dip chicken breasts/filets in dressing, then in crumbs. Bake chicken for 30–45 minutes. Bake fish for 4–5 minutes.
+
+
+    Note: I do the same thing, but use whatever dressing I have on hand—diet dressings will work, but don''t taste as good—and dried bread crumbs. Other types of fish filets also taste fine. —Lynn'
+  keywords:
+  - chicken
+  - fish
+  - baked
+  - Vidalia onion dressing
+  - corn flake crumbs
+- title: Chicken Milanese
+  slug: chicken-milanese
+  subtitle_or_note: From Lynn. This is something May used to make when we were kids; it has been adapted as a way to use up leftover chicken and cook it on top of the stove.
+  section: entrees
+  ingredients:
+  - item: onions
+    quantity: 1
+    unit: cup
+    notes: chopped
+  - item: green peppers
+    quantity: 1
+    unit: cup
+    notes: chopped
+  - item: garlic
+    quantity: 2
+    unit: cloves
+    notes: chopped
+  - item: oil
+    quantity: 2
+    unit: Tb
+    notes: null
+  - item: rice
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: fresh mushrooms
+    quantity: 0.5
+    unit: lb
+    notes: approximately; sliced
+  - item: boiling chicken soup
+    quantity: 2
+    unit: cups
+    notes: or substitute 2 cups boiling water plus 2 bouillon cubes
+  - item: salt
+    quantity: 1
+    unit: tsp
+    notes: omit if using bouillon cubes
+  - item: pepper
+    quantity: 0.5
+    unit: tsp
+    notes: null
+  - item: oregano
+    quantity: 1
+    unit: tsp
+    notes: approximately
+  - item: tomatoes
+    quantity: 1
+    unit: can
+    notes: No. 2.5 can; a large can
+  - item: cooked chicken
+    quantity: 0
+    unit: null
+    notes: quantity not specified; cut up into good-sized pieces
+  text: '- 1 cup chopped onions
+
+    - 1 cup chopped green peppers
+
+    - 2 chopped garlic cloves
+
+    - 2 Tb oil
+
+    - 1 cup rice
+
+    - 0.5 lb or so sliced fresh mushrooms
+
+    - 2 cups boiling chicken soup (or 2 cups boiling water + 2 bouillon cubes)
+
+    - 1 tsp salt (don''t use if using bouillon cubes)
+
+    - 0.5 tsp pepper
+
+    - 1 tsp oregano (or so)
+
+    - 1 No. 2.5 can tomatoes (that''s a large can)
+
+    - Cooked chicken, cut up into good-sized pieces
+
+
+    1. Saute onions, peppers, and garlic in oil for several minutes, until soft. Add rice and saute until brown.
+
+    2. Add mushrooms, boiling chicken soup, salt, pepper, oregano, and tomatoes. Cover and let simmer for 25 minutes.
+
+    3. Add chicken and cook uncovered just long enough to heat it through.'
+  keywords:
+  - chicken
+  - rice
+  - mushrooms
+  - stovetop
+  - leftovers
+- title: Veal Rolls Sauterne
+  slug: veal-rolls-sauterne
+  subtitle_or_note: From Frieda Lazer's sister, Fanny.
+  section: entrees
+  ingredients:
+  - item: veal
+    quantity: 2
+    unit: lb
+    notes: ground
+  - item: matzo meal
+    quantity: 0.5
+    unit: cup
+    notes: null
+  - item: eggs
+    quantity: 2
+    unit: null
+    notes: slightly beaten
+  - item: water
+    quantity: 0.25
+    unit: cup
+    notes: null
+  - item: parsley
+    quantity: 0.25
+    unit: cup
+    notes: minced
+  - item: salt
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: ginger
+    quantity: 0.5
+    unit: tsp
+    notes: null
+  - item: matzo meal
+    quantity: 0.5
+    unit: cup
+    notes: mixed with a little paprika
+  - item: condensed clear chicken soup
+    quantity: 1
+    unit: can
+    notes: null
+  - item: sauterne
+    quantity: 0.75
+    unit: cup
+    notes: null
+  text: '- 2 lb ground veal
+
+    - 0.5 cup matzo meal
+
+    - 2 eggs, slightly beaten
+
+    - 0.25 cup water
+
+    - 0.25 cup minced parsley
+
+    - 1 tsp salt
+
+    - 0.5 tsp ginger
+
+    - 0.5 cup matzo meal, mixed with a little paprika
+
+    - 1 can condensed clear chicken soup
+
+    - 0.75 cup sauterne
+
+
+    1. Combine veal, 0.5 cup matzo meal, eggs, water, parsley, salt and ginger.
+
+    2. Shape into 12 rolls, 3 inches long.
+
+    3. Roll in matzo meal mixed with paprika.
+
+    4. Brown rolls in a small amount of fat.
+
+    5. Blend soup and wine. Pour over meat.
+
+    6. Cover and bring to a boil; simmer 30-40 minutes.'
+  keywords:
+  - veal
+  - Passover
+  - main dish
+  - matzo meal
+  - sauterne
+- title: Meat & Potato Pie
+  slug: meat-potato-pie
+  subtitle_or_note: Even Harriet liked this when she was a child!
+  section: entrees
+  ingredients:
+  - item: potatoes
+    quantity: 5
+    unit: null
+    notes: large; 5–6 total
+  - item: beef
+    quantity: 1.5
+    unit: lbs
+    notes: chopped
+  - item: onion
+    quantity: 1
+    unit: null
+    notes: large, minced
+  - item: salt
+    quantity: 0
+    unit: null
+    notes: to taste; amount not specified
+  - item: pepper
+    quantity: 0
+    unit: null
+    notes: to taste; amount not specified
+  - item: garlic
+    quantity: 0
+    unit: null
+    notes: amount not specified
+  - item: margarine
+    quantity: 2
+    unit: Tb
+    notes: null
+  - item: egg
+    quantity: 1
+    unit: null
+    notes: null
+  - item: paprika
+    quantity: 0
+    unit: null
+    notes: for sprinkling; amount not specified
+  text: '- 5–6 large potatoes
+
+    - 1.5 lbs chopped beef
+
+    - 1 large onion, minced
+
+    - Salt, pepper, garlic
+
+    - 2 Tb margarine
+
+    - 1 egg
+
+    - Paprika
+
+
+    1. Peel and cut the potatoes into large chunks. Boil in salted water until soft, about 20 minutes.
+
+    2. While the potatoes are boiling, place the beef, minced onion, and seasonings to taste in a large frying pan and cook slowly, until the meat is browned and the onions are soft. Turn the meat over as it cooks.
+
+    3. Drain the cooked meat mixture, saving the juices that came out from cooking.
+
+    4. Prepare mashed potatoes by beating the cooked potatoes with the margarine, egg, and salt and pepper to taste.
+
+    5. Spread half of the whipped potatoes into a casserole (8-by-8-inch or larger); cover with the drained meat mixture, and then the rest of the potatoes.
+
+    6. Pour the reserved liquid on the top, and sprinkle with paprika.
+
+    7. Bake in a 375&deg; oven for 45 minutes or until the top is nicely browned.'
+  keywords:
+  - beef
+  - potatoes
+  - casserole
+  - main dish
+  - meat pie
+- title: Sweet & Sour Meatballs
+  slug: sweet-sour-meatballs
+  subtitle_or_note: null
+  section: entrees
+  ingredients:
+  - item: jellied cranberry sauce
+    quantity: 1
+    unit: 16-oz can
+    notes: null
+  - item: chili sauce
+    quantity: 1
+    unit: jar
+    notes: Heinz
+  - item: beef
+    quantity: 3
+    unit: lbs
+    notes: chopped
+  - item: eggs
+    quantity: 2
+    unit: null
+    notes: null
+  - item: bread crumbs or matzo meal
+    quantity: 0.5
+    unit: cup
+    notes: null
+  - item: onion
+    quantity: 1
+    unit: null
+    notes: chopped very fine
+  - item: ketchup
+    quantity: 0.25
+    unit: cup
+    notes: null
+  - item: Worcestershire sauce
+    quantity: 1
+    unit: Tb
+    notes: or more
+  - item: seasoned broth
+    quantity: 1
+    unit: packet
+    notes: '"G. Washington''s" is May''s favorite'
+  text: '- 1 16-oz can jellied cranberry sauce
+
+    - 1 jar Heinz chili sauce
+
+    - 3 lbs chopped beef
+
+    - 2 eggs
+
+    - 0.5 cup bread crumbs or matzo meal
+
+    - 1 onion, chopped very fine
+
+    - 0.25 cup ketchup
+
+    - 1 Tb or more Worcestershire sauce
+
+    - Seasoned broth packet ("G. Washington''s" is May''s favorite)
+
+
+    1. Empty the cranberry sauce and the chili sauce into a pot large enough to hold all the meatballs. Bring the sauce to a boil, stirring until smooth. It takes a while for the cranberry sauce to melt down.
+
+    2. While the sauce is brewing, make meatball mixture by mixing together all of the remaining ingredients. (Don''t worry about exact ingredients - just make some meatballs you like!)
+
+    3. Fashion your meatballs into whatever size you like (smaller for cocktail size, larger for use as an entree); drop them into the boiling sauce.
+
+    4. The meatballs should cook in 45 minutes to one hour. You get to taste until they''re done.
+
+    5. If possible, refrigerate overnight, which makes it simpler to remove congealed fat. These freeze very well too. Serve with rice for an entree.'
+  keywords:
+  - meatballs
+  - sweet and sour
+  - beef
+  - cranberry sauce
+  - main dish
+- title: Braised Brisket with Parsley-Lemon Sauce
+  slug: braised-brisket-with-parsley-lemon-sauce
+  subtitle_or_note: From Harriet.
+  section: entrees
+  ingredients:
+  - item: red wine
+    quantity: 1
+    unit: bottle
+    notes: 750 ml; hearty
+  - item: Marsala or Tokay
+    quantity: 1
+    unit: cup
+    notes: dry
+  - item: shallots or scallions
+    quantity: 7
+    unit: null
+    notes: large, chopped
+  - item: garlic
+    quantity: 3
+    unit: cloves
+    notes: large, chopped
+  - item: tomato paste
+    quantity: 2
+    unit: Tb
+    notes: null
+  - item: juniper berries
+    quantity: 10
+    unit: null
+    notes: crushed
+  - item: bay leaf
+    quantity: 1
+    unit: null
+    notes: crumbled
+  - item: dried basil
+    quantity: 1
+    unit: tsp
+    notes: crumbled
+  - item: dried rosemary
+    quantity: 0.5
+    unit: tsp
+    notes: crumbled
+  - item: dried thyme
+    quantity: 0.5
+    unit: tsp
+    notes: crumbled
+  - item: brandy
+    quantity: 3
+    unit: Tb
+    notes: null
+  - item: flat-cut brisket
+    quantity: 1
+    unit: piece
+    notes: 5-pound
+  - item: salt and pepper
+    quantity: 0
+    unit: null
+    notes: To taste; amount not specified, for brisket
+  - item: olive oil
+    quantity: 0.25
+    unit: cup
+    notes: null
+  - item: onions
+    quantity: 2
+    unit: null
+    notes: medium, chopped
+  - item: carrots
+    quantity: 2
+    unit: null
+    notes: chopped
+  - item: celery
+    quantity: 1
+    unit: stalk
+    notes: chopped
+  - item: garlic
+    quantity: 2
+    unit: cloves
+    notes: chopped
+  - item: Hungarian sweet paprika
+    quantity: 2
+    unit: tsp
+    notes: null
+  - item: Parsley-Lemon Sauce
+    quantity: 1
+    unit: recipe
+    notes: See recipe below
+  - item: fresh Italian parsley
+    quantity: 1
+    unit: bunch
+    notes: large; leaves only, chopped
+  - item: fresh lemon juice
+    quantity: 0.25
+    unit: cup
+    notes: null
+  - item: roasted red peppers
+    quantity: 2
+    unit: pieces
+    notes: 2-by-1-inch; canned or jarred, drained and chopped
+  - item: shallots
+    quantity: 2
+    unit: null
+    notes: finely chopped
+  - item: balsamic or red wine vinegar
+    quantity: 1
+    unit: Tb
+    notes: null
+  - item: garlic
+    quantity: 1
+    unit: clove
+    notes: chopped
+  - item: olive oil
+    quantity: 0.75
+    unit: cup
+    notes: null
+  - item: capers
+    quantity: 1.5
+    unit: Tb
+    notes: drained
+  - item: lemon peel
+    quantity: 1
+    unit: tsp
+    notes: grated
+  - item: salt and pepper
+    quantity: 0
+    unit: null
+    notes: To taste; amount not specified, for sauce
+  text: '## Marinade
+
+
+    - 1 (750 ml) bottle hearty red wine
+
+    - 1 cup dry Marsala or Tokay
+
+    - 7 large shallots or scallions, chopped
+
+    - 3 large garlic cloves, chopped
+
+    - 2 Tb tomato paste
+
+    - 10 juniper berries, crushed
+
+    - 1 bay leaf, crumbled
+
+    - 1 tsp dried basil, crumbled
+
+    - 0.5 tsp dried rosemary, crumbled
+
+    - 0.5 tsp dried thyme, crumbled
+
+    - 3 Tb brandy
+
+
+    ## Brisket
+
+
+    - 1 5-pound piece flat-cut brisket
+
+    - Salt and pepper
+
+    - 0.25 cup olive oil
+
+    - 2 medium onions, chopped
+
+    - 2 carrots, chopped
+
+    - 1 celery stalk, chopped
+
+    - 2 garlic cloves, chopped
+
+    - 2 tsp Hungarian sweet paprika
+
+    - Parsley-Lemon Sauce (see recipe below)
+
+
+    1. Combine first 10 ingredients in medium saucepan. Bring to boil. Reduce heat and simmer 20 minutes.
+
+    2. Cool. Add brandy.
+
+    3. Place brisket in large glass dish or into double-thick plastic bag (I use two garbage bags). Add wine mixture. Cover with plastic (or tie bag) and place in refrigerator for 24 hours.
+
+    4. Remove brisket from marinade and pat dry. Season with salt and pepper.
+
+    5. Strain marinade and reserve.
+
+    6. Heat olive oil in heavy large Dutch oven over medium-high heat. Add meat and cook until brown. Remove the meat and set aside.
+
+    7. Reduce heat to medium. Add onions, carrots, celery and 2 garlic cloves to pot. Cook vegetables until soft, stirring frequently, about 10 minutes.
+
+    8. Mix in the paprika, add reserved marinade, and bring to boil.
+
+    9. Return brisket to Dutch oven. Bring to boil. Reduce heat to low, cover and simmer gently until brisket is tender, turning once, about 4.5 hours. (Can be prepared 2 days ahead. Refrigerate brisket in cooking liquid. Before serving, remove fat from surface.)
+
+    10. Transfer brisket to cutting surface and cool 20 minutes for easier slicing.
+
+    11. Strain pan juices and degrease; reheat over medium-low heat.
+
+    12. Slice brisket thinly across the grain. Arrange in overlapping slices on serving platter and moisten lightly with pan juices. Serve with pan juices and Parsley-Lemon Sauce.
+
+
+    ## Parsley-Lemon Sauce
+
+
+    - 1 large bunch fresh Italian parsley, leaves only, chopped
+
+    - 0.25 cup fresh lemon juice
+
+    - 2 2-by-1-inch pieces canned/jarred roasted red peppers, drained and chopped
+
+    - 2 shallots, finely chopped
+
+    - 1 Tb balsamic or red wine vinegar
+
+    - 1 garlic clove, chopped
+
+    - 0.75 cup olive oil
+
+    - 1.5 Tb drained capers
+
+    - 1 tsp grated lemon peel
+
+    - Salt and pepper
+
+
+    1. Combine first 7 ingredients in medium bowl.
+
+    2. Gradually whisk in olive oil. Add capers and lemon peel. Season with salt and pepper.
+
+
+    (Can be prepared 4 hours ahead. Cover and let stand at room temperature. Stir before using.)'
+  keywords:
+  - brisket
+  - beef
+  - braised
+  - entree
+  - make-ahead
+- title: Beef Roast in Garlic Sauce
+  slug: beef-roast-in-garlic-sauce
+  subtitle_or_note: null
+  section: entrees
+  ingredients:
+  - item: beef tenderloin
+    quantity: 1.5
+    unit: lbs
+    notes: Use 1.5–2 lbs, or a roast beef cut such as sirloin tip or round.
+  - item: coarse salt
+    quantity: 0
+    unit: null
+    notes: Amount not specified.
+  - item: flour
+    quantity: 0
+    unit: null
+    notes: Amount not specified; for dusting the meat.
+  - item: olive oil
+    quantity: 2
+    unit: Tb
+    notes: null
+  - item: pearl onions
+    quantity: 8
+    unit: null
+    notes: Use 8–12 onions; peeled and cut in half lengthwise.
+  - item: red wine vinegar
+    quantity: 3
+    unit: Tb
+    notes: null
+  - item: garlic
+    quantity: 6
+    unit: cloves
+    notes: crushed
+  - item: parsley
+    quantity: 2
+    unit: Tb
+    notes: minced
+  - item: pepper
+    quantity: 0.5
+    unit: tsp
+    notes: freshly ground
+  - item: beef broth
+    quantity: 1
+    unit: cup
+    notes: null
+  text: '- 1.5–2 lbs beef tenderloin, or a roast beef cut, such as sirloin tip or round
+
+    - Coarse salt
+
+    - Flour
+
+    - 2 Tb olive oil
+
+    - 8–12 pearl onions, peeled and cut in half lengthwise
+
+    - 3 Tb red wine vinegar
+
+    - 6 cloves garlic, crushed
+
+    - 2 Tb minced parsley
+
+    - 0.5 tsp freshly ground pepper
+
+    - 1 cup beef broth
+
+
+    1. Sprinkle the meat with salt, then dust with flour. Heat the oil in a deep casserole and brown the meat on all sides.
+
+    2. Add the onions and vinegar to the casserole and cook slowly, covered, turning occasionally, for 15 minutes.
+
+    3. Meanwhile, in a blender or food processor, mix together the garlic, parsley, and pepper. Gradually add the broth.
+
+    4. At the end of the fifteen minutes of cooking, pour the broth mixture over the beef and continue cooking, covered, for another 10–15 minutes more for rare to medium rare; cook a little longer for well done.
+
+    5. Slice the meat and serve with the sauce and onions.'
+  keywords:
+  - beef
+  - roast
+  - garlic sauce
+  - main course
+  - dinner
+- title: Szekely Goulash
+  slug: szekely-goulash
+  subtitle_or_note: From Marcia.
+  section: entrees
+  ingredients:
+  - item: oil
+    quantity: 3
+    unit: Tb
+    notes: null
+  - item: onion
+    quantity: 1
+    unit: null
+    notes: small, finely chopped
+  - item: stew meat
+    quantity: 2
+    unit: lbs
+    notes: beef, veal or mixed
+  - item: sauerkraut
+    quantity: 2
+    unit: lbs
+    notes: null
+  - item: canned tomatoes
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: caraway seeds
+    quantity: 2
+    unit: Tb
+    notes: null
+  - item: salt and pepper
+    quantity: 1
+    unit: null
+    notes: to taste
+  - item: sour cream
+    quantity: 1
+    unit: pint
+    notes: optional
+  text: '- 3 Tb oil
+
+    - 1 small onion, finely chopped
+
+    - 2 lbs stew meat (beef, veal or mixed)
+
+    - 2 lbs sauerkraut
+
+    - 1 cup canned tomatoes
+
+    - 2 Tb caraway seeds
+
+    - Salt & pepper
+
+    - 1 pint sour cream (optional)
+
+
+    1. Brown onions and meat in the oil.
+
+    2. Rinse sauerkraut with cold water. Squeeze out juice.
+
+    3. Mix all ingredients together in a deep casserole with cover.
+
+    4. Cover and bake in a 350&deg; oven for 1 to 1.5 hours, until meat is tender (can also be cooked on top of stove over low heat).
+
+    5. Serve with optional sour cream on side.
+
+
+    Serves 4'
+  keywords:
+  - goulash
+  - stew
+  - beef
+  - sauerkraut
+  - Hungarian
+- title: Beef Carbonnade
+  slug: beef-carbonnade
+  subtitle_or_note: From Marcia.
+  section: entrees
+  ingredients:
+  - item: onions
+    quantity: 6
+    unit: null
+    notes: large, sliced (or more if you like)
+  - item: beef for stew
+    quantity: 2
+    unit: lbs
+    notes: floured and seasoned with salt and pepper
+  - item: beer
+    quantity: 12
+    unit: oz
+    notes: null
+  - item: beef broth
+    quantity: 0.5
+    unit: can
+    notes: null
+  - item: oil
+    quantity: 1
+    unit: Tb
+    notes: null
+  - item: garlic
+    quantity: 1
+    unit: clove
+    notes: minced
+  - item: thyme
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: bay leaf
+    quantity: 1
+    unit: null
+    notes: null
+  - item: parsley
+    quantity: 0
+    unit: null
+    notes: amount not specified; chopped, for garnish
+  text: '**Ingredients**
+
+    - 6 large onions, sliced (or more if you like)
+
+    - 2 lbs beef for stew, floured and seasoned with salt and pepper
+
+    - 12 oz beer
+
+    - 0.5 can beef broth
+
+    - 1 Tb oil
+
+    - 1 garlic clove, minced
+
+    - 1 tsp thyme
+
+    - 1 bay leaf
+
+    - Chopped parsley (for garnish)
+
+
+    **Instructions**
+
+    1. Preheat oven to 350&deg;.
+
+    2. Saute onion until golden. Put into a covered casserole.
+
+    3. Brown beef and add to casserole along with all of the other ingredients, except parsley.
+
+    4. Cover and cook in 350&deg; oven for 1.5 hours, or until meat is tender (can also be cooked on top of stove).
+
+    5. Garnish with parsley and serve with broad noodles.
+
+
+    This recipe is better on the second day!'
+  keywords:
+  - beef
+  - stew
+  - casserole
+  - beer
+  - onions
+- title: Stuffed Tomatoes (or Peppers) with Meat and Potatoes
+  slug: stuffed-tomatoes-or-peppers-with-meat-and-potatoes
+  subtitle_or_note: I think this recipe is from Aunt Ruth. —Lynn
+  section: entrees
+  ingredients:
+  - item: tomatoes or peppers
+    quantity: 8
+    unit: null
+    notes: null
+  - item: onion
+    quantity: 1
+    unit: null
+    notes: large
+  - item: garlic
+    quantity: 1
+    unit: clove
+    notes: null
+  - item: sugar
+    quantity: 0.5
+    unit: tsp
+    notes: null
+  - item: ground beef
+    quantity: 1
+    unit: lb
+    notes: lean
+  - item: parsley
+    quantity: 2
+    unit: Tb
+    notes: chopped
+  - item: rice
+    quantity: 1
+    unit: Tb
+    notes: heaping, uncooked
+  - item: water
+    quantity: 2
+    unit: Tb
+    notes: null
+  - item: oil
+    quantity: 2
+    unit: tsp
+    notes: null
+  - item: ketchup
+    quantity: 3
+    unit: Tb
+    notes: null
+  - item: potatoes
+    quantity: 3
+    unit: null
+    notes: peeled and quartered
+  text: '- 8 tomatoes or peppers
+
+    - 1 large onion
+
+    - 1 garlic clove
+
+    - 0.5 tsp sugar
+
+    - 1 lb lean ground beef
+
+    - 2 Tb chopped parsley
+
+    - 1 heaping Tb uncooked rice
+
+    - 2 Tb water
+
+    - 2 tsp oil
+
+    - 3 Tb ketchup
+
+    - 3 potatoes, peeled and quartered
+
+
+    1. Wash tomatoes/peppers; core, reserving pulp. Chop onion and garlic.
+
+    2. Make sauce by cooking pulp with onions, garlic, sugar, salt and pepper in skillet until soft.
+
+    3. Combine ground beef, parsley, salt, pepper, rice and water.
+
+    4. Fill tomatoes with meat mixture. Place in skillet with sauce. Add oil, ketchup and potatoes. Cover, and simmer for 45 minutes to 1 hour.'
+  keywords:
+  - stuffed tomatoes
+  - stuffed peppers
+  - ground beef
+  - main dish
+  - dinner
+- title: Stuffed Cabbage
+  slug: stuffed-cabbage
+  subtitle_or_note: null
+  section: entrees
+  ingredients:
+  - item: cabbage
+    quantity: 1
+    unit: head
+    notes: null
+  - item: chopped meat
+    quantity: 2
+    unit: lb
+    notes: null
+  - item: uncooked rice
+    quantity: 0.33
+    unit: cup
+    notes: null
+  - item: water
+    quantity: 0.5
+    unit: cup
+    notes: null
+  - item: salt
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: pepper
+    quantity: 0.25
+    unit: tsp
+    notes: null
+  - item: onion
+    quantity: 1
+    unit: null
+    notes: large, chopped
+  - item: oil
+    quantity: 0
+    unit: null
+    notes: Amount not specified; use a little for sautéing
+  - item: tomato sauce
+    quantity: 2
+    unit: cans
+    notes: null
+  - item: tomatoes or tomato puree
+    quantity: 1
+    unit: can
+    notes: large; add to the sauce
+  - item: ketchup
+    quantity: 0.25
+    unit: cup
+    notes: null
+  - item: brown sugar
+    quantity: 0.5
+    unit: cup
+    notes: null
+  - item: lemon juice
+    quantity: 0.25
+    unit: cup
+    notes: null
+  - item: golden raisins
+    quantity: 0.5
+    unit: cup
+    notes: optional
+  - item: apple
+    quantity: 1
+    unit: null
+    notes: grated, optional
+  - item: ginger snaps
+    quantity: 6
+    unit: null
+    notes: crumbled, optional
+  text: '- 1 head cabbage
+
+
+    **Filling**
+
+
+    - 2 lb chopped meat
+
+    - 0.33 cup uncooked rice
+
+    - 0.5 cup water
+
+    - 1 tsp salt
+
+    - 0.25 tsp pepper
+
+
+    **Sauce**
+
+
+    - 1 large onion, chopped
+
+    - Oil, for sautéing
+
+    - 2 cans tomato sauce
+
+    - 1 large can tomatoes or tomato puree
+
+    - 0.25 cup ketchup
+
+    - 0.5 cup brown sugar
+
+    - 0.25 cup lemon juice
+
+    - 0.5 cup golden raisins, optional
+
+    - 1 apple, grated, optional
+
+    - 6 ginger snaps, crumbled, optional
+
+
+    **Directions**
+
+
+    1. Put the cabbage into boiling water for about 10 minutes. Remove the core and carefully separate the leaves. Reserve the innermost leaves; scrape or cut off the tough stems.
+
+    2. Sauté the onion in a little oil. Add the remaining cabbage, diced. Add all the other sauce ingredients, including the large can of tomatoes or tomato puree, and bring to a boil.
+
+    3. Combine the filling ingredients. Put about 2 Tbsp of filling on each cabbage leaf and roll securely, tucking in the sides.
+
+    4. Put the rolls into the sauce. Taste and adjust the seasoning and sweet-and-sour flavor. Cover and cook over low heat for 1.5 hours, or bake, covered, in a 300&deg;F oven for 2 hours.
+
+
+    Making this a day before you need it and reheating it uncovered in the oven improves the flavor.'
+  keywords:
+  - cabbage
+  - chopped meat
+  - rice
+  - sweet and sour
+  - main dish
+- title: Chinese Spaghetti with Meat Sauce
+  slug: chinese-spaghetti-with-meat-sauce
+  subtitle_or_note: From Lynn. One of my family's favorites. When I made this during the Lazer/Walker/Cohen joint vacation at Kennebunk Beach a while back, Michael liked it too.
+  section: entrees
+  ingredients:
+  - item: Chinese noodles or spaghetti
+    quantity: 1
+    unit: package
+    notes: null
+  - item: beef
+    quantity: 0.5
+    unit: lb
+    notes: chopped
+  - item: ginger root
+    quantity: 2
+    unit: slices
+    notes: finely chopped
+  - item: garlic
+    quantity: 2
+    unit: cloves
+    notes: finely chopped
+  - item: soy sauce
+    quantity: 1
+    unit: Tb
+    notes: or up to 2 Tb
+  - item: green onions
+    quantity: 0.67
+    unit: cup
+    notes: thinly cut
+  - item: cumin
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: curry powder
+    quantity: 1
+    unit: Tb
+    notes: good quality; or less, to taste
+  - item: tomatoes
+    quantity: 1
+    unit: can
+    notes: 1 lb; solid-pack or Italian plum tomatoes with juice, or chopped tomatoes
+  - item: sugar
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: Chinese parsley (cilantro)
+    quantity: 1
+    unit: null
+    notes: optional; amount not specified
+  text: '- 1 package Chinese noodles or spaghetti
+
+    - 0.5 lb chopped beef
+
+    - 2 slices finely chopped ginger root
+
+    - 2 finely chopped garlic cloves
+
+    - 1–2 Tb soy sauce
+
+    - 0.67 cup thinly cut green onions
+
+    - 1 tsp cumin
+
+    - 1 Tb good curry powder (or less, to taste)
+
+    - 1 lb can solid-pack or Italian plum tomatoes, with juice, or chopped tomatoes
+
+    - 1 tsp sugar
+
+    - Chinese parsley (cilantro), optional
+
+
+    1. Prepare one package of Chinese spaghetti (noodles or any thin spaghetti) per package directions. Keep warm in a large pot or bowl.
+
+    2. Mix chopped beef with ginger root, garlic, and soy sauce. Sauté seasoned beef in preheated wok or skillet for 30 seconds.
+
+    3. Add green onions, cumin, and curry powder. Stir-fry for 2 or 3 minutes to cook the beef. Put contents of pan aside.
+
+    4. Add tomatoes and sugar to pan; bring to the steaming point, break up tomatoes if needed, and cook for 2 or 3 minutes more.
+
+    5. Add the meat mixture and reheat briefly in the sauce. Pour over the noodles, mix well, and sprinkle with Chinese parsley over the top if desired.'
+  keywords:
+  - pasta
+  - beef
+  - Chinese noodles
+  - meat sauce
+  - family favorite
+- title: Tzimmes
+  slug: tzimmes
+  subtitle_or_note: From Kitty Arvine.
+  section: entrees
+  ingredients:
+  - item: beef
+    quantity: 0.5
+    unit: cup
+    notes: cooked 0.5 to 0.75 hour in water to cover
+  - item: sweet potatoes
+    quantity: 5
+    unit: null
+    notes: or 6; cut up
+  - item: prunes
+    quantity: 10
+    unit: null
+    notes: null
+  - item: apricots
+    quantity: 0.5
+    unit: lb
+    notes: null
+  - item: white raisins
+    quantity: 0.5
+    unit: cup
+    notes: null
+  - item: apples
+    quantity: 2
+    unit: null
+    notes: peeled and sliced
+  - item: honey
+    quantity: 2
+    unit: Tb
+    notes: null
+  - item: sugar
+    quantity: 0.5
+    unit: cup
+    notes: null
+  text: '- 0.5 cup beef, cooked 0.5 to 0.75 hour in water to cover
+
+    - 5–6 sweet potatoes, cut up
+
+    - 10 prunes
+
+    - 0.5 lb apricots
+
+    - 0.5 cup white raisins
+
+    - 2 apples, peeled and sliced
+
+    - 2 Tb honey
+
+    - 0.5 cup sugar
+
+
+    Put all ingredients together in a pot and simmer for one hour, covered.'
+  keywords:
+  - Jewish
+  - side dish
+  - sweet potatoes
+  - dried fruit
+  - simmered
+- title: Baked Halibut
+  slug: baked-halibut
+  subtitle_or_note: From May.
+  section: entrees
+  ingredients:
+  - item: halibut
+    quantity: 1
+    unit: null
+    notes: fresh; amount not specified
+  - item: buttermilk
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: lemon
+    quantity: 1
+    unit: null
+    notes: juiced
+  - item: dill
+    quantity: 1
+    unit: null
+    notes: chopped; amount not specified
+  text: '- Fresh halibut
+
+    - 1 cup buttermilk
+
+    - Juice of 1 lemon
+
+    - Chopped dill
+
+
+    1. Grease a pan large enough to place the fish in one layer, and put the fish in.
+
+    2. Cover the fish with buttermilk. Add lemon juice and dill.
+
+    3. Bake at 400&deg; for 10–15 minutes, depending on the thickness of the fish.'
+  keywords:
+  - halibut
+  - fish
+  - seafood
+  - baked
+  - buttermilk
+- title: Blintzes
+  slug: blintzes
+  subtitle_or_note: From Harriet.
+  section: entrees
+  ingredients:
+  - item: eggs
+    quantity: 3
+    unit: null
+    notes: For the pancake batter.
+  - item: milk
+    quantity: 1
+    unit: cup
+    notes: For the pancake batter.
+  - item: salt
+    quantity: 0.5
+    unit: tsp
+    notes: For the pancake batter.
+  - item: oil
+    quantity: 2
+    unit: Tb
+    notes: For the pancake batter.
+  - item: flour
+    quantity: 0.75
+    unit: cup
+    notes: For the pancake batter.
+  - item: butter or oil
+    quantity: 1
+    unit: tsp
+    notes: About 1 tsp per pancake for frying; use additional as needed.
+  - item: butter or margarine
+    quantity: 1
+    unit: Tb
+    notes: About 1 Tb for browning the blintzes; add more if needed.
+  - item: butter or margarine
+    quantity: 3
+    unit: Tb
+    notes: For the apple filling.
+  - item: apple
+    quantity: 2
+    unit: cups
+    notes: Finely chopped raw apple; for the apple filling.
+  - item: flour
+    quantity: 1
+    unit: Tb
+    notes: For the apple filling.
+  - item: sugar
+    quantity: 0.25
+    unit: cup
+    notes: Use 0.25 to 0.5 cup; for the apple filling.
+  - item: cinnamon
+    quantity: 0.5
+    unit: tsp
+    notes: For the apple filling.
+  - item: lemon juice
+    quantity: 1
+    unit: tsp
+    notes: For the apple filling.
+  - item: sugar
+    quantity: 0.5
+    unit: cup
+    notes: For the cinnamon sugar served with the apple filling.
+  - item: cinnamon
+    quantity: 2
+    unit: tsp
+    notes: For the cinnamon sugar served with the apple filling.
+  - item: small-curd cottage cheese or pot cheese
+    quantity: 2
+    unit: cups
+    notes: Well-drained; for the cheese filling.
+  - item: egg yolk
+    quantity: 1
+    unit: null
+    notes: For the cheese filling.
+  - item: sugar
+    quantity: 2
+    unit: Tb
+    notes: For the cheese filling.
+  - item: lemon juice
+    quantity: 1
+    unit: Tb
+    notes: For the cheese filling.
+  - item: strawberries, blueberries, or cherries
+    quantity: 2
+    unit: cups
+    notes: Sliced, fresh, pitted, and drained; for the fruit filling.
+  - item: sugar
+    quantity: 3
+    unit: Tb
+    notes: Or to taste; for the fruit filling.
+  - item: cornstarch
+    quantity: 1
+    unit: Tb
+    notes: For the fruit filling.
+  - item: nutmeg
+    quantity: 0.125
+    unit: tsp
+    notes: For the fruit filling.
+  - item: sour cream
+    quantity: 0
+    unit: null
+    notes: Amount not specified; for serving.
+  - item: jam or preserves
+    quantity: 0
+    unit: null
+    notes: Amount not specified; optional serving accompaniment for the cheese filling.
+  - item: cinnamon sugar
+    quantity: 0
+    unit: null
+    notes: Amount not specified; optional serving accompaniment for the cheese filling.
+  - item: brown sugar
+    quantity: 0
+    unit: null
+    notes: Amount not specified; for serving with the fruit filling.
+  text: 'For eight 10-inch pancakes:
+
+
+    - 3 eggs
+
+    - 1 cup milk
+
+    - 0.5 tsp salt
+
+    - 2 Tb oil
+
+    - 0.75 cup flour
+
+    - Butter or oil for frying
+
+    - Fillings (recipes below)
+
+
+    1. Beat the eggs, milk, salt and oil together.
+
+    2. Stir in flour until well blended.
+
+    3. Heat about 1 tsp butter or oil in a 10-inch omelet or frying pan; pour about 0.25 cup of the batter into it, tilting the pan quickly to coat the bottom. Use just enough batter to make a very thin pancake. Cook over medium-high heat until the batter congeals (the bottom should not be browned). Slide out onto a platter so that you stack the pancakes bottom side up.
+
+    4. When all the pancakes are ready, fill them, using 0.25 to 0.5 cup filling in each (see instructions under each filling), and roll.
+
+    5. You can freeze the uncooked filled blintzes, but let them thaw before you brown them.
+
+    6. To brown in butter, melt about 1 Tb butter or margarine in a frying pan, add blintzes, and brown over medium heat, turning once. Add more butter if needed.
+
+    7. Or, you can bake the blintzes: place them in a well-buttered casserole and bake in a hot oven (425&deg;) for ten minutes, or until browned.
+
+
+    Each of the following recipes makes about 2 cups filling, enough for 4 blintzes.
+
+
+    ## Apple Filling (for four blintzes)
+
+
+    - 3 Tb butter or margarine
+
+    - 2 cups finely chopped raw apple
+
+    - 1 Tb flour
+
+    - 0.25 to 0.5 cup sugar
+
+    - 0.5 tsp cinnamon
+
+    - 1 tsp lemon juice
+
+
+    1. Melt butter in saucepan; add the chopped raw apple and cover. Cook over medium heat about 5 minutes, stirring occasionally, until apples are almost tender.
+
+    2. Add flour, sugar, cinnamon and lemon juice.
+
+    3. To fill the blintzes, spoon 0.25 cup of filling in center of the pancake. Fold four sides over to encase the filling, making a square pocket.
+
+    4. Serve with sour cream and cinnamon sugar (0.5 cup sugar, 2 tsp cinnamon).
+
+
+    ## Cheese Filling
+
+
+    - 2 cups well-drained small-curd cottage cheese or pot cheese
+
+    - 1 egg yolk
+
+    - 2 Tb sugar
+
+    - 1 Tb lemon juice
+
+
+    1. In a small bowl, combine the cheese, egg yolk, sugar, and lemon juice until very well blended.
+
+    2. To fill the blintzes, spread filling along one side of the pancake. Tuck sides in and roll up, starting with side that is spread with filling.
+
+    3. Cook as in master recipe, and serve with sour cream, jam/preserves and/or cinnamon/sugar.
+
+
+    ## Strawberry, Blueberry or Cherry Filling
+
+
+    - 2 cups sliced fresh, pitted, drained fruit
+
+    - 3 Tb sugar (or to taste)
+
+    - 1 Tb cornstarch
+
+    - 0.125 tsp nutmeg
+
+
+    1. In a small bowl, combine all ingredients and mix well.
+
+    2. Spoon 0.25 to 0.5 cup filling into center of a pancake. Fold four sides over to encase the filling, making a square packet.
+
+    3. Heat as instructed in master recipe and serve with sour cream and brown sugar.'
+  keywords:
+  - blintzes
+  - pancakes
+  - breakfast
+  - dessert
+  - fruit and cheese fillings
+- title: Matzo Brei
+  slug: matzo-brei
+  subtitle_or_note: null
+  section: entrees
+  ingredients:
+  - item: matzo
+    quantity: 2
+    unit: sheets
+    notes: null
+  - item: butter
+    quantity: 2
+    unit: oz
+    notes: 4 tablespoons
+  - item: eggs
+    quantity: 4
+    unit: null
+    notes: null
+  - item: water
+    quantity: 0.25
+    unit: cup
+    notes: null
+  - item: salt
+    quantity: 0
+    unit: null
+    notes: Amount not specified
+  - item: cinnamon sugar or jam
+    quantity: 0
+    unit: null
+    notes: Amount not specified; for serving
+  text: '- 2 sheets matzo
+
+    - 2 oz (4 tablespoons) butter
+
+    - 4 eggs
+
+    - Cinnamon sugar or jam, for serving
+
+
+    1. Put sheets of matzo under running water until slightly soft.
+
+    2. Melt butter in a large frying pan. Put matzo into pan for about 30 seconds, until it seems coated with melted butter.
+
+    3. Beat eggs well. Add salt and 0.25 cup water. Pour over the matzo and lift it so egg will run underneath. When eggs seem set, use a large spatula to turn the matzo over and fry until slightly brown.
+
+
+    Serve with cinnamon sugar or jam. Serves 4.'
+  keywords:
+  - breakfast
+  - Passover
+  - Jewish
+  - matzo
+  - eggs
+- title: French Toast
+  slug: french-toast
+  subtitle_or_note: null
+  section: entrees
+  ingredients:
+  - item: eggs
+    quantity: 2
+    unit: null
+    notes: null
+  - item: milk
+    quantity: 1
+    unit: cup
+    notes: Jim uses less milk
+  - item: sugar
+    quantity: 0.5
+    unit: tsp
+    notes: Marcia uses frozen orange juice concentrate instead
+  - item: vanilla
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: cinnamon
+    quantity: 1
+    unit: healthy shake
+    notes: null
+  - item: salt
+    quantity: 1
+    unit: pinch
+    notes: null
+  - item: challah
+    quantity: 1
+    unit: null
+    notes: A few days old is best; amount not specified
+  - item: butter
+    quantity: 1
+    unit: null
+    notes: Melted; amount not specified
+  - item: frozen orange juice concentrate
+    quantity: 1
+    unit: Tb
+    notes: Marcia's alternative to sugar
+  - item: regular orange juice
+    quantity: 1
+    unit: null
+    notes: Jim uses some, along with less milk; amount not specified
+  text: '- 2 eggs
+
+    - 1 cup milk
+
+    - 0.5 tsp sugar (Marcia uses 1 Tb frozen orange juice concentrate instead; Jim uses less milk and some regular orange juice)
+
+    - 1 tsp vanilla
+
+    - Healthy shake cinnamon
+
+    - Pinch of salt
+
+    - Challah (a few days old is best)
+
+
+    1. Mix together well all ingredients except challah in a large bowl.
+
+    2. Slice bread thickly. Dunk challah slices into egg mixture, letting them soak some.
+
+    3. Brown soaked challah well on both sides in melted butter on a pre-heated griddle or in a frying pan.'
+  keywords:
+  - french toast
+  - breakfast
+  - brunch
+  - challah
+  - eggs
+- title: Apple Fritters
+  slug: apple-fritters
+  subtitle_or_note: From Aunt Shirley. Marcia notes that this is one of those recipes that really says “holidays” to her.
+  section: sides-salads
+  ingredients:
+  - item: apples
+    quantity: 2
+    unit: lbs
+    notes: null
+  - item: cake meal
+    quantity: 3
+    unit: Tb
+    notes: null
+  - item: potato starch
+    quantity: 1
+    unit: Tb
+    notes: null
+  - item: eggs
+    quantity: 4
+    unit: null
+    notes: separated
+  - item: sugar
+    quantity: 0.5
+    unit: cup
+    notes: for the cinnamon-sugar mixture
+  - item: cinnamon
+    quantity: 2
+    unit: tsp
+    notes: for the cinnamon-sugar mixture
+  text: '- 2 lbs apples
+
+    - 3 Tb cake meal
+
+    - 1 Tb potato starch
+
+    - 4 eggs, separated
+
+    - Cinnamon-sugar
+
+
+    1. Peel and core apples and cut into 0.33-inch slices.
+
+    2. Beat egg whites until stiff.
+
+    3. Beat yolks and combine with egg whites.
+
+    4. Slowly fold in dry ingredients.
+
+    5. Dip apples in batter and fry. Drain on paper towels.
+
+    6. Dip into cinnamon-sugar mixture (0.5 cup sugar mixed with 2 tsp cinnamon) and serve.'
+  keywords:
+  - apple fritters
+  - apples
+  - Passover
+  - dessert
+  - fried
+- title: Cheese Noodle Pudding
+  slug: cheese-noodle-pudding
+  subtitle_or_note: From Aunt Shirley.
+  section: sides-salads
+  ingredients:
+  - item: eggs
+    quantity: 10
+    unit: null
+    notes: null
+  - item: butter
+    quantity: 0.5
+    unit: lb
+    notes: softened
+  - item: sugar
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: cottage cheese
+    quantity: 1
+    unit: lb
+    notes: null
+  - item: sour cream
+    quantity: 1
+    unit: pint
+    notes: null
+  - item: vanilla
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: raisins
+    quantity: 0.75
+    unit: cups
+    notes: or 1 small can crushed pineapple with juice
+  - item: broad noodles
+    quantity: 1
+    unit: lb
+    notes: cooked
+  - item: sugar
+    quantity: 0.5
+    unit: cup
+    notes: for topping
+  - item: graham crackers
+    quantity: 2
+    unit: cups
+    notes: for topping
+  - item: butter
+    quantity: 0.25
+    unit: cup
+    notes: melted, for topping
+  text: '- 10 eggs
+
+    - 0.5 lb butter, softened
+
+    - 1 cup sugar
+
+    - 1 lb cottage cheese
+
+    - 1 pint sour cream
+
+    - 1 tsp vanilla
+
+    - 0.75 cups raisins OR 1 small can crushed pineapple with juice
+
+    - 1 lb broad noodles, cooked
+
+
+    ### Topping
+
+
+    - 0.5 cup sugar
+
+    - 2 cups graham crackers
+
+    - 0.25 cup butter, melted
+
+
+    1. Beat eggs. Add butter, sugar, cheese, sour cream, vanilla and pineapple/raisins.
+
+    2. Mix in noodles and put in a large greased baking pan.
+
+    3. Make the topping by mixing crumbs with sugar and butter. Sprinkle on top of pudding.
+
+    4. Bake in a 350&deg; oven for 15 minutes; then lower the temperature to 325&deg; and bake for 45 minutes more.'
+  keywords:
+  - dessert
+  - noodle pudding
+  - cottage cheese
+  - raisins
+  - baked
+- title: Oven Noodle Pudding
+  slug: oven-noodle-pudding
+  subtitle_or_note: From Aunt Ruth.
+  section: sides-salads
+  ingredients:
+  - item: noodles
+    quantity: 1
+    unit: pkg
+    notes: fine; 8–10 oz
+  - item: sugar
+    quantity: 0.75
+    unit: cup
+    notes: null
+  - item: eggs
+    quantity: 3
+    unit: null
+    notes: null
+  - item: sour cream
+    quantity: 0.5
+    unit: pint
+    notes: null
+  - item: cottage cheese
+    quantity: 1
+    unit: lb
+    notes: null
+  - item: crushed pineapple
+    quantity: 1
+    unit: small can
+    notes: drained; juice reserved
+  - item: white raisins
+    quantity: 0
+    unit: null
+    notes: quantity not specified
+  - item: corn flake crumbs
+    quantity: 2
+    unit: Tb
+    notes: for topping
+  - item: sugar
+    quantity: 2
+    unit: Tb
+    notes: for topping
+  - item: butter
+    quantity: 0
+    unit: null
+    notes: quantity not specified; for dotting
+  text: '- 1 pkg (8–10 oz) fine noodles
+
+    - 0.75 cup sugar
+
+    - 3 eggs
+
+    - 0.5 pint sour cream
+
+    - 1 lb cottage cheese
+
+    - 1 small can crushed pineapple
+
+    - White raisins
+
+    - 2 Tb corn flake crumbs
+
+    - 2 Tb sugar
+
+    - Butter
+
+
+    1. Boil noodles in salted water as per instructions on package. Drain.
+
+    2. Beat eggs and sugar together and add sour cream. Add drained pineapple (save the juice), cottage cheese, noodles and raisins.
+
+    3. Put mixture into a 9-by-13-inch pan which has been well buttered.
+
+    4. Dribble on the reserved pineapple juice. Add the cornflakes and dot with sugar and butter.
+
+    5. Bake in a 350&deg; oven for 45 minutes.'
+  keywords:
+  - noodle pudding
+  - dessert
+  - noodles
+  - cottage cheese
+  - pineapple
+- title: Passover Mushroom & Onion Farfel
+  slug: passover-mushroom-onion-farfel
+  subtitle_or_note: null
+  section: sides-salads
+  ingredients:
+  - item: eggs
+    quantity: 3
+    unit: null
+    notes: null
+  - item: salt
+    quantity: 0
+    unit: null
+    notes: Amount not specified; to taste.
+  - item: pepper
+    quantity: 0
+    unit: null
+    notes: Amount not specified; to taste.
+  - item: paprika
+    quantity: 0
+    unit: null
+    notes: For the eggs and for sprinkling on top; amount not specified.
+  - item: matzo farfel
+    quantity: 1
+    unit: lb
+    notes: null
+  - item: mushrooms
+    quantity: 1
+    unit: lb
+    notes: null
+  - item: onions
+    quantity: 3
+    unit: null
+    notes: large
+  - item: chicken fat
+    quantity: 0
+    unit: null
+    notes: For dotting on top; amount not specified.
+  - item: oil or margarine
+    quantity: 0
+    unit: null
+    notes: For sautéing; amount not specified.
+  - item: boiling water
+    quantity: 0
+    unit: null
+    notes: Enough to cover the farfel mixture.
+  - item: bouillon cube
+    quantity: 1
+    unit: cube
+    notes: Optional; may be mixed into the boiling water.
+  text: '- 3 eggs
+
+    - Salt, pepper, and paprika
+
+    - 1 lb matzo farfel
+
+    - 1 lb mushrooms
+
+    - 3 large onions
+
+    - Chicken fat
+
+
+    1. Preheat oven to 350&deg;. Beat eggs with salt, pepper and paprika and mix into farfel.
+
+    2. Put farfel into a greased pan, and cook in a 350&deg; oven until dry (about 10-15 minutes).
+
+    3. While farfel is in oven, sauté mushrooms and onions in oil/margarine.
+
+    4. Add mushrooms and onions to farfel. Cover with boiling water (you can also mix in a bouillon cube).
+
+    5. Dot with chicken fat and paprika.
+
+    6. Bake 45 minutes to 1 hour in a 375&deg; oven until slightly brown & water is absorbed.
+
+
+    This makes a large casserole, which serves about 8 people.'
+  keywords:
+  - Passover
+  - casserole
+  - matzo farfel
+  - mushrooms
+  - onions
+- title: Mushroom Barley Casserole
+  slug: mushroom-barley-casserole
+  subtitle_or_note: From Aunt Laura.
+  section: sides-salads
+  ingredients:
+  - item: mushrooms
+    quantity: 1
+    unit: lb
+    notes: null
+  - item: margarine
+    quantity: 0.25
+    unit: cup
+    notes: melted
+  - item: onion
+    quantity: 1
+    unit: null
+    notes: large, chopped
+  - item: salt
+    quantity: 0.5
+    unit: tsp
+    notes: null
+  - item: barley
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: chicken broth
+    quantity: 4
+    unit: cups
+    notes: null
+  text: '- 1 lb mushrooms
+
+    - 0.25 cup margarine, melted
+
+    - 1 large onion, chopped
+
+    - 0.5 tsp salt
+
+    - 1 cup barley
+
+    - 4 cups chicken broth
+
+
+    1. Saute mushrooms and onions and seasonings in margarine.
+
+    2. Add barley and brown lightly.
+
+    3. Put into a 3-quart greased casserole.
+
+    4. Add broth and stir.
+
+    5. Cover and bake for 1.5 hours in a 350&deg; oven.'
+  keywords:
+  - casserole
+  - mushrooms
+  - barley
+  - side dish
+  - baked
+- title: Potato Kugel
+  slug: potato-kugel
+  subtitle_or_note: null
+  section: sides-salads
+  ingredients:
+  - item: oil
+    quantity: 0.25
+    unit: cup
+    notes: null
+  - item: potatoes
+    quantity: 4
+    unit: null
+    notes: large, peeled and cut into chunks if using a food processor
+  - item: onion
+    quantity: 1
+    unit: null
+    notes: large, quartered if using a food processor
+  - item: eggs
+    quantity: 3
+    unit: null
+    notes: null
+  - item: salt
+    quantity: 1.5
+    unit: tsp
+    notes: null
+  - item: pepper
+    quantity: 0.25
+    unit: tsp
+    notes: null
+  - item: flour or potato starch
+    quantity: 0.25
+    unit: cup
+    notes: null
+  - item: baking powder
+    quantity: 0.5
+    unit: tsp
+    notes: null
+  text: '- 0.25 cup oil
+
+    - 4 large potatoes, peeled and cut into chunks (if using a food processor)
+
+    - 1 large onion, quartered (if using a processor)
+
+    - 3 eggs
+
+    - 1.5 tsp salt
+
+    - 0.25 tsp pepper
+
+    - 0.25 cup flour or potato starch
+
+    - 0.5 tsp baking powder
+
+
+    1. Preheat oven to 375&deg;.
+
+    2. Put oil into an 8-inch square pan. Place pan in oven and heat until piping hot (about 5 minutes).
+
+    3. Either manually grate, chop, or use a food processor to grate the potatoes. Put into a colander. Rinse under water and drain well.
+
+    4. Grate onion into potatoes.
+
+    5. Beat eggs and add to mixture with salt, pepper, and flour. Add 2 Tb of hot oil to mixture. Mix well. Pour into hot pan.
+
+    6. Bake uncovered at 375&deg; for about 1 hour, until crispy and brown.
+
+
+    Makes about 6–8 servings.'
+  keywords:
+  - potatoes
+  - kugel
+  - side dish
+  - baked
+  - crispy
+- title: Matzo Kugel
+  slug: matzo-kugel
+  subtitle_or_note: null
+  section: sides-salads
+  ingredients:
+  - item: onion
+    quantity: 1
+    unit: null
+    notes: large, diced
+  - item: celery
+    quantity: 1
+    unit: cup
+    notes: diced
+  - item: oil
+    quantity: 6
+    unit: Tb
+    notes: null
+  - item: matzo
+    quantity: 6
+    unit: null
+    notes: broken into small pieces
+  - item: salt
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: pepper
+    quantity: 0.25
+    unit: tsp
+    notes: null
+  - item: eggs
+    quantity: 2
+    unit: null
+    notes: slightly beaten
+  - item: condensed clear chicken soup
+    quantity: 1
+    unit: can
+    notes: null
+  - item: water
+    quantity: 1.25
+    unit: cups
+    notes: hot
+  text: '- 1 large onion, diced
+
+    - 1 cup celery, diced
+
+    - 6 Tb oil
+
+    - 6 matzo, broken into small pieces
+
+    - 1 tsp salt
+
+    - 0.25 tsp pepper
+
+    - 2 eggs, slightly beaten
+
+    - 1 can condensed clear chicken soup
+
+    - 1.25 cups hot water
+
+
+    1. Saute onion and celery in oil until onion is tender. Add broken matzo.
+
+    2. Combine remaining ingredients; add to matzo mixture.
+
+    3. Pour into a well-greased 1.5-quart baking dish (an 8-inch square baking pan will do).
+
+    4. Bake in a 375&deg; oven for 30 minutes or until firm and slightly brown.'
+  keywords:
+  - Passover
+  - side dish
+  - matzo
+  - onion
+  - celery
+- title: Mashed Potato Cakes
+  slug: mashed-potato-cakes
+  subtitle_or_note: From Harriet. We all remember eating these at Tante Yette's when we were young. My mother always said that no one could figure out how she could feed a family on one potato—or make them taste so good! She guessed the secret was chicken fat. However, when I asked her to show me how to make them, there was no chicken fat in sight. They've become a favorite of Jim and Michael anyway.
+  section: sides-salads
+  ingredients:
+  - item: eggs
+    quantity: 0
+    unit: null
+    notes: Amount not specified; depends on how much potato remains, with at least one extra egg used for texture
+  - item: leftover mashed potatoes
+    quantity: 0
+    unit: null
+    notes: Amount not specified
+  - item: matzo meal
+    quantity: 0
+    unit: null
+    notes: Add until the potatoes reach the proper consistency
+  - item: salt
+    quantity: 0
+    unit: null
+    notes: To taste
+  - item: pepper
+    quantity: 0
+    unit: null
+    notes: To taste
+  - item: oil
+    quantity: 0
+    unit: null
+    notes: For frying; butter may be used instead
+  text: '- Eggs
+
+    - Leftover mashed potatoes
+
+    - Matzo meal
+
+    - Salt and pepper
+
+    - Oil (or butter)
+
+
+    1. Beat eggs in a bowl. The amount depends on how much potatoes you have left. But use at least one more egg than you should. (The matzo meal will absorb the extra liquid, and that''s what gives the proper texture to the pancakes.)
+
+    2. Mix in the leftover potatoes until well blended. Add salt and pepper to taste.
+
+    3. Add matzo meal until the potatoes reach the proper consistency (about how the potatoes started!).
+
+    4. Form into cakes (the size of potato latkas), and fry in oil, turning over when properly browned; then brown the other side.'
+  keywords:
+  - potato pancakes
+  - potato cakes
+  - matzo meal
+  - leftover mashed potatoes
+  - side dish
+- title: Whipped Sweet Potatoes
+  slug: whipped-sweet-potatoes
+  subtitle_or_note: From Aunt Hilda.
+  section: sides-salads
+  ingredients:
+  - item: sweet potatoes
+    quantity: 1
+    unit: can
+    notes: null
+  - item: margarine
+    quantity: 0
+    unit: null
+    notes: Amount not specified; butter or margarine is also used to dot the top
+  - item: cinnamon
+    quantity: 0
+    unit: null
+    notes: Amount not specified
+  - item: nutmeg
+    quantity: 0
+    unit: null
+    notes: Amount not specified
+  - item: brown sugar
+    quantity: 0
+    unit: null
+    notes: Amount not specified; additional brown sugar is used for topping
+  text: '- 1 can sweet potatoes
+
+    - Margarine
+
+    - Cinnamon
+
+    - Nutmeg
+
+    - Brown sugar
+
+
+    1. Beat all ingredients well until whipped.
+
+    2. Put into a greased baking dish, dot with butter/margarine and more brown sugar and heat for 0.5 hour.'
+  keywords:
+  - sweet potatoes
+  - side dish
+  - vegetarian
+  - Thanksgiving
+  - whipped
+- title: Roasted Root Vegetables
+  slug: roasted-root-vegetables
+  subtitle_or_note: From Harriet. Made famous by May.
+  section: sides-salads
+  ingredients:
+  - item: pearl onions
+    quantity: 24
+    unit: null
+    notes: blanched 1 minute and peeled
+  - item: baby turnips
+    quantity: 18
+    unit: null
+    notes: unpeeled, trimmed and scrubbed; or use 4-5 regular-sized turnips, peeled and cut into cubes
+  - item: baby beets
+    quantity: 18
+    unit: null
+    notes: unpeeled, trimmed and scrubbed; or use an equivalent amount of regular-sized beets, peeled and cut into cubes
+  - item: olive oil
+    quantity: 0.5
+    unit: cup
+    notes: null
+  - item: salt and pepper
+    quantity: 0
+    unit: null
+    notes: amount not specified
+  - item: fresh parsley
+    quantity: 0.25
+    unit: cup
+    notes: chopped
+  - item: fresh thyme
+    quantity: 2
+    unit: Tb
+    notes: chopped; or use 1 tsp dried
+  text: '- 24 pearl onions, blanched 1 minute and peeled
+
+    - 18 baby turnips (unpeeled), trimmed and scrubbed, or 4-5 regular-sized turnips, peeled and cut into cubes
+
+    - 18 baby beets (unpeeled), trimmed and scrubbed, or an equivalent amount of regular-sized beets, peeled and cut into cubes
+
+    - 0.5 cup olive oil
+
+    - Salt and pepper
+
+    - 0.25 cup chopped fresh parsley
+
+    - 2 Tb chopped fresh thyme (or 1 tsp dried)
+
+
+    Serves 6.
+
+
+    1. Preheat oven to 375&deg;.
+
+    2. Place onions, turnips and beets in large roasting pan. Pour oil over and turn vegetables to coat well.
+
+    3. Season with salt and pepper.
+
+    4. Roast until tender and beginning to brown, stirring occasionally, about 45 minutes.
+
+    5. Transfer vegetables to serving platter. Sprinkle with parsley and thyme and serve.'
+  keywords:
+  - side dish
+  - roasted
+  - root vegetables
+  - beets
+  - turnips
+- title: Cucumbers
+  slug: cucumbers
+  subtitle_or_note: From Aunt Shirley.
+  section: sides-salads
+  ingredients:
+  - item: cucumbers
+    quantity: 0
+    unit: null
+    notes: amount not specified; also called cukes
+  - item: salt
+    quantity: 0
+    unit: null
+    notes: amount not specified
+  - item: parsley
+    quantity: 0
+    unit: null
+    notes: chopped, for garnish; amount not specified
+  - item: sugar
+    quantity: 0.5
+    unit: cup
+    notes: null
+  - item: water
+    quantity: 0.333
+    unit: cup
+    notes: null
+  - item: vinegar
+    quantity: 0.333
+    unit: cup
+    notes: null
+  - item: garlic powder
+    quantity: 0
+    unit: null
+    notes: amount not specified
+  text: '- Cukes (cucumbers)
+
+    - Salt
+
+    - Parsley, chopped (for garnish)
+
+
+    **Dressing**
+
+
+    - 0.5 cup sugar
+
+    - 0.333 cup water
+
+    - 0.333 cup vinegar
+
+    - Garlic powder
+
+
+    1. Peel and slice the cucumbers very thinly (#3 blade in the food processor).
+
+    2. Salt and let stand for 0.5 hour.
+
+    3. Squeeze out the water.
+
+    4. Mix together the dressing ingredients.
+
+    5. Sprinkle on parsley for color.'
+  keywords:
+  - cucumbers
+  - salad
+  - side dish
+  - vegetarian
+  - no-cook
+- title: Cranberry Jello Mold
+  slug: cranberry-jello-mold
+  subtitle_or_note: 'An old Karpen/Lazer family favorite. After we got married, I discovered it was an old Cohen family favorite too: Charlotte, Seth''s mom, had the same recipe.'
+  section: sides-salads
+  ingredients:
+  - item: Jello
+    quantity: 1
+    unit: large package
+    notes: cherry or raspberry
+  - item: water
+    quantity: 2
+    unit: cups
+    notes: hot
+  - item: orange juice
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: jellied cranberry sauce
+    quantity: 1
+    unit: large can
+    notes: mashed
+  - item: crushed pineapple
+    quantity: 1
+    unit: cup
+    notes: canned
+  - item: nuts
+    quantity: 0.5
+    unit: cup
+    notes: chopped
+  text: '- 1 large package cherry or raspberry Jello
+
+    - 2 cups hot water
+
+    - 1 cup orange juice
+
+    - 1 large can jellied cranberry sauce, mashed
+
+    - 1 cup canned crushed pineapple
+
+    - 0.5 cup chopped nuts
+
+
+    1. Dissolve Jello in hot water. Add orange juice and cranberry sauce. Chill in fridge until thick.
+
+    2. Add pineapple and chopped nuts. Stir thoroughly. Chill until firm.'
+  keywords:
+  - dessert
+  - Jello mold
+  - cranberry
+  - pineapple
+  - make-ahead
+- title: Cranberry Relish
+  slug: cranberry-relish
+  subtitle_or_note: From Lynn. I started bringing this to Thanksgiving dinners not long after I got my first Cuisinart. Aunt Hilda always liked it a lot.
+  section: sides-salads
+  ingredients:
+  - item: cranberries
+    quantity: 1
+    unit: lb
+    notes: 4 cups; fresh
+  - item: navel orange
+    quantity: 1
+    unit: null
+    notes: small; cut in eighths, including rind
+  - item: sugar
+    quantity: 0.75
+    unit: cup
+    notes: or to taste
+  - item: bourbon, Grand Marnier, or Cointreau
+    quantity: 3
+    unit: Tb
+    notes: my favorite
+  text: '- 1 lb (4 cups) fresh cranberries
+
+    - 1 small navel orange, cut in eighths, including rind
+
+    - 0.75 cup sugar (or to taste)
+
+    - 3 Tb bourbon, Grand Marnier, or Cointreau (my favorite)
+
+
+    1. Add one-half of berries and one-half of the orange pieces to food processor beaker with metal blade. Process, turning on and off rapidly until mixture is evenly chopped to desired texture. Transfer to a bowl.
+
+    2. Repeat with remaining berries and orange pieces.
+
+    3. Return first batch to beaker. Add sugar and liquor. Process to mix. Taste and add more sugar if desired.
+
+    4. Store in airtight container in fridge. Makes about 3.5 cups.'
+  keywords:
+  - cranberry
+  - relish
+  - condiment
+  - Thanksgiving
+  - no-cook
+- title: Shredded Black Radish
+  slug: shredded-black-radish
+  subtitle_or_note: From Aunt Shirley.
+  section: sides-salads
+  ingredients:
+  - item: black radish
+    quantity: 1
+    unit: null
+    notes: null
+  - item: eggs
+    quantity: 2
+    unit: null
+    notes: hard-boiled
+  - item: onion
+    quantity: 0.5
+    unit: null
+    notes: large
+  - item: chicken fat
+    quantity: 0
+    unit: null
+    notes: a little bit of
+  - item: salt
+    quantity: 0
+    unit: null
+    notes: to taste
+  - item: pepper
+    quantity: 0
+    unit: null
+    notes: to taste
+  text: '- 1 black radish
+
+    - 2 hard-boiled eggs
+
+    - 0.5 large onion
+
+    - "A little bit of" chicken fat
+
+    - Salt & pepper, to taste
+
+
+    1. Peel the radish. Shred it, the eggs & onion.
+
+    2. Mix together. Add chicken fat, salt & pepper. Mix again.'
+  keywords:
+  - salad
+  - radish
+  - eggs
+  - onion
+  - side dish
+- title: Horseradish
+  slug: horseradish
+  subtitle_or_note: From Aunt Shirley.
+  section: sides-salads
+  ingredients:
+  - item: horseradish
+    quantity: 1
+    unit: null
+    notes: about 4 inches long
+  - item: salt
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: sugar
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: white vinegar
+    quantity: 2
+    unit: Tb
+    notes: use 2 to 4 Tb
+  - item: beets
+    quantity: 2
+    unit: null
+    notes: medium; cooked, peeled and grated, or use canned; optional, for red horseradish
+  text: '- 1 horseradish, about 4 inches long
+
+    - 1 tsp salt
+
+    - 1 tsp sugar
+
+    - 2 to 4 Tb white vinegar
+
+
+    1. Peel the horseradish and finely grate or finely shred in a processor.
+
+    2. Sprinkle salt, sugar & vinegar over it & mix well. Taste for seasoning. Store in refrigerator.
+
+
+    For red horseradish, add 2 medium beets, cooked, peeled & grated, or use canned.'
+  keywords:
+  - condiment
+  - sauce
+  - horseradish
+  - beets
+  - vegetarian
+- title: Bread & Butter Pickles
+  slug: bread-and-butter-pickles
+  subtitle_or_note: 'From Mildred Walker. Note from Harriet: My mother-in-law would distribute these as if they were gold. One Thanksgiving Michael Karpen arrived at our house early and found a jar in the fridge. He said "These are great!" and proceeded to eat our entire year''s allotment in one sitting!'
+  section: sides-salads
+  ingredients:
+  - item: pickling cucumbers
+    quantity: 1
+    unit: dozen
+    notes: null
+  - item: onions
+    quantity: 2
+    unit: null
+    notes: medium
+  - item: white mustard seed
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: celery seed
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: turmeric
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: cider vinegar
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: sugar
+    quantity: 1
+    unit: cup
+    notes: null
+  - item: ice water
+    quantity: 1
+    unit: quart
+    notes: with ice, for soaking the cucumbers
+  - item: salt
+    quantity: 1
+    unit: tablespoon
+    notes: for soaking the cucumbers
+  text: '- 1 dozen pickling cucumbers
+
+    - 2 medium onions
+
+    - 1 tsp white mustard seed
+
+    - 1 tsp celery seed
+
+    - 1 tsp turmeric
+
+    - 1 cup cider vinegar
+
+    - 1 cup sugar
+
+
+    1. Wash cucumbers and slice thin.
+
+    2. Let stand in salt water (1 quart ice water with ice and 1 tablespoon salt) overnight in the refrigerator.
+
+    3. Mix remaining ingredients together in a saucepan.
+
+    4. Drain cucumbers and add.
+
+    5. Cook slowly until transparent (15-20 minutes).
+
+    6. Seal in sanitized canning jars. These keep for months/years!'
+  keywords:
+  - pickles
+  - cucumbers
+  - onions
+  - canning
+  - condiments
+- title: Loki's Vinaigrette
+  slug: lokis-vinaigrette
+  subtitle_or_note: Loki was a nice mid-priced restaurant above Lincoln Center. May just had to ask for this recipe!
+  section: sides-salads
+  ingredients:
+  - item: salt
+    quantity: 0.5
+    unit: tsp
+    notes: null
+  - item: pepper
+    quantity: 0.5
+    unit: tsp
+    notes: null
+  - item: vinegar
+    quantity: 0.25
+    unit: cup
+    notes: wine or tarragon
+  - item: basil
+    quantity: 1.5
+    unit: tsp
+    notes: null
+  - item: thyme
+    quantity: 1.5
+    unit: tsp
+    notes: null
+  - item: marjoram
+    quantity: 1.5
+    unit: tsp
+    notes: null
+  - item: chervil
+    quantity: 1.5
+    unit: tsp
+    notes: null
+  - item: olive oil
+    quantity: 0.75
+    unit: cup
+    notes: null
+  - item: shallots
+    quantity: 0
+    unit: null
+    notes: chopped; optional
+  text: '- 0.5 tsp salt
+
+    - 0.5 tsp pepper
+
+    - 0.25 cup wine or tarragon vinegar
+
+    - 1.5 tsp each: basil, thyme, marjoram, and chervil
+
+    - 0.75 cup olive oil
+
+    - Chopped shallots, optional
+
+
+    1. Mix all ingredients except oil and optional shallots well.
+
+    2. Add olive oil slowly, mixing well.'
+  keywords:
+  - vinaigrette
+  - salad dressing
+  - olive oil
+  - herbs
+  - vegetarian
+- title: Apple Butter
+  slug: apple-butter
+  subtitle_or_note: From Mrs. Erikson. Because Tranquillity means so much to me, and did to my father as well, a million things remind me of camp. Homemade apple butter was a part of every day. I liked it so much that I asked my mother to get the recipe from Mrs. Erikson. —Marcia
+  section: sides-salads
+  ingredients:
+  - item: apples
+    quantity: 12
+    unit: lbs
+    notes: cut up, skins and all; cooked in apple cider or water with 1 cup vinegar until soft
+  - item: sugar
+    quantity: 5
+    unit: lbs
+    notes: null
+  - item: cloves
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: cinnamon
+    quantity: 1
+    unit: tsp
+    notes: null
+  text: '- 12 lbs apples, cut up, skins and all, cooked in apple cider or water with a cup of vinegar until soft
+
+    - 5 lbs sugar
+
+    - 1 tsp cloves
+
+    - 1 tsp cinnamon
+
+
+    1. Mix all ingredients together in a large shallow pan. Cook slowly, uncovered, at 350&deg; for several hours until thick, stirring occasionally.
+
+    2. Put through a food mill.'
+  keywords:
+  - apples
+  - apple butter
+  - spreads
+  - preserves
+  - condiments
+- title: Half-Hour Apple Butter
+  slug: half-hour-apple-butter
+  subtitle_or_note: A not-too-bad and spicier substitute for Mrs. Erikson's, for when you don't have the time to make hers, nor hundreds of hungry Tranquillity campers to feed.
+  section: sides-salads
+  ingredients:
+  - item: applesauce
+    quantity: 2
+    unit: cup
+    notes: unsweetened
+  - item: sugar
+    quantity: 0.25
+    unit: cup
+    notes: use 0.25–0.5 cup, to taste
+  - item: cinnamon
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: allspice
+    quantity: 0.25
+    unit: tsp
+    notes: null
+  - item: ginger
+    quantity: 0.125
+    unit: tsp
+    notes: null
+  - item: clove
+    quantity: 0.125
+    unit: tsp
+    notes: null
+  text: '- 2 cups unsweetened applesauce
+
+    - 0.25–0.5 cup sugar
+
+    - 1 tsp cinnamon
+
+    - 0.25 tsp allspice
+
+    - 0.125 tsp each ginger and clove
+
+
+    1. In a 1.5-quart heavy saucepan, combine all ingredients. Bring to a boil.
+
+    2. Cook for 30 minutes, stirring often. Makes 1.25 cups.'
+  keywords:
+  - apple butter
+  - applesauce
+  - spreads
+  - quick and easy
+  - cinnamon
+- title: Bowties & Kasha
+  slug: bowties-kasha
+  subtitle_or_note: null
+  section: karpen's-"good-things-to-eat"-(the-karpen-deli-archives,-from-murray-hilda)
+  ingredients:
+  - item: bowties
+    quantity: 1
+    unit: lb
+    notes: null
+  - item: kasha
+    quantity: 1
+    unit: lb
+    notes: null
+  - item: eggs
+    quantity: 3
+    unit: null
+    notes: beaten
+  - item: water
+    quantity: 3.5
+    unit: cups
+    notes: boiling
+  - item: onion
+    quantity: 1
+    unit: null
+    notes: medium, chopped and fried until golden
+  text: '- 1 lb bowties
+
+    - 1 lb kasha
+
+    - 3 eggs, beaten
+
+    - 3.5 cups boiling water
+
+    - 1 medium onion, chopped and fried until golden
+
+
+    1. Boil bowties until tender. Drain and set aside.
+
+    2. Coat kasha with beaten eggs. Heat in large saucepan until grains separate.
+
+    3. Add 3.5 cups of boiling water and salt. Cover and cook over low heat for 15-30 minutes, until kasha is soft. Water should be absorbed. If it is not, drain.
+
+    4. Add fried onions, drained bowties, and pepper to taste.'
+  keywords:
+  - pasta
+  - kasha
+  - buckwheat
+  - bowties
+  - side dish
+- title: Potato Pancakes
+  slug: potato-pancakes
+  subtitle_or_note: null
+  section: karpen's-"good-things-to-eat"-(the-karpen-deli-archives,-from-murray-hilda)
+  ingredients:
+  - item: potatoes
+    quantity: 5
+    unit: lbs
+    notes: peeled, grated and drained
+  - item: eggs
+    quantity: 3
+    unit: null
+    notes: well beaten
+  - item: baking powder
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: pepper
+    quantity: 0.5
+    unit: tsp
+    notes: null
+  - item: salt
+    quantity: 1
+    unit: Tb
+    notes: null
+  - item: flour
+    quantity: 0.75
+    unit: lb
+    notes: null
+  - item: onions
+    quantity: 0
+    unit: null
+    notes: chopped; optional; quantity not specified
+  text: '- 5 lbs potatoes, peeled, grated and drained
+
+    - 3 eggs, well beaten
+
+    - 1 tsp baking powder
+
+    - 0.5 tsp pepper
+
+    - 1 Tb salt
+
+    - 0.75 lb flour
+
+    - Chopped onions (optional)
+
+
+    1. Mix ingredients together.
+
+    2. Fill large frying pan with oil to 0.75-inch depth and heat.
+
+    3. Drop batter from spoon into very hot oil and fry, flattening into pancakes. Turn when bottom is brown; remove when second side is brown.'
+  keywords:
+  - potato pancakes
+  - potatoes
+  - latkes
+  - side dish
+  - fried
+- title: Matzo Balls
+  slug: matzo-balls
+  subtitle_or_note: null
+  section: karpen's-"good-things-to-eat"-(the-karpen-deli-archives,-from-murray-hilda)
+  ingredients:
+  - item: eggs
+    quantity: 12
+    unit: null
+    notes: null
+  - item: salt
+    quantity: 1
+    unit: Tb
+    notes: null
+  - item: pepper
+    quantity: 0.25
+    unit: tsp
+    notes: null
+  - item: matzo meal
+    quantity: 15
+    unit: oz
+    notes: null
+  - item: baking powder
+    quantity: 2
+    unit: tsp
+    notes: cold seltzer at Passover
+  - item: water
+    quantity: 0.5
+    unit: cup
+    notes: null
+  - item: chicken fat
+    quantity: 0.5
+    unit: cup
+    notes: or oil
+  text: '- 12 eggs
+
+    - 1 Tb salt
+
+    - 0.25 tsp pepper
+
+    - 15 oz matzo meal
+
+    - 2 tsp baking powder (cold seltzer at Passover)
+
+    - 0.5 cup water
+
+    - 0.5 cup chicken fat (or oil)
+
+
+    1. Beat eggs well. Add spices and water. Beat again.
+
+    2. Add chicken fat slowly at low speed. Add 2/3 of the matzo meal slowly.
+
+    3. Add baking powder to remaining matzo meal and add to the mixture, beating slowly.
+
+    4. Refrigerate at least one hour.
+
+    5. Bring water to a boil in large pot. Add salt and chicken soup powder. Form batter into balls and add to the boiling water.
+
+    6. Boil 45-55 minutes.
+
+
+    This recipe will make dozens of matzo balls! Feel free to halve or quarter this recipe. Or use Manischewitz''s Matzo Ball Mix. It''s really very good!'
+  keywords:
+  - Passover
+  - matzo
+  - soup
+  - dumplings
+  - Jewish
+- title: Kreplach
+  slug: kreplach
+  subtitle_or_note: null
+  section: karpen's-"good-things-to-eat"-(the-karpen-deli-archives,-from-murray-hilda)
+  ingredients:
+  - item: eggs
+    quantity: 3
+    unit: null
+    notes: for dough
+  - item: oil
+    quantity: 4
+    unit: Tb
+    notes: for dough
+  - item: salt
+    quantity: 2
+    unit: tsp
+    notes: for dough
+  - item: water
+    quantity: 1
+    unit: cup
+    notes: lukewarm
+  - item: flour
+    quantity: 5
+    unit: cups
+    notes: null
+  - item: onion
+    quantity: 1
+    unit: null
+    notes: medium, finely chopped; for filling
+  - item: meat
+    quantity: 0.75
+    unit: lb
+    notes: chopped
+  - item: chuck steak
+    quantity: 0.75
+    unit: lb
+    notes: boneless and trimmed; for alternative filling
+  - item: oil
+    quantity: 1
+    unit: Tb
+    notes: for alternative filling
+  - item: onion
+    quantity: 1
+    unit: null
+    notes: chopped and sautéed until soft; for alternative filling
+  - item: egg
+    quantity: 1
+    unit: null
+    notes: large; for alternative filling
+  - item: salt and pepper
+    quantity: 0
+    unit: null
+    notes: to taste; amount not specified
+  text: '## Dough
+
+
+    - 3 eggs
+
+    - 4 Tb oil
+
+    - 2 tsp salt
+
+    - 1 cup lukewarm water
+
+    - 5 cups flour
+
+
+    1. Beat eggs, oil, salt and water.
+
+    2. Pour flour into a heap, hollowing out a hole in the center. Pour the egg mixture into the hole in small amounts, mixing and kneading into the flour until the entire egg mixture has been mixed in.
+
+    3. Knead until the dough is smooth and elastic. Brush with oil and let stand for one hour.
+
+    4. Knead again.
+
+
+    ## Filling
+
+
+    - 1 medium onion, finely chopped
+
+    - 0.75 lb chopped meat
+
+
+    1. Fry the onions slowly until golden brown.
+
+    2. Fry the chopped meat, breaking it up as it cooks. Let meat cool and then mix with fried onion. Add salt to taste.
+
+
+    ## Final Assembly & Cooking
+
+
+    1. Roll out dough and cut into 3-inch squares.
+
+    2. Add about 1 Tb of filling on one side of the dough. Moisten 2 sides of the dough with cool water and fold the bottom half up over the top forming a triangle. Seal tightly by pinching the dough together tightly.
+
+    3. Boil in water with margarine melted in it. When kreplach floats to top (about five minutes), remove and allow to cool.
+
+
+    ## Alternative Filling
+
+
+    (When we were young, Grandma and our mom filled their kreplach with "leftover" meat, rather than chopped meat. To that end, when I make kreplach I use the following filling. —Harriet)
+
+
+    - 0.75 lb boneless trimmed chuck steak
+
+    - 1 Tb oil
+
+    - 1 onion, chopped and sautéed until soft
+
+    - 1 large egg
+
+    - Salt and pepper, to taste
+
+
+    1. Cook the chuck in water to cover over medium heat until tender, about 45 minutes. Drain the meat and set aside to cool.
+
+    2. With a meat grinder or in a food processor, grind the meat and onions. Add the egg, season with salt and pepper, and process until well mixed. Cook as Step 3 above.'
+  keywords:
+  - Jewish
+  - dumplings
+  - meat-filled
+  - beef
+  - main dish
+- title: Health Salad
+  slug: health-salad
+  subtitle_or_note: null
+  section: karpen's-"good-things-to-eat"-(the-karpen-deli-archives,-from-murray-hilda)
+  ingredients:
+  - item: cabbage
+    quantity: 1
+    unit: head
+    notes: 2–2.5 lbs
+  - item: carrots
+    quantity: 2
+    unit: null
+    notes: null
+  - item: cucumbers
+    quantity: 3
+    unit: null
+    notes: null
+  - item: green pepper
+    quantity: 1
+    unit: null
+    notes: null
+  - item: red pepper
+    quantity: 1
+    unit: null
+    notes: null
+  - item: onion
+    quantity: 1
+    unit: null
+    notes: large
+  - item: salt
+    quantity: 1
+    unit: Tb
+    notes: for marinade
+  - item: vinegar
+    quantity: 1
+    unit: cup
+    notes: for marinade
+  - item: sugar
+    quantity: 0.5
+    unit: cup
+    notes: for marinade
+  - item: pepper
+    quantity: 0.25
+    unit: tsp
+    notes: for marinade
+  - item: water
+    quantity: 0.25
+    unit: cup
+    notes: for marinade
+  - item: oil
+    quantity: 0.5
+    unit: cup
+    notes: for marinade
+  - item: garlic
+    quantity: 1
+    unit: clove
+    notes: optional; for marinade
+  text: '- 1 head cabbage (2–2.5 lbs)
+
+    - 2 carrots
+
+    - 3 cucumbers
+
+    - 1 green pepper
+
+    - 1 red pepper
+
+    - 1 large onion
+
+
+    ### Marinade
+
+
+    - 1 Tb salt
+
+    - 1 cup vinegar
+
+    - 0.5 cup sugar
+
+    - 0.25 tsp pepper
+
+    - 0.25 cup water
+
+    - 0.5 cup oil
+
+    - 1 garlic clove (optional)
+
+
+    1. Shred (or slice) the carrots. Slice the rest of the vegetables using a food processor.
+
+    2. Mix all marinade ingredients together well.
+
+    3. Pour marinade over the vegetables and turn over several times.
+
+
+    Lynn also uses this marinade to make a salad of broccoli, cauliflower, and carrots.'
+  keywords:
+  - salad
+  - cabbage
+  - vegetables
+  - marinated
+  - make-ahead
+- title: Parve Noodle Pudding
+  slug: parve-noodle-pudding
+  subtitle_or_note: null
+  section: karpen's-"good-things-to-eat"-(the-karpen-deli-archives,-from-murray-hilda)
+  ingredients:
+  - item: noodles
+    quantity: 1
+    unit: lb
+    notes: medium
+  - item: margarine
+    quantity: 0.25
+    unit: lb
+    notes: null
+  - item: apples
+    quantity: 1.5
+    unit: lb
+    notes: peeled, cored and chopped
+  - item: lemon juice
+    quantity: 1
+    unit: tsp
+    notes: null
+  - item: crushed pineapple
+    quantity: 9
+    unit: oz
+    notes: canned; use with juice
+  - item: eggs
+    quantity: 6
+    unit: null
+    notes: null
+  - item: sugar
+    quantity: 0.5
+    unit: cup
+    notes: null
+  - item: cinnamon
+    quantity: 0.5
+    unit: tsp
+    notes: null
+  - item: vanilla
+    quantity: 0.5
+    unit: tsp
+    notes: null
+  - item: raisins
+    quantity: 0.25
+    unit: lb
+    notes: null
+  - item: salt
+    quantity: 0
+    unit: null
+    notes: amount not specified; add to taste
+  - item: corn flake crumbs
+    quantity: 0.5
+    unit: lb
+    notes: for crumb topping
+  - item: sugar
+    quantity: 1
+    unit: cup
+    notes: for crumb topping
+  - item: cinnamon
+    quantity: 0.25
+    unit: tsp
+    notes: for crumb topping
+  - item: margarine
+    quantity: 1
+    unit: oz
+    notes: melted; for crumb topping
+  text: '- 1 lb medium noodles
+
+    - 0.25 lb margarine
+
+    - 1.5 lbs apples, peeled, cored and chopped
+
+    - 1 tsp lemon juice
+
+    - 9 oz can crushed pineapple
+
+    - 6 eggs
+
+    - 0.5 cup sugar
+
+    - 0.5 tsp cinnamon
+
+    - 0.5 tsp vanilla
+
+    - 0.25 lb raisins
+
+    - Salt
+
+
+    ## Crumb Topping
+
+
+    - 0.5 lb corn flake crumbs
+
+    - 1 cup sugar
+
+    - 0.25 tsp cinnamon
+
+    - 1 oz melted margarine
+
+
+    1. Cook noodles and drain.
+
+    2. Melt margarine and pour over noodles.
+
+    3. Core, peel and chop apples. Add lemon juice to apples and mix.
+
+    4. Add apples and pineapple with juice to noodles.
+
+    5. Beat eggs. Add sugar, salt, cinnamon and vanilla. Beat well.
+
+    6. Add egg mixture and raisins to noodles. Mix well.
+
+    7. Place mixture into a greased baking pan approximately 2 inches deep.
+
+    8. Mix all topping ingredients together and put over noodles.
+
+    9. Bake in a 375&deg; oven for 45-50 minutes.'
+  keywords:
+  - noodle kugel
+  - parve
+  - noodle pudding
+  - apples
+  - baked dessert
+- title: Chopped Herring
+  slug: chopped-herring
+  subtitle_or_note: Recipe can be cut by a half or a third for a more reasonable quantity.
+  section: karpen's-"good-things-to-eat"-(the-karpen-deli-archives,-from-murray-hilda)
+  ingredients:
+  - item: onions
+    quantity: 1.5
+    unit: lbs
+    notes: or 2 lbs; peeled
+  - item: apples
+    quantity: 1
+    unit: lb
+    notes: cored; peeling not necessary
+  - item: eggs
+    quantity: 6
+    unit: null
+    notes: hard-boiled
+  - item: herring fillets
+    quantity: 12
+    unit: null
+    notes: 6-inch long
+  - item: bread crumbs
+    quantity: 1
+    unit: handful
+    notes: null
+  text: '- 1.5–2 lbs onions, peeled
+
+    - 1 lb apples (cored, but not necessary to peel)
+
+    - 6 hard-boiled eggs
+
+    - 12 herring fillets (6-inch long)
+
+    - Handful of bread crumbs
+
+
+    Put everything in the food processor with a metal blade and process to desired consistency. The sweetness will depend on the apples used.'
+  keywords:
+  - herring
+  - appetizer
+  - salad
+  - apples
+  - onions
+- title: Whitefish Salad
+  slug: whitefish-salad
+  subtitle_or_note: This is why no one else's whitefish salad tastes the same.
+  section: karpen's-"good-things-to-eat"-(the-karpen-deli-archives,-from-murray-hilda)
+  ingredients:
+  - item: smoked whitefish
+    quantity: 0
+    unit: null
+    notes: ground
+  - item: mayonnaise
+    quantity: 0
+    unit: null
+    notes: null
+  - item: sour cream
+    quantity: 0
+    unit: null
+    notes: null
+  - item: fresh lemon juice
+    quantity: 0
+    unit: null
+    notes: null
+  - item: celery
+    quantity: 0
+    unit: null
+    notes: chopped finely
+  - item: carrots
+    quantity: 0
+    unit: null
+    notes: grated
+  text: '- Smoked whitefish, ground
+
+    - Mayonnaise
+
+    - Sour cream
+
+    - Fresh lemon juice
+
+    - Celery, chopped finely
+
+    - Grated carrots
+
+
+    Mix it all together.'
+  keywords:
+  - whitefish salad
+  - salad
+  - smoked whitefish
+  - appetizer
+  - no-cook
+- title: Sloppy Joes
+  slug: sloppy-joes
+  subtitle_or_note: null
+  section: karpen's-"good-things-to-eat"-(the-karpen-deli-archives,-from-murray-hilda)
+  ingredients:
+  - item: rye bread
+    quantity: 3
+    unit: slices
+    notes: crusts trimmed; sliced thin from a large rectangular loaf; sliced horizontally; approximately 4-by-8-inch
+  - item: thinly sliced sandwich meat
+    quantity: 0.25
+    unit: lb
+    notes: each of three meats; choose from roast beef, corned beef, turkey, tongue or salami
+  - item: coleslaw
+    quantity: 0.75
+    unit: lb
+    notes: well drained
+  - item: mayonnaise
+    quantity: 0
+    unit: null
+    notes: amount not specified; use in thin layers instead of Russian dressing
+  - item: carrots
+    quantity: 0
+    unit: null
+    notes: optional; amount not specified; sliced paper-thin, with deep grooves for decoration
+  - item: miniature pimento-stuffed olives
+    quantity: 0
+    unit: null
+    notes: optional; amount not specified
+  - item: frilly toothpicks
+    quantity: 0
+    unit: null
+    notes: optional; amount not specified
+  text: '## Ingredients
+
+
+    - 3 slices rye bread, crusts trimmed, sliced thin from a large rectangular loaf, sliced horizontally, approximately 4-by-8-inch
+
+    - 0.25 lb each of three thinly sliced sandwich meats: roast beef, corned beef, turkey, tongue or salami
+
+    - 0.75 lb coleslaw, well drained
+
+    - Mayonnaise
+
+    - Carrots, sliced paper-thin (optional; make deep grooves for decoration)
+
+    - Miniature pimento-stuffed olives (optional)
+
+    - Frilly toothpicks (optional)
+
+
+    ## Instructions
+
+
+    1. Spread a thin layer of mayonnaise on the first slice of bread. Cover with a thin layer of the first meat.
+
+    2. Put coleslaw over the first meat. Top the slaw with the remaining first meat and enough of the second meat to cover it.
+
+    3. Spread a thin layer of mayonnaise on the second slice of bread and place it mayonnaise-side down on top of the sandwich made so far.
+
+    4. Spread a thin layer of mayonnaise on top of the second slice of bread. Top with the second and third meats.
+
+    5. Spread a thin layer of mayonnaise on the third slice of bread and place it mayonnaise-side down on top of the sandwich.
+
+    6. Cut into eight pieces as shown, or cut into 16 pieces for use as hors d''oeuvres.
+
+    7. Insert toothpicks into each piece, separate the pieces, and arrange them on a tray.
+
+    8. For garnish, place a slice of carrot on each piece, top with an olive, and secure with a frilly toothpick.'
+  keywords:
+  - sandwiches
+  - appetizers
+  - rye bread
+  - deli meats
+  - coleslaw

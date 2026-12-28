@@ -1,10 +1,8 @@
-import json
 import re
 from pathlib import Path
 from typing import Annotated
 
 import typer
-from yaml import safe_dump_all
 
 from scripts.lib.models import (
     FrontmatterRaw,
@@ -12,6 +10,7 @@ from scripts.lib.models import (
     RecipeRaw,
     SectionTitle,
     cookbook_adapter,
+    dump_pydantic_to_yaml,
 )
 
 PAGE_MARKER_PATTERN = re.compile(
@@ -76,11 +75,11 @@ def parse_markdown_file(
         text="\n\n".join(page_texts[index_start:]),
     )
     typer.echo(f"Index section starts at page index {index_start}.")
-    section_titles: dict[int, SectionTitle] = {}
-    index_to_section_number: dict[int, int] = {}
+    section_titles: dict[str, SectionTitle] = {}
+    index_to_section_slug: dict[int, str] = {}
     skip_pages: set[int] = set()
     # Find section breaks and record pages that should be blank
-    current_section: int | None = None
+    current_section_slug: str | None = None
     for page_text, page_index, page_footer in zip(
         page_texts[main_section_start:index_start],
         page_indices[main_section_start:index_start],
@@ -88,22 +87,24 @@ def parse_markdown_file(
     ):
         section_match = SECTION_TITLE_PATTERN.match(page_text)
         if section_match:
-            current_section = int(section_match.group(1))
-            section_titles[current_section] = SectionTitle(
+            title = compress_title_lines(
+                page_text.removeprefix(section_match.group(0)).title()
+            )
+            current_section_slug = title.lower().replace("& ", "").replace(" ", "-")
+            section_titles[current_section_slug] = SectionTitle(
                 start_index=page_index,
                 end_index=page_index,
                 footer_pages=[page_footer],
-                title=compress_title_lines(
-                    page_text.removeprefix(section_match.group(0)).title()
-                ),
-                section=current_section,
+                slug=current_section_slug,
+                title=title,
+                section=int(section_match.group(1)),
             )
             skip_pages.add(page_index)
             skip_pages.add(page_index + 1)
             if page_index != main_section_start:
                 skip_pages.add(page_index - 1)
-        if current_section is not None:
-            index_to_section_number[page_index] = current_section
+        if current_section_slug is not None:
+            index_to_section_slug[page_index] = current_section_slug
     typer.echo(f"Found {len(section_titles)} section titles in the main section.")
     main_parts: list[SectionTitle | RecipeRaw] = list(section_titles.values())
     current_recipe: RecipeRaw | None = None
@@ -137,15 +138,15 @@ def parse_markdown_file(
                 end_index=page_index,
                 footer_pages=[page_footer],
                 title=compress_title_lines(title_part),
-                section=index_to_section_number[page_index],
+                section=index_to_section_slug[page_index],
                 text=page_text,
             )
     all_parts = [frontmatter_part, *main_parts, index_part]
-    all_parts_serialized = json.loads(cookbook_adapter.dump_json(all_parts))
 
     # Save yaml documents
-    with output_yaml_file.open("w", encoding="utf-8") as f:
-        safe_dump_all(all_parts_serialized, f, sort_keys=False, allow_unicode=True)
+    dump_pydantic_to_yaml(
+        all_parts, output_yaml_file, cookbook_adapter, as_documents=True
+    )
 
 
 if __name__ == "__main__":

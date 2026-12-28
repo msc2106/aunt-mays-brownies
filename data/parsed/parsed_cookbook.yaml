@@ -371,6 +371,7 @@ footer_pages:
 - '1'
 kind: section_title
 title: Baked Goods & Desserts
+slug: baked-goods-desserts
 section: 1
 ---
 start_index: 73
@@ -379,6 +380,7 @@ footer_pages:
 - '63'
 kind: section_title
 title: Soups & Appetizers
+slug: soups-appetizers
 section: 2
 ---
 start_index: 87
@@ -387,6 +389,7 @@ footer_pages:
 - '77'
 kind: section_title
 title: Entrees
+slug: entrees
 section: 3
 ---
 start_index: 123
@@ -395,6 +398,7 @@ footer_pages:
 - '113'
 kind: section_title
 title: Sides & Salads
+slug: sides-salads
 section: 4
 ---
 start_index: 145
@@ -403,6 +407,7 @@ footer_pages:
 - '135'
 kind: section_title
 title: Karpen'S "Good Things To Eat" (The Karpen Deli Archives, From Murray & Hilda)
+slug: karpen's-"good-things-to-eat"-(the-karpen-deli-archives,-from-murray-hilda)
 section: 5
 ---
 start_index: 13
@@ -410,7 +415,7 @@ end_index: 13
 footer_pages:
 - '3'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: THE BROWNIES
 text: '# THE BROWNIES
 
@@ -463,7 +468,7 @@ end_index: 14
 footer_pages:
 - '4'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: BUTTERSCOTCH BROWNIES (Emilia Walker's Favorite)
 text: '# BUTTERSCOTCH BROWNIES
 
@@ -513,7 +518,7 @@ footer_pages:
 - '5'
 - '6'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: OPEN FRUIT CAKE
 text: '# OPEN FRUIT CAKE
 
@@ -581,7 +586,7 @@ footer_pages:
 - '7'
 - '8'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: ORANGE KISS-ME CAKE
 text: '# ORANGE KISS-ME CAKE
 
@@ -651,7 +656,7 @@ end_index: 19
 footer_pages:
 - '9'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: HONEY CAKE (Aunt Sally)
 text: '# HONEY CAKE
 
@@ -715,7 +720,7 @@ footer_pages:
 - '10'
 - '11'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: HONEY APPLE TORTE
 text: '# HONEY APPLE TORTE
 
@@ -808,7 +813,7 @@ end_index: 22
 footer_pages:
 - '12'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: SPONGE CAKE
 text: '# SPONGE CAKE
 
@@ -851,7 +856,7 @@ end_index: 23
 footer_pages:
 - '13'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: PASSOVER CHOCOLATE NUT SPONGE
 text: '# PASSOVER CHOCOLATE NUT
 
@@ -913,7 +918,7 @@ end_index: 24
 footer_pages:
 - '14'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: MOCHA SPONGE CAKE
 text: '# MOCHA SPONGE CAKE
 
@@ -958,7 +963,7 @@ footer_pages:
 - '16'
 - '17'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: WHIPPED CREAM LOG/JELLY ROLL
 text: '# WHIPPED CREAM LOG/JELLY ROLL
 
@@ -1113,7 +1118,7 @@ end_index: 28
 footer_pages:
 - '18'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: CHEESECAKE SQUARES
 text: '# CHEESECAKE SQUARES
 
@@ -1170,7 +1175,7 @@ footer_pages:
 - '19'
 - '20'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: CHEESECAKE (Aunt Shirley)
 text: '# CHEESECAKE
 
@@ -1234,7 +1239,7 @@ footer_pages:
 - '22'
 - '23'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: BETTER THAN THE WORLD'S BEST CHEESECAKE (Lynn)
 text: '# BETTER THAN THE WORLD''S BEST CHEESECAKE (Lynn)
 
@@ -1365,7 +1370,7 @@ end_index: 34
 footer_pages:
 - '24'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: SOUR CREAM COFFEE CAKE (Aunt Shirley)
 text: '# SOUR CREAM COFFEE CAKE
 
@@ -1436,7 +1441,7 @@ end_index: 35
 footer_pages:
 - '25'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: SOUR CREAM COFFEE CAKE
 text: '# SOUR CREAM COFFEE CAKE
 
@@ -1502,7 +1507,7 @@ end_index: 36
 footer_pages:
 - '26'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: SOUR CREAM POUND CAKE
 text: '# SOUR CREAM POUND CAKE
 
@@ -1558,7 +1563,7 @@ footer_pages:
 - '27'
 - '28'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: MOCHA POUND CAKE
 text: '# MOCHA POUND CAKE
 
@@ -1638,7 +1643,7 @@ footer_pages:
 - '29'
 - '30'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: APPLE CRUMB CAKE
 text: '# APPLE CRUMB CAKE
 
@@ -1706,7 +1711,7 @@ footer_pages:
 - '31'
 - '32'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: DARK ORANGE CAKE
 text: '# DARK ORANGE CAKE
 
@@ -1808,7 +1813,7 @@ end_index: 43
 footer_pages:
 - '33'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: DEVIL'S FOOD CAKE
 text: '# DEVIL''S FOOD CAKE
 
@@ -1860,7 +1865,7 @@ end_index: 44
 footer_pages:
 - '34'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: CHOCOLATE ICING
 text: '# CHOCOLATE ICING
 
@@ -1912,7 +1917,7 @@ end_index: 45
 footer_pages:
 - '35'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: SMURF CAKE
 text: '# SMURF CAKE
 
@@ -1951,7 +1956,7 @@ footer_pages:
 - '37'
 - '38'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: YEAST CAKE
 text: '# YEAST CAKE
 
@@ -2091,7 +2096,7 @@ footer_pages:
 - '39'
 - '40'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: SUGAR-FREE RUGELACH
 text: '# SUGAR-FREE RUGELACH
 
@@ -2138,7 +2143,7 @@ footer_pages:
 - '41'
 - '42'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: PECAN ROLLS
 text: '# PECAN ROLLS
 
@@ -2231,7 +2236,7 @@ footer_pages:
 - '43'
 - '44'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: AUNT RUTH'S CHALLAH
 text: '# AUNT RUTH''S CHALLAH
 
@@ -2298,7 +2303,7 @@ end_index: 55
 footer_pages:
 - '45'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: SADIE WEIL'S PISCOTCHES (Aunt Ruth)
 text: '# SADIE WEIL''S PISCOTCHES
 
@@ -2345,7 +2350,7 @@ end_index: 56
 footer_pages:
 - '46'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: ONION CRACKERS (Aunt Ruth)
 text: '# ONION CRACKERS
 
@@ -2384,7 +2389,7 @@ end_index: 57
 footer_pages:
 - '47'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: COCONUT SQUARES
 text: '# COCONUT SQUARES
 
@@ -2450,7 +2455,7 @@ end_index: 58
 footer_pages:
 - '48'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: MANDELBROT (Lottie Byck)
 text: '# MANDELBROT
 
@@ -2524,7 +2529,7 @@ end_index: 59
 footer_pages:
 - '49'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: AUXIPALATES (Meringues)
 text: '# AUXIPALATES (Meringues)
 
@@ -2563,7 +2568,7 @@ end_index: 60
 footer_pages:
 - '50'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: SCOTCH SHORTBREAD
 text: '# SCOTCH SHORTBREAD
 
@@ -2598,7 +2603,7 @@ end_index: 61
 footer_pages:
 - '51'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: CINNAMON ALMOND COOKIES
 text: '# CINNAMON ALMOND COOKIES
 
@@ -2641,7 +2646,7 @@ footer_pages:
 - '52'
 - '53'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: CREAM CHEESE COOKIES
 text: '# CREAM CHEESE COOKIES
 
@@ -2713,7 +2718,7 @@ end_index: 64
 footer_pages:
 - '54'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: THE SO-CALLED NIEMAN-MARCUS COOKIE RECIPE
 text: '# THE SO-CALLED NIEMAN-MARCUS
 
@@ -2783,7 +2788,7 @@ footer_pages:
 - '55'
 - '56'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: PROCESSOR PIE CRUST
 text: '# PROCESSOR PIE CRUST
 
@@ -2858,7 +2863,7 @@ footer_pages:
 - '57'
 - '58'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: DOUBLE BLUEBERRY PIE
 text: '# DOUBLE BLUEBERRY PIE
 
@@ -2946,7 +2951,7 @@ footer_pages:
 - '59'
 - '60'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: ELVA'S APPLE STRUDEL
 text: '# ELVA''S APPLE STRUDEL
 
@@ -3040,7 +3045,7 @@ end_index: 71
 footer_pages:
 - '61'
 kind: recipe
-section: 1
+section: baked-goods-desserts
 title: RICE PUDDING
 text: '# RICE PUDDING
 
@@ -3097,7 +3102,7 @@ footer_pages:
 - '65'
 - '66'
 kind: recipe
-section: 2
+section: soups-appetizers
 title: MUSHROOM & BARLEY SOUP
 text: '# MUSHROOM & BARLEY SOUP
 
@@ -3165,7 +3170,7 @@ footer_pages:
 - '67'
 - '68'
 kind: recipe
-section: 2
+section: soups-appetizers
 title: CHICKEN SOUP
 text: '# CHICKEN SOUP
 
@@ -3234,7 +3239,7 @@ footer_pages:
 - '69'
 - '70'
 kind: recipe
-section: 2
+section: soups-appetizers
 title: COLD SOUR CHERRY SOUP
 text: '# COLD SOUR CHERRY SOUP
 
@@ -3291,7 +3296,7 @@ end_index: 81
 footer_pages:
 - '71'
 kind: recipe
-section: 2
+section: soups-appetizers
 title: LEEK AND POTATO SOUP
 text: '# LEEK AND POTATO SOUP
 
@@ -3365,7 +3370,7 @@ end_index: 82
 footer_pages:
 - '72'
 kind: recipe
-section: 2
+section: soups-appetizers
 title: CHOPPED LIVER
 text: '# CHOPPED LIVER
 
@@ -3409,7 +3414,7 @@ end_index: 83
 footer_pages:
 - '73'
 kind: recipe
-section: 2
+section: soups-appetizers
 title: MOCK CHICKEN LIVER (Vegetarian)
 text: '# MOCK CHICKEN LIVER
 
@@ -3450,7 +3455,7 @@ end_index: 84
 footer_pages:
 - '74'
 kind: recipe
-section: 2
+section: soups-appetizers
 title: CHEDDAR CHEESE DIP
 text: '# CHEDDAR CHEESE DIP
 
@@ -3497,7 +3502,7 @@ end_index: 85
 footer_pages:
 - '75'
 kind: recipe
-section: 2
+section: soups-appetizers
 title: DILLY DIP
 text: '# DILLY DIP
 
@@ -3530,7 +3535,7 @@ footer_pages:
 - '79'
 - '80'
 kind: recipe
-section: 3
+section: entrees
 title: CHICKEN RICE SCRAMBLE or SAILOR'S RAISIN CHICKEN
 text: '# CHICKEN RICE SCRAMBLE
 
@@ -3585,7 +3590,7 @@ footer_pages:
 - '81'
 - '82'
 kind: recipe
-section: 3
+section: entrees
 title: CHICKEN POT PIE
 text: '# CHICKEN POT PIE
 
@@ -3650,7 +3655,7 @@ end_index: 93
 footer_pages:
 - '83'
 kind: recipe
-section: 3
+section: entrees
 title: ORANGE CHICKEN
 text: '# ORANGE CHICKEN
 
@@ -3682,7 +3687,7 @@ end_index: 94
 footer_pages:
 - '84'
 kind: recipe
-section: 3
+section: entrees
 title: CURRIED CHICKEN WITH APPLES AND CURRANTS
 text: '# CURRIED CHICKEN WITH APPLES AND CURRANTS
 
@@ -3749,7 +3754,7 @@ end_index: 95
 footer_pages:
 - '85'
 kind: recipe
-section: 3
+section: entrees
 title: MAY'S CHICKEN (OR FLOUNDER FILETS) WITH VIDALIA ONION DRESSING
 text: '# MAY''S CHICKEN (OR FLOUNDER FILETS) WITH VIDALIA ONION DRESSING
 
@@ -3778,7 +3783,7 @@ end_index: 96
 footer_pages:
 - '86'
 kind: recipe
-section: 3
+section: entrees
 title: CHICKEN MILANESE
 text: '# CHICKEN MILANESE
 
@@ -3838,7 +3843,7 @@ end_index: 97
 footer_pages:
 - '87'
 kind: recipe
-section: 3
+section: entrees
 title: VEAL ROLLS SAUTERNE
 text: '# VEAL ROLLS SAUTERNE
 
@@ -3899,7 +3904,7 @@ footer_pages:
 - '88'
 - '89'
 kind: recipe
-section: 3
+section: entrees
 title: MEAT & POTATO PIE
 text: '# MEAT & POTATO PIE
 
@@ -3954,7 +3959,7 @@ footer_pages:
 - '90'
 - '91'
 kind: recipe
-section: 3
+section: entrees
 title: SWEET & SOUR MEATBALLS
 text: '# SWEET & SOUR MEATBALLS
 
@@ -4012,7 +4017,7 @@ footer_pages:
 - '93'
 - '94'
 kind: recipe
-section: 3
+section: entrees
 title: BRAISED BRISKET WITH PARSLEY-LEMON SAUCE (Harriet)
 text: '# BRAISED BRISKET
 
@@ -4158,7 +4163,7 @@ footer_pages:
 - '95'
 - '96'
 kind: recipe
-section: 3
+section: entrees
 title: BEEF ROAST IN GARLIC SAUCE
 text: '# BEEF ROAST IN GARLIC SAUCE
 
@@ -4211,7 +4216,7 @@ end_index: 107
 footer_pages:
 - '97'
 kind: recipe
-section: 3
+section: entrees
 title: SZEKELY GOULASH (Marcia)
 text: '# SZEKELY GOULASH
 
@@ -4257,7 +4262,7 @@ end_index: 108
 footer_pages:
 - '98'
 kind: recipe
-section: 3
+section: entrees
 title: BEEF CARBONNADE (Marcia)
 text: '# BEEF CARBONNADE
 
@@ -4313,7 +4318,7 @@ end_index: 109
 footer_pages:
 - '99'
 kind: recipe
-section: 3
+section: entrees
 title: STUFFED TOMATOES (OR PEPPERS) WITH MEAT & POTATOES
 text: '# STUFFED TOMATOES (OR PEPPERS)
 
@@ -4375,7 +4380,7 @@ footer_pages:
 - '100'
 - '101'
 kind: recipe
-section: 3
+section: entrees
 title: STUFFED CABBAGE
 text: '# STUFFED CABBAGE
 
@@ -4454,7 +4459,7 @@ footer_pages:
 - '102'
 - '103'
 kind: recipe
-section: 3
+section: entrees
 title: CHINESE SPAGHETTI WITH MEAT SAUCE
 text: '# CHINESE SPAGHETTI
 
@@ -4524,7 +4529,7 @@ end_index: 114
 footer_pages:
 - '104'
 kind: recipe
-section: 3
+section: entrees
 title: TZIMMES (Kitty Arvine)
 text: '# TZIMMES
 
@@ -4562,7 +4567,7 @@ end_index: 115
 footer_pages:
 - '105'
 kind: recipe
-section: 3
+section: entrees
 title: MAY'S BAKED HALIBUT
 text: '# MAY''S BAKED HALIBUT
 
@@ -4593,7 +4598,7 @@ footer_pages:
 - '108'
 - '109'
 kind: recipe
-section: 3
+section: entrees
 title: BLINTZES
 text: '# BLINTZES
 
@@ -4759,7 +4764,7 @@ end_index: 120
 footer_pages:
 - '110'
 kind: recipe
-section: 3
+section: entrees
 title: MATZO BREI
 text: '# MATZO BREI
 
@@ -4791,7 +4796,7 @@ end_index: 121
 footer_pages:
 - '111'
 kind: recipe
-section: 3
+section: entrees
 title: FRENCH TOAST
 text: '# FRENCH TOAST
 
@@ -4831,7 +4836,7 @@ end_index: 125
 footer_pages:
 - '115'
 kind: recipe
-section: 4
+section: sides-salads
 title: AUNT SHIRLEY'S APPLE FRITTERS
 text: '# AUNT SHIRLEY''S APPLE FRITTERS
 
@@ -4871,7 +4876,7 @@ end_index: 126
 footer_pages:
 - '116'
 kind: recipe
-section: 4
+section: sides-salads
 title: CHEESE NOODLE PUDDING (Aunt Shirley)
 text: '# CHEESE NOODLE PUDDING
 
@@ -4931,7 +4936,7 @@ end_index: 127
 footer_pages:
 - null
 kind: recipe
-section: 4
+section: sides-salads
 title: OVEN NOODLE PUDDING (Aunt Ruth)
 text: '# OVEN NOODLE PUDDING
 
@@ -4985,7 +4990,7 @@ end_index: 128
 footer_pages:
 - '118'
 kind: recipe
-section: 4
+section: sides-salads
 title: PASSOVER MUSHROOM & ONION FARFEL
 text: '# PASSOVER MUSHROOM & ONION
 
@@ -5032,7 +5037,7 @@ end_index: 129
 footer_pages:
 - '119'
 kind: recipe
-section: 4
+section: sides-salads
 title: MUSHROOM BARLEY CASSEROLE ("Aunt Laura")
 text: '# MUSHROOM BARLEY CASSEROLE
 
@@ -5067,7 +5072,7 @@ end_index: 130
 footer_pages:
 - '120'
 kind: recipe
-section: 4
+section: sides-salads
 title: POTATO KUGEL
 text: '# POTATO KUGEL
 
@@ -5124,7 +5129,7 @@ end_index: 131
 footer_pages:
 - '121'
 kind: recipe
-section: 4
+section: sides-salads
 title: MATZO KUGEL
 text: '# MATZO KUGEL
 
@@ -5173,7 +5178,7 @@ end_index: 132
 footer_pages:
 - '122'
 kind: recipe
-section: 4
+section: sides-salads
 title: MASHED POTATO CAKES
 text: '# MASHED POTATO CAKES
 
@@ -5220,7 +5225,7 @@ end_index: 133
 footer_pages:
 - '123'
 kind: recipe
-section: 4
+section: sides-salads
 title: AUNT HILDA'S WHIPPED SWEET POTATOES
 text: '# AUNT HILDA''S
 
@@ -5252,7 +5257,7 @@ end_index: 134
 footer_pages:
 - '124'
 kind: recipe
-section: 4
+section: sides-salads
 title: ROASTED ROOT VEGETABLES (By Harriet, made famous by May)
 text: '# ROASTED ROOT VEGETABLES
 
@@ -5307,7 +5312,7 @@ end_index: 135
 footer_pages:
 - '125'
 kind: recipe
-section: 4
+section: sides-salads
 title: AUNT SHIRLEY'S CUCUMBERS
 text: '# AUNT SHIRLEY''S CUCUMBERS
 
@@ -5351,7 +5356,7 @@ end_index: 136
 footer_pages:
 - '126'
 kind: recipe
-section: 4
+section: sides-salads
 title: CRANBERRY JELLO MOLD
 text: '# CRANBERRY JELLO MOLD
 
@@ -5383,7 +5388,7 @@ end_index: 137
 footer_pages:
 - '127'
 kind: recipe
-section: 4
+section: sides-salads
 title: CRANBERRY RELISH
 text: '# CRANBERRY RELISH
 
@@ -5417,7 +5422,7 @@ end_index: 138
 footer_pages:
 - '128'
 kind: recipe
-section: 4
+section: sides-salads
 title: SHREDDED BLACK RADISH (Aunt Shirley)
 text: '# SHREDDED BLACK RADISH
 
@@ -5448,7 +5453,7 @@ end_index: 139
 footer_pages:
 - '129'
 kind: recipe
-section: 4
+section: sides-salads
 title: HORSERADISH (Aunt Shirley)
 text: '# HORSERADISH
 
@@ -5480,7 +5485,7 @@ end_index: 140
 footer_pages:
 - '130'
 kind: recipe
-section: 4
+section: sides-salads
 title: BREAD & BUTTER PICKLES (Mildred Walker)
 text: '# BREAD & BUTTER PICKLES
 
@@ -5527,7 +5532,7 @@ end_index: 141
 footer_pages:
 - '131'
 kind: recipe
-section: 4
+section: sides-salads
 title: LOKI'S VINAIGRETTE
 text: '# LOKI''S VINAIGRETTE
 
@@ -5564,7 +5569,7 @@ end_index: 142
 footer_pages:
 - '132'
 kind: recipe
-section: 4
+section: sides-salads
 title: MRS. ERIKSON'S APPLE BUTTER
 text: '# MRS. ERIKSON''S APPLE BUTTER
 
@@ -5598,7 +5603,7 @@ end_index: 143
 footer_pages:
 - '133'
 kind: recipe
-section: 4
+section: sides-salads
 title: HALF-HOUR APPLE BUTTER
 text: '# HALF-HOUR APPLE BUTTER
 
@@ -5631,7 +5636,7 @@ end_index: 147
 footer_pages:
 - '137'
 kind: recipe
-section: 5
+section: karpen's-"good-things-to-eat"-(the-karpen-deli-archives,-from-murray-hilda)
 title: BOWTIES & KASHA
 text: '# BOWTIES & KASHA
 
@@ -5668,7 +5673,7 @@ end_index: 148
 footer_pages:
 - '138'
 kind: recipe
-section: 5
+section: karpen's-"good-things-to-eat"-(the-karpen-deli-archives,-from-murray-hilda)
 title: POTATO PANCAKES
 text: '# POTATO PANCAKES
 
@@ -5706,7 +5711,7 @@ end_index: 149
 footer_pages:
 - '139'
 kind: recipe
-section: 5
+section: karpen's-"good-things-to-eat"-(the-karpen-deli-archives,-from-murray-hilda)
 title: MATZO BALLS
 text: '# MATZO BALLS
 
@@ -5755,7 +5760,7 @@ footer_pages:
 - '140'
 - '141'
 kind: recipe
-section: 5
+section: karpen's-"good-things-to-eat"-(the-karpen-deli-archives,-from-murray-hilda)
 title: KREPLACH
 text: '# KREPLACH
 
@@ -5848,7 +5853,7 @@ end_index: 152
 footer_pages:
 - '142'
 kind: recipe
-section: 5
+section: karpen's-"good-things-to-eat"-(the-karpen-deli-archives,-from-murray-hilda)
 title: HEALTH SALAD
 text: '# HEALTH SALAD
 
@@ -5899,7 +5904,7 @@ footer_pages:
 - '143'
 - '144'
 kind: recipe
-section: 5
+section: karpen's-"good-things-to-eat"-(the-karpen-deli-archives,-from-murray-hilda)
 title: PARVE NOODLE PUDDING
 text: '# PARVE NOODLE PUDDING
 
@@ -5975,7 +5980,7 @@ end_index: 155
 footer_pages:
 - '145'
 kind: recipe
-section: 5
+section: karpen's-"good-things-to-eat"-(the-karpen-deli-archives,-from-murray-hilda)
 title: CHOPPED HERRING
 text: '# CHOPPED HERRING
 
@@ -6002,7 +6007,7 @@ end_index: 156
 footer_pages:
 - '146'
 kind: recipe
-section: 5
+section: karpen's-"good-things-to-eat"-(the-karpen-deli-archives,-from-murray-hilda)
 title: WHITEFISH SALAD
 text: '# WHITEFISH SALAD
 
@@ -6036,7 +6041,7 @@ footer_pages:
 - '147'
 - '148'
 kind: recipe
-section: 5
+section: karpen's-"good-things-to-eat"-(the-karpen-deli-archives,-from-murray-hilda)
 title: SLOPPY JOES
 text: '# SLOPPY JOES
 
