@@ -1,7 +1,11 @@
 import { useQuery } from "@tanstack/react-query";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { MarkdownContent } from "../../components/markdown-content";
-import { recipeSlugIndexQuery, recipeTextQuery } from "../../lib/cookbook-data";
+import {
+	recipeSlugIndexQuery,
+	recipeTextQuery,
+	sectionIndexQuery,
+} from "../../lib/cookbook-data";
 
 export const Route = createFileRoute("/recipes/$slug")({
 	component: RecipePage,
@@ -10,6 +14,7 @@ export const Route = createFileRoute("/recipes/$slug")({
 function RecipePage() {
 	const { slug } = Route.useParams();
 	const recipeIndex = useQuery(recipeSlugIndexQuery);
+	const sectionIndex = useQuery(sectionIndexQuery);
 	const recipe = recipeIndex.data?.[slug];
 	const recipeText = useQuery({
 		...recipeTextQuery(slug),
@@ -46,7 +51,11 @@ function RecipePage() {
 				← Back to the table of contents
 			</Link>
 			<header className="recipe-heading">
-				<p className="island-kicker">From the family cookbook</p>
+				{sectionIndex.data?.[recipe.section] && (
+					<p className="island-kicker">
+						{sectionIndex.data[recipe.section].title}
+					</p>
+				)}
 				<h1 className="display-title">{recipe.title}</h1>
 				{recipe.subtitle_or_note && (
 					<p className="recipe-subtitle">{recipe.subtitle_or_note}</p>

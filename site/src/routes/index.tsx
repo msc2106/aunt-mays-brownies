@@ -35,7 +35,7 @@ function Home() {
 	return (
 		<div className="home-page" id="top">
 			<section className="cookbook-hero island-shell">
-				<p className="island-kicker">A family collection</p>
+				{/*<p className="island-kicker">A family collection</p>*/}
 				<h1 className="display-title">
 					Aunt May&apos;s Brownies and other Good Things to Eat
 				</h1>
@@ -80,7 +80,7 @@ function Home() {
 					>
 						<div className="toc-heading-row">
 							<div>
-								<p className="island-kicker">Browse the collection</p>
+								{/*<p className="island-kicker">Browse the collection</p>*/}
 								<h2 id="toc-heading" className="display-title">
 									Table of contents
 								</h2>
